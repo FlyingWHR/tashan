@@ -11,14 +11,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 72 | 4k/wk | active |
-| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 71 | 7k/wk | active |
+| 1 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 71 | 7k/wk | active |
+| 2 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 71 | 4k/wk | active |
 | 3 | [Unicli](https://tashan.sh/capability/plugin-yucchiy-unicli-unicli.html) | 54 | 248 ★ | active |
-| 4 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 49 | 18 ★ | active |
+| 4 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 48 | 18 ★ | active |
 | 5 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 45 | 177/wk | active |
 | 6 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 44 | 15 ★ | active |
 | 7 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 43 | 12 ★ | active |
-| 8 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 42 | 9 ★ | active |
+| 8 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 41 | 9 ★ | active |
 | 9 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 41 | 32 ★ | active |
 | 10 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 41 | 13 ★ | active |
 | 11 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 40 | 5 ★ | active |
@@ -26,8 +26,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | active |
 | 14 | [Zoom Plugin · zoom](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 34 | 5 ★ | active |
 | 15 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | active |
-| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 76k/wk | active |
-| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 78 | 55k/wk | active |
+| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 72k/wk | active |
+| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 78 | 46k/wk | active |
 | 18 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 76 | 11k/wk | active |
 | 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 71 | 90k ★ | active |
 | 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 68 | 2k ★ | active |
@@ -36,8 +36,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Yaver](https://tashan.sh/capability/pkg-yaver-cli.html) | 65 | 2k/wk | active |
 | 24 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 63 | 3k ★ | active |
 | 25 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 60 | 1k ★ | active |
-| 26 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 57 | 157 ★ | active |
-| 27 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 57 | 485 ★ | active |
+| 26 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 57 | 485 ★ | active |
+| 27 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 56 | 157 ★ | active |
 | 28 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 55 | 100 ★ | active |
 | 29 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 53 | 40 ★ | active |
 | 30 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 53 | 442/wk | active |

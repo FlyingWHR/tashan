@@ -42,8 +42,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 35 | 9 ★ | active |
 | 30 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 35 | 6 ★ | active |
 | 31 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 34 | 5 ★ | active |
-| 32 | [Audit Project](https://tashan.sh/capability/plugin-agent-sh-audit-project-audit-project.html) | 34 | 3 ★ | active |
-| 33 | [Deslop · agent-sh](https://tashan.sh/capability/plugin-agent-sh-deslop-deslop.html) | 34 | 3 ★ | active |
+| 32 | [Audit Project](https://tashan.sh/capability/plugin-agent-sh-audit-project-audit-project.html) | 33 | 3 ★ | active |
+| 33 | [Deslop · agent-sh](https://tashan.sh/capability/plugin-agent-sh-deslop-deslop.html) | 33 | 3 ★ | active |
 | 34 | [Githits](https://tashan.sh/capability/pkg-githits.html) | 75 | 2k/wk | active |
 | 35 | [Monomind](https://tashan.sh/capability/pkg-monomind.html) | 68 | 7k/wk | active |
 | 36 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 58 | 159/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Code Review · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-review.html) | 46 | 2 marketplaces | — |
 | 40 | [Code Simplifier](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-simplifier.html) | 46 | 2 marketplaces | — |
 
-Showing the top 40 of 142. The full ranked shelf is at https://tashan.sh/task/code-review.html.
+Showing the top 40 of 141. The full ranked shelf is at https://tashan.sh/task/code-review.html.
 
 ## What these numbers are not
 

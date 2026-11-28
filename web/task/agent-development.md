@@ -22,17 +22,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 36 | 7 ★ | active |
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 35 | 27 ★ | active |
 | 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 86 | 2m/wk | active |
-| 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2.1m/wk | active |
+| 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 2.1m/wk | active |
 | 13 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 83 | 46k/wk | active |
-| 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 73 | 17k/wk | active |
+| 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 18k/wk | active |
 | 15 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
 | 16 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 69 | 6k ★ | active |
 | 17 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 69 | 9k ★ | active |
 | 18 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 61 | 426 ★ | active |
 | 19 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 57 | 132/wk | active |
-| 20 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 56 | 648/wk | active |
-| 21 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 55 | 93 ★ | active |
-| 22 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 55 | 482 ★ | active |
+| 20 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 55 | 93 ★ | active |
+| 21 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 55 | 482 ★ | active |
+| 22 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
 | 23 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 54 | 702/wk | active |
 | 24 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 52 | 68 ★ | active |
 | 25 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 49 | 61 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 38 | 4 ★ | active |
 | 40 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 37 | 9 ★ | active |
 
-Showing the top 40 of 554. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 559. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

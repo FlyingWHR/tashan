@@ -3,10 +3,10 @@
  "all": {
   "full": 1126,
   "grade": 3816,
-  "n": 127491,
-  "scan": 9802,
-  "score": 81559,
-  "task": 5483
+  "n": 128689,
+  "scan": 9890,
+  "score": 82318,
+  "task": 5516
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 25,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 47,
+  "tasked_pct": 48,
   "tier": "top1000"
  },
  "queue": [
@@ -48,7 +48,7 @@
    "name": "agent-install"
   },
   {
-   "downloads": 2785468,
+   "downloads": 2720995,
    "id": "pkg:fallow",
    "kind": "npm",
    "missing": [
@@ -161,6 +161,16 @@
    "name": "@tanstack/ai-mcp"
   },
   {
+   "downloads": 213335,
+   "id": "pkg:@azure-devops/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@azure-devops/mcp"
+  },
+  {
    "downloads": 182844,
    "id": "pkg:@modelcontextprotocol/server-slack",
    "kind": "npm",
@@ -225,16 +235,6 @@
     "grade"
    ],
    "name": "@oh-my-pi/pi-mnemopi"
-  },
-  {
-   "downloads": 141745,
-   "id": "pkg:@azure-devops/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@azure-devops/mcp"
   },
   {
    "downloads": 140788,
@@ -304,13 +304,13 @@
    "name": "nx-mcp"
   },
   {
-   "downloads": 105242,
-   "id": "pkg:@launchdarkly/mcp-server",
+   "downloads": 116688,
+   "id": "pkg:@claude-flow/cli",
    "kind": "npm",
    "missing": [
     "grade"
    ],
-   "name": "@launchdarkly/mcp-server"
+   "name": "@claude-flow/cli"
   },
   {
    "downloads": 105236,
@@ -342,15 +342,6 @@
    "name": "@aikidosec/mcp"
   },
   {
-   "downloads": 102666,
-   "id": "pkg:@claude-flow/cli",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@claude-flow/cli"
-  },
-  {
    "downloads": 101228,
    "id": "pkg:@modelcontextprotocol/server-github",
    "kind": "npm",
@@ -369,6 +360,15 @@
     "task"
    ],
    "name": "agentic-flow"
+  },
+  {
+   "downloads": 93514,
+   "id": "pkg:@launchdarkly/mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@launchdarkly/mcp-server"
   },
   {
    "downloads": 92956,
@@ -410,13 +410,13 @@
    "name": "@currents/mcp"
   },
   {
-   "downloads": 87383,
-   "id": "pkg:@tobilu/qmd",
+   "downloads": 87513,
+   "id": "pkg:@mastra/mcp-docs-server",
    "kind": "npm",
    "missing": [
     "grade"
    ],
-   "name": "@tobilu/qmd"
+   "name": "@mastra/mcp-docs-server"
   }
  ],
  "tiers": {
@@ -426,15 +426,15 @@
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 67
+   "task": 68
   },
   "top1000": {
-   "full": 204,
-   "grade": 252,
+   "full": 201,
+   "grade": 247,
    "n": 1000,
    "scan": 1000,
-   "score": 968,
-   "task": 473
+   "score": 967,
+   "task": 477
   }
  }
 }

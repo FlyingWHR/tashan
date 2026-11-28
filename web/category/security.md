@@ -26,33 +26,33 @@ Ranked by the tashan score
 | 13 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 71 | 6k ★ | active |
 | 14 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 71 | 5k ★ | active |
 | 15 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
-| 16 | [Diffci](https://tashan.sh/capability/pkg-diffci-com-diffci.html) | 71 | 3k/wk | active |
-| 17 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
-| 18 | [Agent Hooks](https://tashan.sh/capability/pkg-pushary-agent-hooks.html) | 69 | 7k/wk | active |
+| 16 | [Saktum Check](https://tashan.sh/capability/pkg-saktum.html) | 71 | 3k/wk | active |
+| 17 | [Diffci](https://tashan.sh/capability/pkg-diffci-com-diffci.html) | 71 | 3k/wk | active |
+| 18 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
 | 19 | [Jenkins](https://tashan.sh/capability/pkg-kud-mcp-jenkins.html) | 69 | 2k/wk | active |
-| 20 | [EchelonGraph CVE & Exposure](https://tashan.sh/capability/pkg-echelongraph-mcp.html) | 69 | 1k/wk | active |
-| 21 | [Shield Kya](https://tashan.sh/capability/pkg-shield-agent-kya.html) | 69 | 1k/wk | active |
-| 22 | [Mcpfusion](https://tashan.sh/capability/pkg-mcpfusion-core.html) | 69 | 1k/wk | active |
-| 23 | [Relay Remotify](https://tashan.sh/capability/pkg-remotify-mcp.html) | 68 | 1k/wk | active |
-| 24 | [Crispparse](https://tashan.sh/capability/pkg-crispparse-mcp.html) | 68 | 1k/wk | active |
-| 25 | [1Claw Vault](https://tashan.sh/capability/pkg-1claw-mcp.html) | 67 | 867/wk | active |
-| 26 | [Spurvik](https://tashan.sh/capability/pkg-spurvik-mcp-server.html) | 67 | 823/wk | active |
-| 27 | [Airlock: Permissions-Aware MCP Gateway](https://tashan.sh/capability/pkg-airlock-bot.html) | 67 | 497/wk | active |
-| 28 | [Agent Skill Creator](https://tashan.sh/capability/plugin-francyjglisboa-agent-skill-creator-agent-skill-creator.html) | 66 | 2k ★ | active |
-| 29 | [Ghost](https://tashan.sh/capability/plugin-ghostsecurity-skills-ghost.html) | 65 | 447 ★ | active |
-| 30 | [Supply Chain Guard](https://tashan.sh/capability/pkg-supply-chain-guard.html) | 65 | 1k/wk | active |
-| 31 | [Iblai](https://tashan.sh/capability/pkg-iblai-mcp.html) | 65 | 559/wk | active |
-| 32 | [Decoy](https://tashan.sh/capability/pkg-decoy-mcp-server.html) | 65 | 550/wk | active |
-| 33 | [Stet](https://tashan.sh/capability/pkg-stet-cli.html) | 65 | 458/wk | active |
-| 34 | [Jazz AI](https://tashan.sh/capability/pkg-jazz-ai.html) | 64 | 3k/wk | active |
-| 35 | [Fullcourtdefense CLI](https://tashan.sh/capability/pkg-fullcourtdefense-cli.html) | 64 | 2k/wk | active |
-| 36 | [Hip3pulse](https://tashan.sh/capability/pkg-hip3pulse.html) | 64 | 907/wk | active |
-| 37 | [Achromat Machine Operational Memory](https://tashan.sh/capability/pkg-achromat-ai-mcp-server.html) | 64 | 696/wk | active |
-| 38 | [Provared MCP executor](https://tashan.sh/capability/pkg-provared-mcp-executor.html) | 64 | 617/wk | active |
-| 39 | [Ingravity Autonomous EVM Security & DeFi Guard ($0.01 x402 v2)](https://tashan.sh/capability/pkg-ingravity-security.html) | 64 | 608/wk | active |
-| 40 | [Repomagpie](https://tashan.sh/capability/pkg-repomagpie.html) | 64 | 371/wk | active |
+| 20 | [Crispparse](https://tashan.sh/capability/pkg-crispparse-mcp.html) | 69 | 2k/wk | active |
+| 21 | [EchelonGraph CVE & Exposure](https://tashan.sh/capability/pkg-echelongraph-mcp.html) | 69 | 1k/wk | active |
+| 22 | [Shield Kya](https://tashan.sh/capability/pkg-shield-agent-kya.html) | 69 | 1k/wk | active |
+| 23 | [Agent Hooks](https://tashan.sh/capability/pkg-pushary-agent-hooks.html) | 68 | 7k/wk | active |
+| 24 | [Coldpin](https://tashan.sh/capability/pkg-coldpin.html) | 68 | 2k/wk | active |
+| 25 | [Relay Remotify](https://tashan.sh/capability/pkg-remotify-mcp.html) | 68 | 1k/wk | active |
+| 26 | [Mcpfusion](https://tashan.sh/capability/pkg-mcpfusion-core.html) | 68 | 1k/wk | active |
+| 27 | [1Claw Vault](https://tashan.sh/capability/pkg-1claw-mcp.html) | 67 | 867/wk | active |
+| 28 | [Spurvik](https://tashan.sh/capability/pkg-spurvik-mcp-server.html) | 67 | 823/wk | active |
+| 29 | [Agent Skill Creator](https://tashan.sh/capability/plugin-francyjglisboa-agent-skill-creator-agent-skill-creator.html) | 66 | 2k ★ | active |
+| 30 | [Airlock: Permissions-Aware MCP Gateway](https://tashan.sh/capability/pkg-airlock-bot.html) | 66 | 497/wk | active |
+| 31 | [Ghost](https://tashan.sh/capability/plugin-ghostsecurity-skills-ghost.html) | 65 | 447 ★ | active |
+| 32 | [Supply Chain Guard](https://tashan.sh/capability/pkg-supply-chain-guard.html) | 65 | 1k/wk | active |
+| 33 | [Cyphos Guard](https://tashan.sh/capability/pkg-cyphos-guard-mcp.html) | 65 | 1k/wk | active |
+| 34 | [Iblai](https://tashan.sh/capability/pkg-iblai-mcp.html) | 65 | 559/wk | active |
+| 35 | [Decoy](https://tashan.sh/capability/pkg-decoy-mcp-server.html) | 65 | 550/wk | active |
+| 36 | [Stet](https://tashan.sh/capability/pkg-stet-cli.html) | 65 | 458/wk | active |
+| 37 | [Jazz AI](https://tashan.sh/capability/pkg-jazz-ai.html) | 64 | 3k/wk | active |
+| 38 | [Fullcourtdefense CLI](https://tashan.sh/capability/pkg-fullcourtdefense-cli.html) | 64 | 2k/wk | active |
+| 39 | [Hip3pulse](https://tashan.sh/capability/pkg-hip3pulse.html) | 64 | 907/wk | active |
+| 40 | [Breakra](https://tashan.sh/capability/pkg-breakra.html) | 64 | 706/wk | active |
 
-Showing the top 40 of 1,020. The full ranked shelf is at https://tashan.sh/category/security.html.
+Showing the top 40 of 1,027. The full ranked shelf is at https://tashan.sh/category/security.html.
 
 ## What these numbers are not
 

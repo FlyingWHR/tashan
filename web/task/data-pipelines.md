@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 51 | 23 ★ | active |
 | 9 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 51 | 34 ★ | active |
 | 10 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 50 | 32 ★ | active |
-| 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 49 | 100 ★ | active |
+| 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 48 | 100 ★ | active |
 | 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 39 | 1 ★ | active |
 | 13 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 37 | 4 ★ | active |
 | 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 65 | 6k ★ | active |
@@ -44,7 +44,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 70 | 2k/wk | active |
 | 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 56 | 436/wk | active |
 | 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 55 | 138/wk | active |
-| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 53 | 36 ★ | active |
+| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 52 | 36 ★ | active |
 | 35 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 46 | 243/wk | active |
 | 36 | [Moysklad](https://tashan.sh/capability/pkg-theyahia-moysklad-mcp.html) | 36 | 100/wk | active |
 

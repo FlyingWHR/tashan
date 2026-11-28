@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [NexTool MCP for GLPI](https://tashan.sh/capability/pkg-nextoolsolutions-mcp-glpi.html) | 63 | 534/wk | active |
 | 9 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 58 | 369/wk | active |
 | 10 | [Bridge](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 54 | 450/wk | active |
-| 11 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 53 | 875/wk | active |
+| 11 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 52 | 875/wk | active |
 | 12 | [Quick Desk](https://tashan.sh/capability/pkg-quick-desk-mcp.html) | 40 | 202/wk | active |
 | 13 | [Casemargin](https://tashan.sh/capability/pkg-casemargin-mcp-server.html) | 39 | 124/wk | active |
 | 14 | [Tomticket](https://tashan.sh/capability/pkg-mcp-tomticket.html) | 37 | 68/wk | active |

@@ -12,20 +12,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 895k/wk | active |
-| 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 41 | 7 ★ | active |
+| 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
 | 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 39 | 163 ★ | active |
 | 4 | [Qmd Ja](https://tashan.sh/capability/plugin-joycodetech-qmd-ja-qmd-ja.html) | 38 | 3 ★ | active |
 | 5 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 37 | 12 ★ | active |
-| 6 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 35 | 28 ★ | active |
+| 6 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 | 7 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
-| 8 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 53 | 68 ★ | active |
+| 8 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 52 | 68 ★ | active |
 | 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 50 | 104 ★ | active |
-| 10 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 49 | 758/wk | abandoned |
+| 10 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 758/wk | abandoned |
 | 11 | [Pixeltable](https://tashan.sh/capability/plugin-pixeltable-pixeltable-skill-pixeltable.html) | 43 | 5 ★ | active |
 | 12 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 39 | 20 ★ | active |
 | 13 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 38 | 3 ★ | abandoned |
 | 14 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 38 | 20 ★ | abandoned |
-| 15 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 37 | 51 ★ | active |
+| 15 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 36 | 51 ★ | active |
 | 16 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 34 | 25 ★ | active |
 | 17 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 78 | 11k/wk | active |
 | 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 74 | 9k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 2k/wk | active |
 | 40 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 52 | 326/wk | active |
 
-Showing the top 40 of 112. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 111. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

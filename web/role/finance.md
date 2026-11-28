@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 52 | 363/wk | active |
 | 2 | [Vulcan](https://tashan.sh/capability/plugin-ellipsis-labs-vulcan-cli-vulcan.html) | 44 | 18 ★ | active |
-| 3 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 50 | 49 ★ | active |
+| 3 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 49 | 49 ★ | active |
 | 4 | [Credyt](https://tashan.sh/capability/plugin-credyt-ai-skills-credyt.html) | 44 | 53 ★ | stable |
 | 5 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 44 | 17 ★ | active |
 | 6 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 41 | 12 ★ | active |
@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 39 | 2 ★ | active |
 | 22 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 39 | 4 marketplaces | active |
 | 23 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 39 | 4 marketplaces | active |
-| 24 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 39 | 3 ★ | active |
+| 24 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
 | 25 | [Followrabbit](https://tashan.sh/capability/plugin-followrabbit-ai-awesome-rabbit-followrabbit.html) | 37 | 2 ★ | active |
 | 26 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 62 | 339/wk | active |
 | 27 | [Hilan](https://tashan.sh/capability/pkg-hilan-mcp.html) | 37 | 49/wk | active |
@@ -44,7 +44,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 53 | 3k/wk | active |
 | 32 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 43 | 262/wk | active |
 | 33 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 41 | 95/wk | active |
-| 34 | [Jp Corporate ID](https://tashan.sh/capability/pkg-mcp-jp-corporate-id.html) | 37 | 138/wk | active |
+| 34 | [Jp Corporate ID](https://tashan.sh/capability/pkg-mcp-jp-corporate-id.html) | 36 | 138/wk | active |
 | 35 | [Agent402.Tools: payments and trust for AI agents](https://tashan.sh/capability/pkg-agent402-mcp.html) | 54 | 458/wk | active |
 | 36 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 51 | 242/wk | active |
 | 37 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 49 | 189/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 45 | 142/wk | active |
 | 40 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 44 | 302/wk | active |
 
-Showing the top 40 of 150. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 147. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

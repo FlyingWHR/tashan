@@ -18,9 +18,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 54 | 98 ★ | active |
 | 6 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 54 | 722/wk | active |
 | 7 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 52 | 326 ★ | active |
-| 8 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 52 | 541/wk | active |
-| 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 52 | 304/wk | active |
-| 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 52 | 281/wk | active |
+| 8 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 52 | 304/wk | active |
+| 9 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 52 | 281/wk | active |
+| 10 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 51 | 541/wk | active |
 | 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 50 | 22 ★ | active |
 | 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 50 | 44 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 46 | 21 ★ | active |
@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 35 | 6 ★ | active |
 | 24 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 35 | 5 ★ | active |
 | 25 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 32 | 12 ★ | active |
-| 26 | [Rugproof](https://tashan.sh/capability/plugin-omermaksutii-rugproof-rugproof.html) | 31 | 9 ★ | active |
+| 26 | [Rugproof](https://tashan.sh/capability/plugin-omermaksutii-rugproof-rugproof.html) | 30 | 9 ★ | active |
 | 27 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 28 | [Claude Security](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-claude-security.html) | 46 | 2 marketplaces | — |
 | 29 | [Jfrog](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-jfrog.html) | 46 | 2 marketplaces | — |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 55 | 276 ★ | active |
 | 40 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 47 | 11 ★ | active |
 
-Showing the top 40 of 120. The full ranked shelf is at https://tashan.sh/task/security-review.html.
+Showing the top 40 of 118. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 
 ## What these numbers are not
 

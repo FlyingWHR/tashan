@@ -30,17 +30,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Sap Sqlscript](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sqlscript.html) | 42 | 1 marketplaces | — |
 | 18 | [MongoDB · mongodb](https://tashan.sh/capability/plugin-mongodb-agent-skills-mongodb.html) | 57 | 164 ★ | active |
 | 19 | [Firestore Native](https://tashan.sh/capability/plugin-gemini-cli-extensions-firestore-native-firestore-native.html) | 50 | 30 ★ | active |
-| 20 | [Spanner](https://tashan.sh/capability/plugin-gemini-cli-extensions-spanner-spanner.html) | 49 | 19 ★ | active |
+| 20 | [Spanner](https://tashan.sh/capability/plugin-gemini-cli-extensions-spanner-spanner.html) | 48 | 19 ★ | active |
 | 21 | [Oracledb](https://tashan.sh/capability/plugin-gemini-cli-extensions-oracledb-oracledb.html) | 47 | 10 ★ | active |
 | 22 | [ClickHouse · clickhouse](https://tashan.sh/capability/plugin-clickhouse-clickhouse-claude-code-plugin-clickhouse.html) | 45 | 5 ★ | active |
 | 23 | [Bigtable](https://tashan.sh/capability/plugin-googlecloudplatform-cloud-bigtable-ecosystem-bigtable.html) | 44 | 20 ★ | active |
 | 24 | [Azure SQL Developer](https://tashan.sh/capability/plugin-microsoft-azure-sql-database-container-azure-sql-developer.html) | 42 | 6 ★ | active |
-| 25 | [Supabase · supabase-community](https://tashan.sh/capability/plugin-supabase-community-supabase-plugin-supabase.html) | 41 | 9 ★ | active |
-| 26 | [Planetscale](https://tashan.sh/capability/plugin-planetscale-claude-plugin-planetscale.html) | 40 | 4 ★ | active |
+| 25 | [Planetscale](https://tashan.sh/capability/plugin-planetscale-claude-plugin-planetscale.html) | 40 | 4 ★ | active |
+| 26 | [Supabase · supabase-community](https://tashan.sh/capability/plugin-supabase-community-supabase-plugin-supabase.html) | 40 | 9 ★ | active |
 | 27 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 40 | 6 ★ | active |
 | 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 36 | 3 ★ | active |
 | 29 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 71 | 3k/wk | active |
-| 30 | [Prodcheck](https://tashan.sh/capability/pkg-prodcheck.html) | 50 | 282/wk | active |
+| 30 | [Prodcheck](https://tashan.sh/capability/pkg-prodcheck.html) | 49 | 282/wk | active |
 | 31 | [Sqlserver](https://tashan.sh/capability/pkg-cevelas-mcp-sqlserver.html) | 40 | 82/wk | active |
 
 ## What these numbers are not

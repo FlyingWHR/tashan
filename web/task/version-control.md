@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Gk CLI](https://tashan.sh/capability/pkg-gitkraken-gk.html) | 71 | 44k/wk | active |
 | 4 | [Project Knowledge](https://tashan.sh/capability/pkg-project-knowledge.html) | 47 | 182/wk | active |
 | 5 | [Gitpin](https://tashan.sh/capability/pkg-gitpin.html) | 42 | 208/wk | active |
-| 6 | [Udacity Commit](https://tashan.sh/capability/pkg-mcp-udacity-commit.html) | 37 | 50/wk | active |
+| 6 | [Udacity Commit](https://tashan.sh/capability/pkg-mcp-udacity-commit.html) | 36 | 50/wk | active |
 | 7 | [Perforce](https://tashan.sh/capability/plugin-tjboudreaux-cc-plugin-perforce-perforce.html) | 19 | 8 ★ | abandoned |
 | 8 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 68 | 878/wk | active |
 | 9 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 60 | 211 ★ | active |
 | 10 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 55 | 426/wk | active |
 | 11 | [Git Why](https://tashan.sh/capability/pkg-alliecatowo-git-why.html) | 54 | 751/wk | active |
-| 12 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 53 | 389/wk | active |
+| 12 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 52 | 389/wk | active |
 | 13 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 52 | 347/wk | active |
 | 14 | [Gitwand](https://tashan.sh/capability/pkg-gitwand-mcp.html) | 52 | 214/wk | active |
 | 15 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 51 | 538/wk | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Merge Conflict Forecaster](https://tashan.sh/capability/pkg-merge-conflict-forecaster-mcp.html) | 42 | 123/wk | active |
 | 26 | [Worktree Orbit](https://tashan.sh/capability/pkg-worktree-orbit-mcp.html) | 42 | 105/wk | active |
 | 27 | [Overleaf](https://tashan.sh/capability/pkg-mcp-server-overleaf.html) | 42 | 57/wk | active |
-| 28 | [Atlassian Bitbucket](https://tashan.sh/capability/pkg-aashari-mcp-server-atlassian-bitbucket.html) | 41 | 10k/wk | abandoned |
+| 28 | [Atlassian Bitbucket](https://tashan.sh/capability/pkg-aashari-mcp-server-atlassian-bitbucket.html) | 40 | 9k/wk | abandoned |
 | 29 | [Midsummer Sol](https://tashan.sh/capability/pkg-midsummer-sol.html) | 39 | 33/wk | active |
 
 ## What these numbers are not

@@ -32,17 +32,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Prompt Engineering Skills](https://tashan.sh/capability/plugin-treylom-prompt-engineering-skills-prompt-engineering-skills.html) | 52 | 168 ★ | active |
 | 20 | [Co Dialectic](https://tashan.sh/capability/plugin-thewhyman-prompt-engineering-in-action-co-dialectic.html) | 40 | 9 ★ | active |
 | 21 | [Contextecf Codeledger](https://tashan.sh/capability/pkg-contextecf-codeledger.html) | 49 | 283/wk | active |
-| 22 | [Claude Prompts](https://tashan.sh/capability/pkg-claude-prompts.html) | 44 | 110/wk | active |
-| 23 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 41 | 60/wk | active |
-| 24 | [Forkmind](https://tashan.sh/capability/pkg-forkmind.html) | 40 | 143/wk | active |
-| 25 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 40 | 81/wk | active |
+| 22 | [Claude Prompts](https://tashan.sh/capability/pkg-claude-prompts.html) | 43 | 110/wk | active |
+| 23 | [Forkmind](https://tashan.sh/capability/pkg-forkmind.html) | 40 | 143/wk | active |
+| 24 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 40 | 81/wk | active |
+| 25 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 40 | 60/wk | active |
 | 26 | [Slimdex](https://tashan.sh/capability/pkg-slimdex-mcp.html) | 37 | 127/wk | active |
 | 27 | [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 87 | 52k/wk | active |
 | 28 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 54 | 473/wk | active |
 | 29 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 53 | 2k/wk | active |
 | 30 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 52 | 69k/wk | abandoned |
-| 31 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 52 | 1k/wk | active |
-| 32 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 51 | 225/wk | active |
+| 31 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 51 | 1k/wk | active |
+| 32 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 50 | 225/wk | active |
 | 33 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 47 | 233/wk | active |
 | 34 | [Cortex · danielblomma](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 44 | 153/wk | active |
 | 35 | [Odin](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 42 | 34 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Freshcontext](https://tashan.sh/capability/pkg-freshcontext-mcp.html) | 38 | 76/wk | active |
 | 40 | [Ctxfile](https://tashan.sh/capability/pkg-ctxfile.html) | 37 | 104/wk | active |
 
-Showing the top 40 of 132. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 131. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

@@ -27,16 +27,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 71 | 51k ★ | active |
 | 8 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 26k/wk | active |
 | 9 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 65 | 2k ★ | active |
-| 10 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 62 | 2k/wk | active |
+| 10 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 61 | 2k/wk | active |
 | 11 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 59 | 1k ★ | active |
-| 12 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 56 | 914/wk | active |
+| 12 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 55 | 914/wk | active |
 | 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
 | 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 49 | 53 ★ | active |
 | 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 47 | 315/wk | active |
 | 16 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 46 | 28 ★ | active |
 | 17 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 45 | 302 ★ | active |
 | 18 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 44 | 40 ★ | active |
-| 19 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 44 | 660 ★ | active |
+| 19 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 43 | 660 ★ | active |
 | 20 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 41 | 15 ★ | active |
 | 21 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 40 | 155 ★ | active |
 | 22 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 38 | 3 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 39 | 43/wk | active |
 | 40 | [Frank Grimes](https://tashan.sh/capability/plugin-misfitdev-claude-plugins-frank-grimes.html) | 39 | 2 ★ | active |
 
-Showing the top 40 of 195. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 197. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

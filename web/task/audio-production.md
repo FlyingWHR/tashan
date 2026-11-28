@@ -19,12 +19,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 42 | 130/wk | active |
 | 7 | [Chutes Media](https://tashan.sh/capability/pkg-chutes-media-mcp.html) | 41 | 98/wk | active |
 | 8 | [Uploadcheck](https://tashan.sh/capability/pkg-drantoniou-uploadcheck-mcp.html) | 40 | 92/wk | active |
-| 9 | [Gemini TTS](https://tashan.sh/capability/pkg-runapi-ai-gemini-tts-mcp.html) | 39 | 198/wk | active |
-| 10 | [Cursor Chat Bridge](https://tashan.sh/capability/pkg-cursor-telegram-chat.html) | 39 | 44/wk | active |
+| 9 | [Cursor Chat Bridge](https://tashan.sh/capability/pkg-cursor-telegram-chat.html) | 39 | 44/wk | active |
+| 10 | [Gemini TTS](https://tashan.sh/capability/pkg-runapi-ai-gemini-tts-mcp.html) | 38 | 198/wk | active |
 | 11 | [Distribea](https://tashan.sh/capability/pkg-distribea-mcp.html) | 38 | 98/wk | active |
 | 12 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 38 | 57/wk | active |
 | 13 | [Agentphone](https://tashan.sh/capability/pkg-agentphone-mcp.html) | 37 | 144/wk | active |
-| 14 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 81 | 13k/wk | active |
+| 14 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 80 | 13k/wk | active |
 | 15 | [Audio](https://tashan.sh/capability/pkg-audio.html) | 76 | 3k/wk | active |
 | 16 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 9k/wk | active |
 | 17 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 68 | 791/wk | active |
@@ -33,26 +33,26 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Speak When Done](https://tashan.sh/capability/pkg-speak-when-done.html) | 57 | 342/wk | active |
 | 21 | [Klakix](https://tashan.sh/capability/pkg-klakix-mcp.html) | 53 | 137/wk | active |
 | 22 | [Apimodels](https://tashan.sh/capability/pkg-apimodels-mcp.html) | 52 | 725/wk | active |
-| 23 | [Showtime](https://tashan.sh/capability/pkg-faviovazquez-showtime-mcp.html) | 51 | 425/wk | active |
-| 24 | [Prx](https://tashan.sh/capability/pkg-prx-mcp.html) | 50 | 559/wk | active |
-| 25 | [Podcast Guest CRM](https://tashan.sh/capability/pkg-podcast-guest-crm-cli.html) | 50 | 315/wk | active |
+| 23 | [Faktry](https://tashan.sh/capability/pkg-faktry-mcp.html) | 52 | 88/wk | active |
+| 24 | [Showtime](https://tashan.sh/capability/pkg-faviovazquez-showtime-mcp.html) | 51 | 425/wk | active |
+| 25 | [Prx](https://tashan.sh/capability/pkg-prx-mcp.html) | 50 | 559/wk | active |
 | 26 | [Agentvibes](https://tashan.sh/capability/pkg-agentvibes.html) | 49 | 914/wk | active |
-| 27 | [Jovie](https://tashan.sh/capability/pkg-jovie-cli.html) | 49 | 298/wk | active |
-| 28 | [Vidofy](https://tashan.sh/capability/pkg-vidofy-mcp.html) | 47 | 337/wk | active |
-| 29 | [Mac Voice](https://tashan.sh/capability/pkg-mac-voice-mcp.html) | 47 | 317/wk | active |
-| 30 | [Atlascloud](https://tashan.sh/capability/pkg-atlascloud-mcp.html) | 47 | 314/wk | active |
-| 31 | [Blubrry](https://tashan.sh/capability/pkg-blubrry-mcp.html) | 47 | 266/wk | active |
-| 32 | [Simplecast](https://tashan.sh/capability/pkg-simplecast-mcp.html) | 47 | 265/wk | active |
-| 33 | [Keepsimp](https://tashan.sh/capability/pkg-keepsimp-mcp.html) | 47 | 21/wk | active |
-| 34 | [Lexu](https://tashan.sh/capability/pkg-lexu-mcp.html) | 46 | 293/wk | active |
-| 35 | [Audius](https://tashan.sh/capability/pkg-audius-mcp.html) | 46 | 276/wk | active |
-| 36 | [Musicbrainz](https://tashan.sh/capability/pkg-musicbrainz-mcp.html) | 46 | 249/wk | active |
-| 37 | [Discogs](https://tashan.sh/capability/pkg-mrfentmen-discogs-mcp.html) | 46 | 226/wk | active |
-| 38 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 46 | 208/wk | active |
-| 39 | [Listenbrainz](https://tashan.sh/capability/pkg-listenbrainz-mcp.html) | 46 | 203/wk | active |
-| 40 | [Upnext](https://tashan.sh/capability/pkg-upnext-mcp.html) | 45 | 254/wk | active |
+| 27 | [Podcast Guest CRM](https://tashan.sh/capability/pkg-podcast-guest-crm-cli.html) | 49 | 315/wk | active |
+| 28 | [Jovie](https://tashan.sh/capability/pkg-jovie-cli.html) | 49 | 298/wk | active |
+| 29 | [Vidofy](https://tashan.sh/capability/pkg-vidofy-mcp.html) | 47 | 337/wk | active |
+| 30 | [Mac Voice](https://tashan.sh/capability/pkg-mac-voice-mcp.html) | 47 | 317/wk | active |
+| 31 | [Atlascloud](https://tashan.sh/capability/pkg-atlascloud-mcp.html) | 47 | 314/wk | active |
+| 32 | [Blubrry](https://tashan.sh/capability/pkg-blubrry-mcp.html) | 47 | 266/wk | active |
+| 33 | [Simplecast](https://tashan.sh/capability/pkg-simplecast-mcp.html) | 47 | 265/wk | active |
+| 34 | [Keepsimp](https://tashan.sh/capability/pkg-keepsimp-mcp.html) | 47 | 21/wk | active |
+| 35 | [Lexu](https://tashan.sh/capability/pkg-lexu-mcp.html) | 46 | 293/wk | active |
+| 36 | [Audius](https://tashan.sh/capability/pkg-audius-mcp.html) | 46 | 276/wk | active |
+| 37 | [Musicbrainz](https://tashan.sh/capability/pkg-musicbrainz-mcp.html) | 46 | 249/wk | active |
+| 38 | [Discogs](https://tashan.sh/capability/pkg-mrfentmen-discogs-mcp.html) | 46 | 226/wk | active |
+| 39 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 46 | 208/wk | active |
+| 40 | [Listenbrainz](https://tashan.sh/capability/pkg-listenbrainz-mcp.html) | 46 | 203/wk | active |
 
-Showing the top 40 of 69. The full ranked shelf is at https://tashan.sh/task/audio-production.html.
+Showing the top 40 of 70. The full ranked shelf is at https://tashan.sh/task/audio-production.html.
 
 ## What these numbers are not
 

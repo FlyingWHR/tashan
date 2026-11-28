@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Apollo · adelaidasofia](https://tashan.sh/capability/plugin-adelaidasofia-apollo-mcp-apollo-mcp.html) | 34 | 3 ★ | active |
 | 3 | [Ghl Command](https://tashan.sh/capability/pkg-elitedcs-ghl-mcp.html) | 65 | 4k/wk | active |
 | 4 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 54 | 558 ★ | active |
-| 5 | [Gongio](https://tashan.sh/capability/pkg-gongio-mcp.html) | 52 | 4k/wk | active |
+| 5 | [Gongio](https://tashan.sh/capability/pkg-gongio-mcp.html) | 53 | 5k/wk | active |
 | 6 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 50 | 18 ★ | active |
 | 7 | [Zoominfo](https://tashan.sh/capability/plugin-zoominfo-zoominfo-mcp-plugin-zoominfo.html) | 42 | 3 ★ | active |
 | 8 | [Lusha](https://tashan.sh/capability/plugin-lusha-oss-lusha-mcp-plugin-lusha.html) | 41 | 3 ★ | active |
@@ -23,9 +23,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 61 | 417 ★ | active |
 | 11 | [Carta CRM](https://tashan.sh/capability/plugin-carta-plugins-carta-crm.html) | 38 | 3 marketplaces | active |
 | 12 | [Boondmanager](https://tashan.sh/capability/pkg-boondmanager-mcp-server.html) | 51 | 152/wk | active |
-| 13 | [Attio](https://tashan.sh/capability/pkg-attio-mcp.html) | 39 | 382/wk | abandoned |
+| 13 | [Attio](https://tashan.sh/capability/pkg-attio-mcp.html) | 38 | 382/wk | abandoned |
 | 14 | [Leadbay](https://tashan.sh/capability/pkg-leadbay-mcp.html) | 59 | 958/wk | active |
-| 15 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 43 | 210/wk | active |
+| 15 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 42 | 210/wk | active |
 | 16 | [Vruum](https://tashan.sh/capability/pkg-vruum-mcp.html) | 40 | 277/wk | active |
 | 17 | [Rdstation CRM](https://tashan.sh/capability/pkg-rdstation-crm-mcp.html) | 40 | 258/wk | active |
 | 18 | [Acculynx CLI](https://tashan.sh/capability/pkg-opsrev-acculynx-cli.html) | 36 | 47/wk | active |
@@ -35,10 +35,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 52 | 374/wk | active |
 | 23 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 52 | 284/wk | active |
 | 24 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 51 | 589/wk | active |
-| 25 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 48 | 236/wk | active |
+| 25 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 47 | 236/wk | active |
 | 26 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 45 | 346/wk | active |
-| 27 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 45 | 156/wk | active |
-| 28 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 45 | 115/wk | active |
+| 27 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 45 | 115/wk | active |
+| 28 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 44 | 156/wk | active |
 | 29 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 43 | 341/wk | active |
 | 30 | [Hubertino: Google Maps leads](https://tashan.sh/capability/pkg-hubertino-mcp-server.html) | 42 | 98/wk | active |
 | 31 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 42 | 60/wk | active |

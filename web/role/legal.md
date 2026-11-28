@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 69 | 9k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 7k/wk | active |
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 52 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 49 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Graph Aave](https://tashan.sh/capability/pkg-graph-aave-mcp.html) | 39 | 154/wk | active |
 | 35 | [Vorim](https://tashan.sh/capability/pkg-vorim-mcp-server.html) | 37 | 87/wk | active |
 | 36 | [Cyberaudit Skill](https://tashan.sh/capability/pkg-cyberaudit-skill.html) | 37 | 37/wk | active |
-| 37 | [Zentric Protocol](https://tashan.sh/capability/pkg-zentric-protocol-mcp.html) | 36 | 108/wk | active |
-| 38 | [Kasbah](https://tashan.sh/capability/pkg-yobekasbah-mcp-server.html) | 36 | 94/wk | active |
-| 39 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
-| 40 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
+| 37 | [Kasbah](https://tashan.sh/capability/pkg-yobekasbah-mcp-server.html) | 36 | 94/wk | active |
+| 38 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
+| 39 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
+| 40 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 73 | 15k ★ | active |
 
-Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/role/legal.html.
+Showing the top 40 of 96. The full ranked shelf is at https://tashan.sh/role/legal.html.
 
 ## What these numbers are not
 

@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Aiterm](https://tashan.sh/capability/pkg-aiterm-mcp.html) | 74 | 11k/wk | active |
+| 1 | [Aiterm](https://tashan.sh/capability/pkg-aiterm-mcp.html) | 74 | 10k/wk | active |
 | 2 | [Claude Hud](https://tashan.sh/capability/plugin-jarrodwatts-claude-hud-claude-hud.html) | 70 | 27k ★ | active |
 | 3 | [Nah](https://tashan.sh/capability/plugin-manuelschipper-nah-nah.html) | 56 | 457 ★ | active |
 | 4 | [Claudish](https://tashan.sh/capability/pkg-claudish.html) | 50 | 267/wk | active |
@@ -26,14 +26,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 39 | 163 ★ | active |
 | 14 | [Agented](https://tashan.sh/capability/plugin-frane-agented-agented.html) | 37 | 5 ★ | active |
 | 15 | [Mr Meeseeks](https://tashan.sh/capability/plugin-thephw-claude-meseeks-mr-meeseeks.html) | 36 | 79 ★ | active |
-| 16 | [Cc Suite](https://tashan.sh/capability/plugin-xiaolai-cc-suite-cc-suite.html) | 35 | 29 ★ | active |
+| 16 | [Cc Suite](https://tashan.sh/capability/plugin-xiaolai-cc-suite-cc-suite.html) | 34 | 29 ★ | active |
 | 17 | [Proxy](https://tashan.sh/capability/pkg-mcp-proxy.html) | 79 | 930k/wk | active |
 | 18 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 77 | 488k/wk | active |
 | 19 | [Pi MCP Adapter](https://tashan.sh/capability/pkg-pi-mcp-adapter.html) | 73 | 483k/wk | active |
 | 20 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 73 | 5k/wk | active |
 | 21 | [Remote](https://tashan.sh/capability/pkg-mcp-remote.html) | 72 | 720k/wk | active |
 | 22 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 72 | 103k/wk | active |
-| 23 | [Codeam CLI](https://tashan.sh/capability/pkg-codeam-cli.html) | 69 | 2k/wk | active |
+| 23 | [Codeam CLI](https://tashan.sh/capability/pkg-codeam-cli.html) | 68 | 2k/wk | active |
 | 24 | [Token Optimizer](https://tashan.sh/capability/plugin-alexgreensh-token-optimizer-token-optimizer.html) | 63 | 2k ★ | active |
 | 25 | [Privateer Agent](https://tashan.sh/capability/pkg-privateer-agent.html) | 63 | 325/wk | active |
 | 26 | [Skillfish](https://tashan.sh/capability/pkg-skillfish.html) | 58 | 7k/wk | active |

@@ -23,11 +23,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [HuggingFace Skills](https://tashan.sh/capability/plugin-huggingface-skills-huggingface-skills.html) | 70 | 11k ★ | active |
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 69 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 40 | 5 ★ | active |
-| 13 | [Setup](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 13 repos | active |
-| 14 | [Skill Creator](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 11 repos | active |
+| 13 | [Setup](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 14 repos | active |
+| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 5 repos | active |
 | 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 60 | 218 ★ | active |
 | 16 | [Nexus Agents](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 44 | 16 ★ | active |
-| 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 46 | 158/wk | active |
+| 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 45 | 158/wk | active |
 | 18 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 51 | 216/wk | active |
 | 19 | [Mcpscope](https://tashan.sh/capability/pkg-mcpscope.html) | 42 | 300/wk | active |
 | 20 | [Evals](https://tashan.sh/capability/pkg-cyanheads-evals-mcp-server.html) | 42 | 224/wk | active |

@@ -25,13 +25,13 @@ Ranked by the tashan score
 | 12 | [Local](https://tashan.sh/capability/pkg-local-mcp.html) | 73 | 6k/wk | active |
 | 13 | [Bitbucket](https://tashan.sh/capability/pkg-nexus2520-bitbucket-mcp-server.html) | 73 | 6k/wk | active |
 | 14 | [Brilliant Directories](https://tashan.sh/capability/pkg-brilliant-directories-mcp.html) | 72 | 4k/wk | active |
-| 15 | [Monday API](https://tashan.sh/capability/pkg-mondaydotcomorg-monday-api-mcp.html) | 72 | 4k/wk | active |
-| 16 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 72 | 4k/wk | active |
-| 17 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 2k/wk | active |
-| 18 | [Qmd · tobi](https://tashan.sh/capability/plugin-tobi-qmd-qmd.html) | 71 | 29k ★ | active |
-| 19 | [Jira](https://tashan.sh/capability/pkg-atlassian-dc-mcp-jira.html) | 71 | 6k/wk | active |
-| 20 | [Bitbucket · atlassian-dc-mcp](https://tashan.sh/capability/pkg-atlassian-dc-mcp-bitbucket.html) | 70 | 5k/wk | active |
-| 21 | [Confluence](https://tashan.sh/capability/pkg-atlassian-dc-mcp-confluence.html) | 70 | 5k/wk | active |
+| 15 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 72 | 4k/wk | active |
+| 16 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 2k/wk | active |
+| 17 | [Qmd · tobi](https://tashan.sh/capability/plugin-tobi-qmd-qmd.html) | 71 | 29k ★ | active |
+| 18 | [Jira](https://tashan.sh/capability/pkg-atlassian-dc-mcp-jira.html) | 71 | 6k/wk | active |
+| 19 | [Monday API](https://tashan.sh/capability/pkg-mondaydotcomorg-monday-api-mcp.html) | 71 | 4k/wk | active |
+| 20 | [Confluence](https://tashan.sh/capability/pkg-atlassian-dc-mcp-confluence.html) | 70 | 5k/wk | active |
+| 21 | [Bitbucket · atlassian-dc-mcp](https://tashan.sh/capability/pkg-atlassian-dc-mcp-bitbucket.html) | 70 | 4k/wk | active |
 | 22 | [Jira Stdio](https://tashan.sh/capability/pkg-mcp-jira-stdio.html) | 70 | 2k/wk | active |
 | 23 | [Linkbreakers](https://tashan.sh/capability/pkg-linkbreakers-mcp.html) | 70 | 2k/wk | active |
 | 24 | [Anyforge](https://tashan.sh/capability/pkg-anyforge-mcp-server.html) | 70 | 2k/wk | active |
@@ -39,20 +39,20 @@ Ranked by the tashan score
 | 26 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 26k/wk | active |
 | 27 | [Hevy](https://tashan.sh/capability/pkg-hevy-mcp.html) | 69 | 2k/wk | active |
 | 28 | [WireCat ydisk](https://tashan.sh/capability/pkg-wirecat-yandex-disk-cli.html) | 69 | 2k/wk | active |
-| 29 | [Chorus](https://tashan.sh/capability/plugin-chorus-aidlc-chorus-chorus.html) | 68 | 1k ★ | active |
-| 30 | [Apple Notes](https://tashan.sh/capability/pkg-apple-notes-mcp.html) | 68 | 6k/wk | active |
-| 31 | [Linear CLI](https://tashan.sh/capability/plugin-schpet-linear-cli-linear-cli.html) | 67 | 964 ★ | active |
-| 32 | [Polarion](https://tashan.sh/capability/pkg-polarion-mcp.html) | 67 | 1k/wk | active |
-| 33 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 65 | 695/wk | active |
-| 34 | [Mediawiki](https://tashan.sh/capability/pkg-professional-wiki-mediawiki-mcp-server.html) | 65 | 685/wk | active |
-| 35 | [Agentome](https://tashan.sh/capability/pkg-agentome.html) | 64 | 890/wk | active |
-| 36 | [Zotero](https://tashan.sh/capability/pkg-xevos117-mcp-zotero.html) | 64 | 545/wk | active |
-| 37 | [Asana Gate](https://tashan.sh/capability/pkg-asana-gate.html) | 64 | 488/wk | active |
-| 38 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 63 | 911 ★ | active |
-| 39 | [Shortcut](https://tashan.sh/capability/pkg-shortcut-mcp.html) | 63 | 17k/wk | active |
-| 40 | [Gsheets](https://tashan.sh/capability/pkg-mcp-gsheets.html) | 63 | 5k/wk | active |
+| 29 | [Zoteus](https://tashan.sh/capability/pkg-oscardvs-zoteus.html) | 69 | 1k/wk | active |
+| 30 | [Chorus](https://tashan.sh/capability/plugin-chorus-aidlc-chorus-chorus.html) | 68 | 1k ★ | active |
+| 31 | [Apple Notes](https://tashan.sh/capability/pkg-apple-notes-mcp.html) | 68 | 6k/wk | active |
+| 32 | [Linear CLI](https://tashan.sh/capability/plugin-schpet-linear-cli-linear-cli.html) | 67 | 964 ★ | active |
+| 33 | [Polarion](https://tashan.sh/capability/pkg-polarion-mcp.html) | 67 | 1k/wk | active |
+| 34 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 65 | 695/wk | active |
+| 35 | [Mediawiki](https://tashan.sh/capability/pkg-professional-wiki-mediawiki-mcp-server.html) | 65 | 685/wk | active |
+| 36 | [Ailist](https://tashan.sh/capability/pkg-ailist-mcp-server.html) | 64 | 913/wk | active |
+| 37 | [Agentome](https://tashan.sh/capability/pkg-agentome.html) | 64 | 890/wk | active |
+| 38 | [Zotero](https://tashan.sh/capability/pkg-xevos117-mcp-zotero.html) | 64 | 545/wk | active |
+| 39 | [Asana Gate](https://tashan.sh/capability/pkg-asana-gate.html) | 64 | 488/wk | active |
+| 40 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 63 | 911 ★ | active |
 
-Showing the top 40 of 608. The full ranked shelf is at https://tashan.sh/category/productivity.html.
+Showing the top 40 of 598. The full ranked shelf is at https://tashan.sh/category/productivity.html.
 
 ## What these numbers are not
 

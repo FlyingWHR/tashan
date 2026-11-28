@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 69 | 9k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 7k/wk | active |
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 52 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 49 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
@@ -35,24 +35,24 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 41 | 150/wk | active |
 | 23 | [Lexvibe](https://tashan.sh/capability/pkg-lexvibe-mcp.html) | 40 | 81/wk | active |
 | 24 | [Graph Aave](https://tashan.sh/capability/pkg-graph-aave-mcp.html) | 39 | 154/wk | active |
-| 25 | [Zentric Protocol](https://tashan.sh/capability/pkg-zentric-protocol-mcp.html) | 36 | 108/wk | active |
-| 26 | [Kasbah](https://tashan.sh/capability/pkg-yobekasbah-mcp-server.html) | 36 | 94/wk | active |
-| 27 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
-| 28 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 73 | 15k ★ | active |
-| 29 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 71 | 6k ★ | active |
-| 30 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 61 | 377/wk | active |
-| 31 | [Vanguard Frontier Agentic · VincentChuWaiChow](https://tashan.sh/capability/plugin-vincentchuwaichow-vanguard-frontier-agentic-vanguard-frontier-agentic.html) | 58 | 26 ★ | active |
-| 32 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 53 | 369/wk | active |
-| 33 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 51 | 383/wk | active |
-| 34 | [Solana X402 Compliance](https://tashan.sh/capability/pkg-msantagiulianab-x402-mcp-server.html) | 48 | 141/wk | active |
-| 35 | [Consent Proof Record Lint](https://tashan.sh/capability/pkg-readystack-consent-proof-record-lint.html) | 47 | 336/wk | active |
-| 36 | [Ges](https://tashan.sh/capability/pkg-greenarmor-ges-mcp-server.html) | 47 | 225/wk | active |
-| 37 | [H1veframework](https://tashan.sh/capability/pkg-h1veframework-cli.html) | 46 | 73/wk | active |
-| 38 | [Helio](https://tashan.sh/capability/pkg-gethelio-proxy.html) | 46 | 54/wk | active |
-| 39 | [Epa](https://tashan.sh/capability/pkg-cyanheads-epa-mcp-server.html) | 44 | 172/wk | active |
-| 40 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 43 | 31 ★ | active |
+| 25 | [Kasbah](https://tashan.sh/capability/pkg-yobekasbah-mcp-server.html) | 36 | 94/wk | active |
+| 26 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
+| 27 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 73 | 15k ★ | active |
+| 28 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 71 | 6k ★ | active |
+| 29 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 61 | 377/wk | active |
+| 30 | [Vanguard Frontier Agentic · VincentChuWaiChow](https://tashan.sh/capability/plugin-vincentchuwaichow-vanguard-frontier-agentic-vanguard-frontier-agentic.html) | 57 | 26 ★ | active |
+| 31 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 53 | 369/wk | active |
+| 32 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 51 | 383/wk | active |
+| 33 | [Solana X402 Compliance](https://tashan.sh/capability/pkg-msantagiulianab-x402-mcp-server.html) | 48 | 141/wk | active |
+| 34 | [Ges](https://tashan.sh/capability/pkg-greenarmor-ges-mcp-server.html) | 47 | 225/wk | active |
+| 35 | [Consent Proof Record Lint](https://tashan.sh/capability/pkg-readystack-consent-proof-record-lint.html) | 46 | 336/wk | active |
+| 36 | [H1veframework](https://tashan.sh/capability/pkg-h1veframework-cli.html) | 46 | 73/wk | active |
+| 37 | [Helio](https://tashan.sh/capability/pkg-gethelio-proxy.html) | 46 | 54/wk | active |
+| 38 | [Epa](https://tashan.sh/capability/pkg-cyanheads-epa-mcp-server.html) | 44 | 172/wk | active |
+| 39 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 43 | 31 ★ | active |
+| 40 | [Compliance · yaktool-compliance-mcp](https://tashan.sh/capability/pkg-yaktool-compliance-mcp.html) | 43 | 187/wk | active |
 
-Showing the top 40 of 53. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
+Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
 
 ## What these numbers are not
 
