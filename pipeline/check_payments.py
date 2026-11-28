@@ -90,16 +90,27 @@ def buy_constants():
     return dict(re.findall(r"^\s*(monthly|annual):\s*\"(polar_cl_[A-Za-z0-9_]+)\"", js, re.M))
 
 
-def success_url_of(link):
-    """Follow the buy link to its checkout session and read the configured success_url."""
-    status, body, headers = get(link)
-    nxt = hop(link, headers)
-    if status in (301, 302, 303, 307, 308) and nxt:
-        status, body, headers = get(nxt)
+PRO_LICENCE_BENEFIT = "80bd4f50-7004-4f79-9a67-102ea9bd8257"
+
+
+def checkout_session(link):
+    status, _, headers = get(link)
+    destination = urllib.parse.urlsplit(hop(link, headers) or "")
+    match = re.fullmatch(r"/checkout/(polar_c_[A-Za-z0-9]+)", destination.path)
+    if status not in (301, 302, 303, 307, 308) or destination.netloc != "polar.sh" or not match:
+        return None
+    status, body, _ = get("https://api.polar.sh/v1/checkouts/client/" + match[1])
     if status != 200:
-        return None, f"checkout page returned HTTP {status}"
-    m = re.search(r'success_url\\?"\s*:\s*\\?"([^"\\]+)', body)
-    return (m.group(1) if m else None), None
+        return None
+    try:
+        return json.loads(body)
+    except ValueError:
+        return None
+
+
+def grants_pro(session):
+    return any(b.get("type") == "license_keys" and b.get("id") == PRO_LICENCE_BENEFIT
+               for b in (session.get("product") or {}).get("benefits", []))
 
 
 def main():
@@ -137,16 +148,27 @@ def main():
 
         # And the field that redirect exists to repair. Read from Polar's own checkout page, so
         # this is the configuration as it really is, not as we hope we set it.
-        su, err = success_url_of(link)
-        if err:
-            record(WARN, f"the {plan} checkout returns the checkout id", err)
-        elif su and "{CHECKOUT_ID}" in su or (su and re.search(r"[?&](id|checkout_id)=", su)):
-            record(PASS, f"the {plan} checkout returns the checkout id to /api/checkout")
-        else:
-            record(FAIL, f"the {plan} checkout returns the checkout id to /api/checkout",
-                   f"success_url is {su!r} — no id, so /api/checkout never runs and the customer "
-                   f"is asked to paste a key.\n        /api/buy should have repaired this. Check "
-                   f"POLAR_ORG_TOKEN can write checkout links, then re-run.")
+        session = checkout_session(link)
+        if not session:
+            record(FAIL, f"Polar serves a verifiable {plan} checkout session")
+            continue
+        callback = urllib.parse.urlsplit(session.get("success_url") or "")
+        params = urllib.parse.parse_qs(callback.query)
+        handoff = (callback.scheme, callback.netloc, callback.path) == ("https", "tashan.sh", "/api/checkout") and any(
+            session.get("id") and params.get(key) == [session["id"]] for key in ("id", "checkout_id"))
+        record(PASS if handoff else FAIL, f"the {plan} checkout returns the checkout id to /api/checkout")
+        record(PASS if grants_pro(session) else FAIL, f"the {plan} purchase grants the Tashan Pro licence",
+               "Attach the existing tashan Pro licence key benefit to this product in Polar.")
+        check_id = session.get("id")
+        if not check_id or session.get("status") != "open":
+            record(FAIL, f"Polar issued a fresh unpaid {plan} checkout")
+            continue
+        st, _, response_headers = get(f"{BASE}/api/checkout?checkout_id=" + urllib.parse.quote(check_id, safe=""))
+        location = urllib.parse.urlsplit(hop(BASE, response_headers) or "")
+        refused = (st in (302, 303) and location.path == "/welcome" and
+                   urllib.parse.parse_qs(location.query).get("e") == ["unpaid"] and
+                   "set-cookie" not in {key.lower() for key in response_headers})
+        record(PASS if refused else FAIL, f"Tashan reads the real unpaid {plan} checkout and withholds access")
 
     # 2. OUR SIDE OF THE HAND-OFF. Must exist, and must refuse a forged id without leaking a session.
     status, body, hdrs = get(f"{BASE}/api/checkout?id=chk_definitely_not_real_000")
@@ -378,18 +400,18 @@ def main():
             pass
         judged = any(m in why for m in ("invalid_", "insufficient", "expired", "nonce",
                                         "authorization", "signature", "funds"))
-        if judged:
-            record(PASS, "a payment is actually verified end to end",
+        if st4 == 402 and judged:
+            record(PASS, "the facilitator rejects an invalid payment authorization",
                    f"the facilitator judged it: {why}")
         elif "credential_rejected" in why:
-            record(FAIL, "a payment is actually verified end to end",
+            record(FAIL, "the facilitator rejects an invalid payment authorization",
                    "the facilitator REFUSED OUR CREDENTIAL (401/403). Check X402_CDP_KEY_ID and "
                    "X402_CDP_KEY_SECRET, and that the key's algorithm is Ed25519.")
         elif "unreachable" in why:
-            record(FAIL, "a payment is actually verified end to end",
+            record(FAIL, "the facilitator rejects an invalid payment authorization",
                    "the facilitator was never reached — check X402_FACILITATOR is a valid URL.")
         else:
-            record(FAIL, "a payment is actually verified end to end",
+            record(FAIL, "the facilitator rejects an invalid payment authorization",
                    f"unrecognised refusal: {why!r} — no caller can pay until this is a payment-side "
                    f"reason.")
 
@@ -418,13 +440,9 @@ def main():
 
 
 def _selftest():
-    # The parse that matters: reading a success_url out of a checkout page's embedded JSON.
-    body = r'{"id":"x","success_url\":\"https://tashan.sh/welcome.html\",\"other\":1}'
-    m = re.search(r'success_url\\?"\s*:\s*\\?"([^"\\]+)', body)
-    assert m and m.group(1) == "https://tashan.sh/welcome.html", m
-    good = r'"success_url\":\"https://tashan.sh/api/checkout?id={CHECKOUT_ID}\"'
-    m2 = re.search(r'success_url\\?"\s*:\s*\\?"([^"\\]+)', good)
-    assert m2 and "{CHECKOUT_ID}" in m2.group(1)
+    assert grants_pro({"product": {"benefits": [{"id": PRO_LICENCE_BENEFIT, "type": "license_keys"}]}})
+    assert not grants_pro({"product": {"benefits": []}})
+    assert not grants_pro({"product": {"benefits": [{"id": "another", "type": "license_keys"}]}})
     links = checkout_links()
     assert links, "entitlements.json must name at least one buy link"
     consts = buy_constants()

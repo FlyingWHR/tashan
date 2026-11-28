@@ -71,6 +71,7 @@ def visible_text(html):
     # those rows is a third-party server literally named "X402 Trust". Flagging a publisher's own
     # product name teaches you to skip the guard, which is the failure this file is about. The
     # capability-name cell is dropped; every word we wrote around it is still scanned.
+    html = re.sub(r"<(b|span) data-publisher-name>.*?</\1>", " ", html, flags=re.S)
     html = re.sub(r'<a class="cap__link"[^>]*>.*?</a>', " ", html, flags=re.S)
     html = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
     html = re.sub(r"<style.*?</style>", " ", html, flags=re.S)
@@ -98,6 +99,16 @@ def js_strings(src):
 
 def main():
     fail = []
+
+    # A publisher can name a tool "maintenance-planning". The authored sentence
+    # around the name must still be checked by the same release guard.
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    from gen_changes import render
+    sample = ("pkg:sample", "2026-11-28", "abandoned", "info",
+              "maintenance-planning now needs maintenance", "", "", "maintenance-planning", 30)
+    _, page = render([sample], {"abandoned": 1}, "2026-11-28")
+    copy = visible_text(page)
+    assert "maintenance-planning" not in copy and "needs maintenance" in copy
 
     # Only sources we author. The ~5,800 generated pages embed third-party names and descriptions —
     # a capability really is called "remote-system-maintenance", and another really does describe

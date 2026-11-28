@@ -64,6 +64,13 @@ const asciiSig = await sign(ID, NOW, BODY, new TextEncoder().encode(SECRET_B64))
 ok("secret used as raw ASCII instead of decoded base64 fails",
    !(await verify(SECRET_B64, hdr(ID, NOW, `v1,${asciiSig}`), BODY, NOW)).ok);
 
+// July's production endpoint still signs with the full prefixed UTF-8 string.
+const legacySecret = "whsec_" + SECRET_B64;
+const legacyMac = await sign(ID, NOW, BODY, new TextEncoder().encode(legacySecret));
+ok("Polar legacy signing scheme verifies", (await verify(legacySecret, hdr(ID, NOW, `v1,${legacyMac}`), BODY, NOW)).ok);
+ok("legacy signature rejects a changed body", !(await verify(legacySecret, hdr(ID, NOW, `v1,${legacyMac}`), BODY + " ", NOW)).ok);
+ok("a timestamp with trailing characters is refused", !(await verify(legacySecret, hdr(ID, NOW + "x", `v1,${legacyMac}`), BODY, NOW)).ok);
+
 // --- helpers ---------------------------------------------------------------------------------
 ok("safeEqual true for equal", safeEqual("abc", "abc"));
 ok("safeEqual false for different length", !safeEqual("abc", "abcd"));

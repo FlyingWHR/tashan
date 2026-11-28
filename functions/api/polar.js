@@ -7,11 +7,8 @@
 //   webhook-timestamp  unix seconds, replay window enforced below
 //   webhook-signature  one or more space-separated "v1,<base64 hmac-sha256>" values
 //
-// THE DETAIL THAT BREAKS HAND-ROLLED VERIFIERS: Polar's webhook secret is BASE64-ENCODED, and the HMAC
-// key is those decoded bytes — not the ASCII of the string you copied out of the dashboard. Their SDKs
-// hide this; we have no SDK because zero-dependency is a deliberate property of this repo, so it is
-// done explicitly here. Getting it wrong fails closed (every delivery 403s), which is the safe
-// direction but looks exactly like a misconfigured secret.
+// Polar signs older endpoints with the full UTF-8 whsec_ string. New endpoints and reset
+// secrets use the base64-decoded suffix. See https://polar.sh/docs/integrate/webhooks/delivery.
 //
 // Setup is documented in docs/PAYMENTS.md. The endpoint must stay publicly reachable and must never
 // sit behind auth middleware — Polar does not follow redirects and disables an endpoint after 10
@@ -47,29 +44,23 @@ export async function verify(secret, headers, body, nowS) {
   const id = headers["webhook-id"], ts = headers["webhook-timestamp"], sig = headers["webhook-signature"];
   if (!secret || !id || !ts || !sig) return { ok: false, why: "missing signature headers" };
 
-  const t = parseInt(ts, 10);
-  if (!Number.isFinite(t)) return { ok: false, why: "bad timestamp" };
-  if (Math.abs(nowS - t) > TOLERANCE_S) return { ok: false, why: "timestamp outside tolerance" };
+  if (!/^\d+$/.test(ts)) return { ok: false, why: "bad timestamp" };
+  if (Math.abs(nowS - Number(ts)) > TOLERANCE_S) return { ok: false, why: "timestamp outside tolerance" };
 
-  // Standard Webhooks secrets are conventionally prefixed; the prefix is not part of the key material.
-  const raw = secret.startsWith("whsec_") ? secret.slice(6) : secret;
-  let keyBytes;
+  const encoder = new TextEncoder();
+  const prefixed = secret.startsWith("whsec_");
+  const keys = [];
   try {
-    keyBytes = b64ToBytes(raw);
-  } catch {
-    return { ok: false, why: "secret is not valid base64" };
-  }
-  const key = await crypto.subtle.importKey("raw", keyBytes, { name: "HMAC", hash: "SHA-256" },
-                                            false, ["sign"]);
-  const mac = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${id}.${t}.${body}`));
-  const expected = bytesToB64(mac);
-
-  // The header can carry several signatures (secret rotation) — any one matching is a pass.
-  for (const part of sig.split(" ")) {
-    const c = part.indexOf(",");
-    if (c > 0 && part.slice(0, c) === "v1" && safeEqual(part.slice(c + 1), expected)) {
-      return { ok: true };
-    }
+    const decoded = b64ToBytes(prefixed ? secret.slice(6) : secret);
+    if (decoded.length) keys.push(decoded);
+  } catch { /* Legacy secrets can contain characters outside standard base64. */ }
+  if (prefixed && secret.length > 6) keys.push(encoder.encode(secret));
+  const message = encoder.encode(`${id}.${ts}.${body}`);
+  const signatures = sig.split(" ").filter(part => part.startsWith("v1,")).map(part => part.slice(3));
+  for (const bytes of keys) {
+    const key = await crypto.subtle.importKey("raw", bytes, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const expected = bytesToB64(await crypto.subtle.sign("HMAC", key, message));
+    if (signatures.some(signature => safeEqual(signature, expected))) return { ok: true };
   }
   return { ok: false, why: "no matching v1 signature" };
 }

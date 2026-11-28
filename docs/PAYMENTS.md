@@ -109,9 +109,9 @@ binding must not 5xx, because **Polar disables an endpoint after 10 consecutive 
 
 ### Three things that bite
 
-1. **The secret is base64.** The HMAC key is the *decoded bytes*, not the ASCII of the string you copied.
-   The SDKs hide this; we have no SDK, so `polar.js` decodes explicitly. Getting it wrong fails closed —
-   every delivery 403s, which looks identical to a wrong secret. `polar.test.mjs` pins this case.
+1. **Keep the full signing secret.** Polar's legacy endpoints use the UTF-8 bytes of the full
+   `whsec_` value. Endpoints created or reset from 8 September 2026 use the base64-decoded suffix.
+   The receiver supports both formats. [Polar delivery documentation](https://polar.sh/docs/integrate/webhooks/delivery)
 2. **The raw body must be hashed, not re-serialised JSON.** `JSON.parse` → `JSON.stringify` changes key
    order, whitespace and unicode escapes, and the signature never matches again. `polar.js` reads
    `await request.text()` once and signs that.

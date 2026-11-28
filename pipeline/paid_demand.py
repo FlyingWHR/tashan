@@ -103,8 +103,11 @@ def read_cohort(addresses, get, transfers=False):
     meta = get("{ _meta { hasIndexingErrors block { number timestamp } } }")["_meta"]
     if meta.get("hasIndexingErrors") is not False:
         raise ValueError("Subgraph reports indexing errors")
-    block = int(meta["block"]["number"])
-    stamp = int(meta["block"]["timestamp"])
+    try:
+        block = int(meta["block"]["number"])
+        stamp = int(meta["block"]["timestamp"])
+    except (KeyError, TypeError, ValueError) as error:
+        raise ValueError("Missing or invalid indexed block metadata") from error
     if block <= 0 or stamp <= 0 or stamp > datetime.now(timezone.utc).timestamp() + 600:
         raise ValueError("Invalid indexed block")
     found = {}
@@ -553,6 +556,12 @@ def _selftest():
             return {"_meta": {"hasIndexingErrors": False, "block": {"number": 42, "timestamp": 1700000000}}}
         return {"x402AddressSummaries": []}
     sample = [f"0x{i:040x}" for i in range(BATCH + 1)]
+    try:
+        read_cohort(sample, lambda _: {"_meta": {"hasIndexingErrors": False, "block": {"number": 1, "timestamp": None}}})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("A missing indexed timestamp must use the unavailable-source fallback")
     found, block = read_cohort(sample, fixed_block)
     assert not found and block["number"] == 42 and len(queries) == 3
     assert all("block: { number: 42 }" in q for q in queries[1:])

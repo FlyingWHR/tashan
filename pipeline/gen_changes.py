@@ -215,12 +215,15 @@ def render(evs, t, generated, live=None):
             href = ("/capability/" + slug + ".html") if (live is None or slug in live) else None
             title = ('<a class="link" href="' + esc(href) + '">' + esc(label) + "</a>") if href \
                 else esc(label)
+            # Mark upstream names separately from the words we use for a measurement.
+            publisher_name = '<span data-publisher-name>' + esc(label) + '</span>'
+            change_text = publisher_name + esc(what[len(label):]) if what.startswith(label + " ") else esc(what)
             h.append(
                 '<li class="chg__i chg__i--' + esc(sev or "info") + '">'
                 + '<span class="chg__k mono">' + esc(HEADLINE.get(kind, kind.replace("_", " "))) + "</span> "
-                + "<b>" + title + "</b>"
+                + '<b data-publisher-name>' + title + "</b>"
                 + ('<span class="chg__s mono o-70"> · ' + str(int(score)) + "</span>" if score else "")
-                + '<p class="chg__w">' + esc(what) + "</p>"
+                + '<p class="chg__w">' + change_text + "</p>"
                 + ('<p class="mnote chg__y o-70">' + esc(why) + "</p>" if why else "")
                 + ('<p class="mnote chg__a mono fs-sm">' + esc(action) + "</p>" if action else "")
                 + "</li>")
