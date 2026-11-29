@@ -1,0 +1,98 @@
+{
+  "task": "Find the commit by subject and list every changed path",
+  "commit": "8647547ffef349f0b90fa14d74a54a31d25b840e",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "source_commit": "b780aeb54ce2a2465e41196b0e8964c46d321e76",
+  "observed_at": "2026-11-29T04:32:14.257308+00:00",
+  "usd_per_million": {
+    "input": "0.40",
+    "cached_input": "0.10",
+    "output": "1.60"
+  },
+  "variants": {
+    "original": {
+      "correct": true,
+      "calls": [
+        "recent_commits",
+        "changed_files"
+      ],
+      "requests": [
+        {
+          "input_tokens": 123,
+          "cached_input_tokens": 0,
+          "output_tokens": 12,
+          "usd_at_list_rates": "0.0000684"
+        },
+        {
+          "input_tokens": 4029,
+          "cached_input_tokens": 0,
+          "output_tokens": 36,
+          "usd_at_list_rates": "0.0016692"
+        },
+        {
+          "input_tokens": 4093,
+          "cached_input_tokens": 3840,
+          "output_tokens": 57,
+          "usd_at_list_rates": "0.0005764"
+        }
+      ],
+      "usd_at_list_rates": "0.0023140"
+    },
+    "minified": {
+      "correct": true,
+      "calls": [
+        "recent_commits",
+        "changed_files"
+      ],
+      "requests": [
+        {
+          "input_tokens": 123,
+          "cached_input_tokens": 0,
+          "output_tokens": 12,
+          "usd_at_list_rates": "0.0000684"
+        },
+        {
+          "input_tokens": 3255,
+          "cached_input_tokens": 0,
+          "output_tokens": 36,
+          "usd_at_list_rates": "0.0013596"
+        },
+        {
+          "input_tokens": 3315,
+          "cached_input_tokens": 3072,
+          "output_tokens": 57,
+          "usd_at_list_rates": "0.0004956"
+        }
+      ],
+      "usd_at_list_rates": "0.0019236"
+    },
+    "tashan": {
+      "correct": true,
+      "calls": [
+        "recent_commits",
+        "changed_files"
+      ],
+      "requests": [
+        {
+          "input_tokens": 123,
+          "cached_input_tokens": 0,
+          "output_tokens": 12,
+          "usd_at_list_rates": "0.0000684"
+        },
+        {
+          "input_tokens": 2965,
+          "cached_input_tokens": 0,
+          "output_tokens": 36,
+          "usd_at_list_rates": "0.0012436"
+        },
+        {
+          "input_tokens": 3025,
+          "cached_input_tokens": 2816,
+          "output_tokens": 57,
+          "usd_at_list_rates": "0.0004564"
+        }
+      ],
+      "usd_at_list_rates": "0.0017684"
+    }
+  }
+}

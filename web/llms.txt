@@ -200,6 +200,7 @@ One ranked page per job title. These answer "what should I install for a <job>" 
 - [What changed](https://tashan.sh/changes.html) — a dated record of what moved: deprecations, abandonments, install scripts appearing, advisories landing, ownership changing. Built from a series that cannot be backfilled, so no other source can produce it. Also an Atom feed at https://tashan.sh/changes.xml.
 - [Agent payment activity](https://tashan.sh/paid) — Coinbase Bazaar, PayAI and MPP directory coverage, plus cumulative Base USDC receipts at sampled addresses. Coverage, denominators and the source are published in [the data](https://tashan.sh/data/demand.json).
 - [Methodology](https://tashan.sh/methodology.html) — every input, weight and known limitation.
+- [Does compressing MCP tool results save money?](https://tashan.sh/learn/reduce-mcp-tool-output-cost) — measured API costs and break-even volume.
 - [Learn](https://tashan.sh/learn/) — install guides and comparisons, backed by the live ranking.
 - [About](https://tashan.sh/about.html) — who builds this and the payment firewall.
 

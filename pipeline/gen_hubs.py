@@ -842,6 +842,7 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
           # else: a directory of x402 services publishes no evidence about any of them.
           "- [Agent payment activity](" + BASE + "/paid) — Coinbase Bazaar, PayAI and MPP directory coverage, plus cumulative Base USDC receipts at sampled addresses. Coverage, denominators and the source are published in [the data](" + BASE + "/data/demand.json).",
           "- [Methodology](" + BASE + "/methodology.html) — every input, weight and known limitation.",
+          "- [Does compressing MCP tool results save money?](" + BASE + "/learn/reduce-mcp-tool-output-cost) — measured API costs and break-even volume.",
           "- [Learn](" + BASE + "/learn/) — install guides and comparisons, backed by the live ranking.",
           "- [About](" + BASE + "/about.html) — who builds this and the payment firewall.",
           "", "## Citing tashan", "",

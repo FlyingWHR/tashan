@@ -40,6 +40,8 @@ except (OSError, ValueError):
 
 def head(a):
     url = BASE + "/learn/" + a["slug"] + ".html"
+    if a.get("source"):
+        url = chrome.canon(url)
     lds = [
         # dateModified, because these articles are NOT static prose: each one is rebuilt from the
         # export every run, and the ranked tables inside them change when the measurements change.
@@ -50,8 +52,8 @@ def head(a):
         {"@context":"https://schema.org","@type":"Article","headline": a["title"],
          "description": a["desc"], "inLanguage": a.get("lang","en"), "author":{"@type":"Organization","name":"tashan"},
          "publisher":{"@type":"Organization","name":"tashan"}, "mainEntityOfPage": url,
-         "datePublished": GEN_DATE, "dateModified": GEN_DATE,
-         "isBasedOn": BASE + "/methodology.html"},
+         "datePublished": a.get("date", GEN_DATE), "dateModified": a.get("date", GEN_DATE),
+         "isBasedOn": a.get("source", BASE + "/methodology.html")},
         {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"Learn","item": BASE + "/learn/"},
             {"@type":"ListItem","position":2,"name": a["title"], "item": url}]},
@@ -313,8 +315,79 @@ def x402_article(caps):
     }
 
 
+def tool_cost_article():
+    from decimal import Decimal, ROUND_CEILING
+    with open(os.path.join(ROOT, "web/assets/mcp-cost-study.json")) as f:
+        study = json.load(f)
+    cases = study["cases"]
+    cost = lambda run: Decimal(run["usd_at_list_rates"])
+    largest = cases[-1]
+    saving = cost(largest["original"]) - cost(largest["tashan"])
+    over_minified = cost(largest["minified"]) - cost(largest["tashan"])
+    def break_even(delta):
+        return f"{(Decimal(6) / delta).to_integral_value(rounding=ROUND_CEILING):,}"
+    table = ['<table><caption>Cost of one completed lookup in USD at standard API rates</caption>'
+             '<thead><tr><th>Records</th><th>Tool result</th><th>Input tokens</th><th>Output tokens</th>'
+             '<th>Cost (USD)</th><th>Exact answer</th></tr></thead><tbody>']
+    for case in cases:
+        for key, label in [("original", case["original_layout"].capitalize() + " JSON"),
+                           ("minified", "Whitespace removed"), ("tashan", "Tashan table option")]:
+            if key in case:
+                r = case[key]
+                table.append(f'<tr><td>{case["records"]}</td><td>{label}</td><td>{r["input_tokens"]:,}</td>'
+                             f'<td>{r["output_tokens"]}</td><td>{cost(r):.7f}</td>'
+                             f'<td>{"Yes" if r["correct"] else "No"}</td></tr>')
+    table.append("</tbody></table>")
+    with open(os.path.join(ROOT, "web/assets/mcp-agent-cost-study.json")) as f:
+        agent = json.load(f)["variants"]
+    original, minified, packed = [cost(agent[k]) for k in ("original", "minified", "tashan")]
+    delta = original - packed
+    return {
+        "slug": "reduce-mcp-tool-output-cost", "date": study["observed_at"][:10],
+        "source": [BASE + "/assets/mcp-agent-cost-study.json", BASE + "/assets/mcp-cost-study.json"],
+        "title": "Does compressing MCP tool results save money?",
+        "desc": "Compare metered GPT-4.1 mini costs for a Git task using original JSON, whitespace removal and Tashan. Includes results, code and the $6 subscription break-even.",
+        "quick": f'In a two-tool Git task, Tashan cut GPT-4.1 mini API cost by {100 * delta / original:.1f}% '
+                 f'at standard rates, from ${original} to ${packed}. With simple JSON minification the task cost ${minified}. '
+                 'All three runs returned the correct commit and every changed file.',
+        "sections": [
+            {"q": "What did the whole agent task cost?", "body":
+             "<p>On 29 November 2026 we asked the model to find a commit by subject and list every changed file. "
+             "It called the Git history tool, read the matching commit’s changed paths and returned its answer.</p>"
+             "<p>Each run took three model requests and two tool calls. All three included cache hits. "
+             "The totals include cached input, fresh input and output across the complete run.</p>"
+             f"<p>At this workload and rate, {break_even(delta)} comparable tasks per month cover the $6 fee. "
+             f"If you already minify JSON, the added saving was ${minified - packed} per task, "
+             f"so break-even rises to {break_even(minified - packed)} tasks. "
+             '<a href="/assets/mcp-agent-cost-study.json">Per-request usage</a>.</p>'
+             "<p>This was one run per format on public repository data. It measures one workflow and does not establish a typical customer saving.</p>"},
+            {"q": "What did each lookup cost?", "body": "<p>Tashan ran this experiment on " + study["observed_at"][:10]
+             + ". Each request asked for the exact date and subject of one commit in a public Git history. "
+             "</p><p>The same prompt, records, model snapshot and grading rule were used within each group. All seven answers matched both fields.</p>"
+             + "".join(table)},
+            {"q": "How much can one tool response save?", "body":
+             f"<p>At ${saving} saved per 60-record lookup, {break_even(saving)} similar lookups in a month cover $6. "
+             f"</p><p>If your tool already removes JSON whitespace, Tashan saved ${over_minified} more per lookup. "
+             f"That takes {break_even(over_minified)} such lookups to cover $6. A single-record lookup yielded no savings.</p>"
+             "<p>For your own workflow, compare the total API cost of completing the same task with and without compression. "
+             "Count cached input, output, extra calls and retries, check the final answer, then subtract the subscription fee. "
+             "</p><p>With a fixed-price plan, fewer tokens can extend your usage allowance while the monthly bill stays the same.</p>"},
+            {"q": "How can I reproduce the comparison?", "body":
+             "<p>These were single-completion lookups with a supplied tool result. The first two inputs were already minified. "
+             "</p><p>The largest was indented and also tested with whitespace removed. The opt-in Tashan format stores repeated column names once. "
+             "Use your own model and workflow to check the result.</p>"
+             "<p>The seven single-lookup requests had zero cached tokens. The agent task above used cached input. "
+             "We priced those counts at $0.40, $0.10 and $1.60 per million respectively.</p><p>"
+             '<a href="https://developers.openai.com/api/docs/models/gpt-4.1-mini">OpenAI model rates</a> · '
+             '<a href="/assets/mcp-cost-study.json">Download the measurements</a> · '
+             '<a href="https://github.com/FlyingWHR/tashan/blob/main/tools/benchmark-mcp-cost.py">Run the benchmark</a>.</p>'
+             '<p>To check one of your own JSON results locally, <a href="/pricing.html#tokens">try the token counter</a>.</p>'},
+        ],
+    }
+
+
 def build_articles(caps):
-    A = []
+    A = [tool_cost_article()]
     dep = deprecated_article(caps)
     if dep:
         A.append(dep)

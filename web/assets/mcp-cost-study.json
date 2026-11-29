@@ -1,0 +1,74 @@
+{
+  "mode": "provider_usage",
+  "observed_at": "2026-11-29T04:29:30.093192+00:00",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "usd_per_million": {
+    "input": "0.40",
+    "cached_input": "0.10",
+    "output": "1.60"
+  },
+  "source_commit": "b780aeb54ce2a2465e41196b0e8964c46d321e76",
+  "cases": [
+    {
+      "records": 1,
+      "original_layout": "minified",
+      "original": {
+        "input_tokens": 129,
+        "cached_input_tokens": 0,
+        "output_tokens": 34,
+        "correct": true,
+        "usd_at_list_rates": "0.000106"
+      },
+      "tashan": {
+        "input_tokens": 129,
+        "cached_input_tokens": 0,
+        "output_tokens": 34,
+        "correct": true,
+        "usd_at_list_rates": "0.000106"
+      }
+    },
+    {
+      "records": 20,
+      "original_layout": "minified",
+      "tashan": {
+        "input_tokens": 984,
+        "cached_input_tokens": 0,
+        "output_tokens": 32,
+        "correct": true,
+        "usd_at_list_rates": "0.0004448"
+      },
+      "original": {
+        "input_tokens": 1074,
+        "cached_input_tokens": 0,
+        "output_tokens": 32,
+        "correct": true,
+        "usd_at_list_rates": "0.0004808"
+      }
+    },
+    {
+      "records": 60,
+      "original_layout": "indented",
+      "original": {
+        "input_tokens": 3958,
+        "cached_input_tokens": 0,
+        "output_tokens": 35,
+        "correct": true,
+        "usd_at_list_rates": "0.0016392"
+      },
+      "tashan": {
+        "input_tokens": 2894,
+        "cached_input_tokens": 0,
+        "output_tokens": 35,
+        "correct": true,
+        "usd_at_list_rates": "0.0012136"
+      },
+      "minified": {
+        "input_tokens": 3184,
+        "cached_input_tokens": 0,
+        "output_tokens": 35,
+        "correct": true,
+        "usd_at_list_rates": "0.0013296"
+      }
+    }
+  ]
+}
