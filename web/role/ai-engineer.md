@@ -11,24 +11,24 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 - **Agent development** — [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) · tashan score 75
 - **Prompt engineering** — [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) · tashan score 70
-- **Retrieval systems** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 98
+- **Retrieval systems** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 97
 - **Model evaluation** — [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) · tashan score 70
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 895k/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 895k/wk | active |
 | 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 75 | 17k/wk | active |
 | 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 9k/wk | active |
 | 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 54 | 287 ★ | active |
 | 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 51 | 111 ★ | active |
 | 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 47 | 18 ★ | active |
-| 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 47 | 33 ★ | active |
+| 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 46 | 33 ★ | active |
 | 8 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 45 | 19 ★ | active |
 | 9 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 43 | 87 ★ | active |
-| 10 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 41 | 62 ★ | active |
-| 11 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 41 | 7 ★ | active |
+| 10 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 41 | 7 ★ | active |
+| 11 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 40 | 62 ★ | active |
 | 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
 | 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 39 | 163 ★ | active |
 | 14 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 38 | 14 ★ | active |
@@ -46,7 +46,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 70 | 17k ★ | active |
 | 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 69 | 6k ★ | active |
 | 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 69 | 9k ★ | active |
-| 29 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 61 | 426 ★ | active |
+| 29 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 60 | 426 ★ | active |
 | 30 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 57 | 132/wk | active |
 | 31 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 55 | 93 ★ | active |
 | 32 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 55 | 482 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 51 | 61 ★ | active |
 | 40 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 51 | 124 ★ | active |
 
-Showing the top 40 of 808. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 811. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

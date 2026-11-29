@@ -13,12 +13,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 61 | 283/wk | active |
 | 2 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 52 | 326 ★ | active |
-| 3 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 35 | 5 ★ | active |
+| 3 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
 | 4 | [Apiiro](https://tashan.sh/capability/plugin-apiiro-mcp-server-apiiro.html) | 35 | 3 ★ | active |
 | 5 | [Wooyun Legacy](https://tashan.sh/capability/plugin-tanweai-wooyun-legacy-wooyun-legacy.html) | not scored | 2k ★ | abandoned |
 | 6 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 72 | 33k ★ | active |
 | 7 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 71 | 13k ★ | active |
-| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 63 | 379/wk | active |
+| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 62 | 379/wk | active |
 | 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 61 | 432/wk | active |
 | 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 52 | 239/wk | active |
 | 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 51 | 508/wk | active |

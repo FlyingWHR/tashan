@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 - **Knowledge management** — [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) · tashan score 73
 - **Messaging and email** — [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) · tashan score 69
-- **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 83
+- **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 82
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 76
 - **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 87
 - **Process automation** — [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) · tashan score 85
@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 87 | 46k/wk | active |
-| 2 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 83 | 1.7m/wk | active |
+| 2 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 82 | 1.7m/wk | active |
 | 3 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 78 | 5k/wk | active |
 | 4 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 76 | 16k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 73 | 7k/wk | active |
@@ -29,9 +29,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 68 | 1k/wk | active |
 | 8 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
 | 9 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 61 | 1k ★ | active |
-| 10 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 61 | 1k ★ | active |
-| 11 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 57 | 143 ★ | active |
-| 12 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 57 | 542 ★ | active |
+| 10 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 60 | 1k ★ | active |
+| 11 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 57 | 542 ★ | active |
+| 12 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
 | 13 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 56 | 616/wk | active |
 | 14 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 53 | 387/wk | active |
 | 15 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 51 | 80 ★ | active |

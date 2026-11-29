@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Voicenter](https://tashan.sh/capability/plugin-voicenterteam-claude-marketplace-voicenter.html) | 37 | 2 ★ | active |
+| 1 | [Voicenter](https://tashan.sh/capability/plugin-voicenterteam-claude-marketplace-voicenter.html) | 36 | 2 ★ | active |
 | 2 | [Help Scout](https://tashan.sh/capability/pkg-help-scout-mcp-server.html) | 43 | 188/wk | active |
 | 3 | [Freescout](https://tashan.sh/capability/pkg-verygoodplugins-mcp-freescout.html) | 39 | 239/wk | abandoned |
 | 4 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 2k/wk | active |
@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Bridge](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 54 | 450/wk | active |
 | 11 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 52 | 875/wk | active |
 | 12 | [Quick Desk](https://tashan.sh/capability/pkg-quick-desk-mcp.html) | 40 | 202/wk | active |
-| 13 | [Casemargin](https://tashan.sh/capability/pkg-casemargin-mcp-server.html) | 39 | 124/wk | active |
+| 13 | [Casemargin](https://tashan.sh/capability/pkg-casemargin-mcp-server.html) | 38 | 124/wk | active |
 | 14 | [Tomticket](https://tashan.sh/capability/pkg-mcp-tomticket.html) | 37 | 68/wk | active |
 
 ## What these numbers are not

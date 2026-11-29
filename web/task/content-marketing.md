@@ -13,8 +13,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 59 | 388 ★ | active |
 | 2 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 48 | 14 ★ | active |
-| 3 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 47 | 100 ★ | active |
-| 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 46 | 381 ★ | active |
+| 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 46 | 381 ★ | active |
+| 4 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
 | 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 57 | 168 ★ | active |
 | 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
 | 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 47 | 238 ★ | active |
@@ -36,9 +36,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Posteverywhere](https://tashan.sh/capability/pkg-posteverywhere-mcp.html) | 39 | 98/wk | active |
 | 24 | [Socialcrawl](https://tashan.sh/capability/pkg-socialcrawl-mcp.html) | 38 | 133/wk | active |
 | 25 | [Company Social Presence Mapper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-company-social-presence-mapper.html) | 38 | 91/wk | active |
-| 26 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 73 | 51k ★ | active |
+| 26 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 72 | 51k ★ | active |
 | 27 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 71 | 2k/wk | active |
-| 28 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 63 | 654/wk | active |
+| 28 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 62 | 654/wk | active |
 | 29 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 57 | 3k ★ | active |
 | 30 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 55 | 970/wk | active |
 | 31 | [Bulkpublish](https://tashan.sh/capability/pkg-bulkpublish-mcp-server.html) | 55 | 140/wk | active |

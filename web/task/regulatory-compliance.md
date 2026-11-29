@@ -11,25 +11,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 7k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 8k/wk | active |
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 52 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 49 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
 | 5 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 61 | 283/wk | active |
 | 6 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 48 | 284 ★ | active |
 | 7 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 46 | 27 ★ | active |
-| 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 42 | 13 ★ | active |
+| 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
 | 9 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 40 | 82/wk | active |
-| 10 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 36 | 73 ★ | active |
+| 10 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 35 | 73 ★ | active |
 | 11 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 32 | 12 ★ | active |
 | 12 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 13 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 46 | 37 ★ | active |
 | 14 | [Fianu Skills](https://tashan.sh/capability/plugin-fianulabs-fianu-skills-fianu-skills.html) | 36 | 1 ★ | active |
-| 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 35 | 5 ★ | active |
-| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 50 | 514/wk | active |
+| 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
+| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 49 | 514/wk | active |
 | 17 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 41 | 95/wk | active |
 | 18 | [Dingdawg Compliance](https://tashan.sh/capability/pkg-dingdawg-compliance.html) | 39 | 88/wk | active |
-| 19 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 47 | 325/wk | active |
+| 19 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 46 | 325/wk | active |
 | 20 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 44 | 241/wk | active |
 | 21 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 43 | 194/wk | active |
 | 22 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 41 | 150/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 43 | 31 ★ | active |
 | 40 | [Compliance · yaktool-compliance-mcp](https://tashan.sh/capability/pkg-yaktool-compliance-mcp.html) | 43 | 187/wk | active |
 
-Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
+Showing the top 40 of 50. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
 
 ## What these numbers are not
 

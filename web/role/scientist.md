@@ -24,9 +24,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 44 | 4 ★ | active |
 | 12 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 40 | 87/wk | active |
 | 13 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 39 | 5 ★ | active |
-| 14 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 36 | 5 ★ | active |
-| 15 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 36 | 59 ★ | active |
-| 16 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 35 | 9 ★ | active |
+| 14 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 36 | 59 ★ | active |
+| 15 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 35 | 9 ★ | active |
+| 16 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 35 | 5 ★ | active |
 | 17 | [Research Paper Writing](https://tashan.sh/capability/plugin-yuanyuanma03-research-paper-writing-skills-research-paper-writing.html) | 34 | 3 ★ | active |
 | 18 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 34 | 151 ★ | active |
 | 19 | [Math Olympiad](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-math-olympiad.html) | 46 | 2 marketplaces | — |
@@ -34,11 +34,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Sap Hana Ml](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-ml.html) | 42 | 1 marketplaces | — |
 | 22 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
 | 23 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 73 | 45k ★ | active |
-| 24 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 61 | 612/wk | active |
-| 25 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 45 | 243/wk | active |
-| 26 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 43 | 127/wk | active |
-| 27 | [Plos](https://tashan.sh/capability/pkg-plos-mcp.html) | 42 | 104/wk | active |
-| 28 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 41 | 99/wk | active |
+| 24 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 64 | 501/wk | active |
+| 25 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 61 | 612/wk | active |
+| 26 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 44 | 243/wk | active |
+| 27 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 43 | 127/wk | active |
+| 28 | [Plos](https://tashan.sh/capability/pkg-plos-mcp.html) | 42 | 104/wk | active |
+| 29 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 41 | 99/wk | active |
 
 ## What these numbers are not
 

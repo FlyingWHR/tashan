@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 48 | 15 ★ | active |
-| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 19k/wk | active |
+| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 19k/wk | active |
 | 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 62 | 681/wk | active |
 | 4 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 55 | 101 ★ | active |
 | 5 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 53 | 64 ★ | active |
@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 46 | 27 ★ | active |
 | 8 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 45 | 8 ★ | active |
 | 9 | [Parseable](https://tashan.sh/capability/pkg-parseable-parseable-mcp-server.html) | 41 | 91/wk | active |
-| 10 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 38 | 6 ★ | active |
+| 10 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 37 | 6 ★ | active |
 | 11 | [Iris](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 36 | 8 ★ | active |
 | 12 | [Resolve AI](https://tashan.sh/capability/plugin-resolve-ai-oss-resolve-ai-plugins-resolve-ai.html) | 36 | 3 ★ | active |
 | 13 | [Loki](https://tashan.sh/capability/plugin-lexfrei-mcp-loki-loki.html) | 34 | 3 ★ | active |
@@ -31,7 +31,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
 | 19 | [Sap Btp Cloud Logging](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cloud-logging.html) | 42 | 1 marketplaces | — |
 | 20 | [Render](https://tashan.sh/capability/plugin-render-oss-render-plugin-claude-code-render.html) | 37 | 0 ★ | active |
-| 21 | [Railway](https://tashan.sh/capability/plugin-railwayapp-railway-skills-railway.html) | 59 | 300 ★ | active |
+| 21 | [Railway](https://tashan.sh/capability/plugin-railwayapp-railway-skills-railway.html) | 58 | 300 ★ | active |
 | 22 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 49 | 18 ★ | active |
 | 23 | [Claude Code Wakatime](https://tashan.sh/capability/plugin-wakatime-claude-code-wakatime-claude-code-wakatime.html) | 48 | 88 ★ | active |
 | 24 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 46 | 27 ★ | active |

@@ -11,32 +11,32 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 7k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 8k/wk | active |
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 52 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 49 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
 | 5 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 61 | 283/wk | active |
 | 6 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 48 | 284 ★ | active |
 | 7 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 46 | 27 ★ | active |
-| 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 42 | 13 ★ | active |
+| 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
 | 9 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 41 | 4 ★ | active |
 | 10 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 40 | 82/wk | active |
 | 11 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 39 | 46 ★ | active |
-| 12 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 36 | 73 ★ | active |
+| 12 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 35 | 73 ★ | active |
 | 13 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 32 | 12 ★ | active |
 | 14 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 64 | 132k/wk | abandoned |
 | 15 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 16 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 46 | 37 ★ | active |
 | 17 | [Fianu Skills](https://tashan.sh/capability/plugin-fianulabs-fianu-skills-fianu-skills.html) | 36 | 1 ★ | active |
-| 18 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 35 | 5 ★ | active |
-| 19 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 49 | 33 ★ | active |
+| 18 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
+| 19 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 48 | 33 ★ | active |
 | 20 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 41 | 41 ★ | active |
 | 21 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 54 | 536/wk | active |
-| 22 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 50 | 514/wk | active |
+| 22 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 49 | 514/wk | active |
 | 23 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 41 | 95/wk | active |
 | 24 | [Dingdawg Compliance](https://tashan.sh/capability/pkg-dingdawg-compliance.html) | 39 | 88/wk | active |
-| 25 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 51 | 242/wk | active |
-| 26 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 47 | 325/wk | active |
+| 25 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 50 | 242/wk | active |
+| 26 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 46 | 325/wk | active |
 | 27 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 44 | 241/wk | active |
 | 28 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 44 | 328/wk | active |
 | 29 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 43 | 194/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
 | 40 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 73 | 15k ★ | active |
 
-Showing the top 40 of 96. The full ranked shelf is at https://tashan.sh/role/legal.html.
+Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/role/legal.html.
 
 ## What these numbers are not
 

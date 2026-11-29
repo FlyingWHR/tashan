@@ -19,11 +19,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 50 | 109/wk | active |
 | 7 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 48 | 67/wk | active |
 | 8 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 47 | 158/wk | active |
-| 9 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 46 | 352/wk | active |
-| 10 | [Ask Xverum](https://tashan.sh/capability/pkg-xverum-mcp.html) | 46 | 316/wk | active |
-| 11 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 46 | 301/wk | active |
-| 12 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 45 | 1 marketplaces | active |
-| 13 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 45 | 381/wk | active |
+| 9 | [Ask Xverum](https://tashan.sh/capability/pkg-xverum-mcp.html) | 46 | 316/wk | active |
+| 10 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 46 | 301/wk | active |
+| 11 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 45 | 1 marketplaces | active |
+| 12 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 45 | 381/wk | active |
+| 13 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 45 | 352/wk | active |
 | 14 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 44 | 257/wk | active |
 | 15 | [ATS Jobs — open roles and hiring changes](https://tashan.sh/capability/pkg-ats-jobs-mcp.html) | 43 | 187/wk | active |
 | 16 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |
@@ -39,7 +39,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Otame4 Interview](https://tashan.sh/capability/plugin-ficilcom-otame4-work-skills-otame4-interview.html) | 38 | 1 marketplaces | active |
 | 27 | [Otame4 Offer](https://tashan.sh/capability/plugin-ficilcom-otame4-work-skills-otame4-offer.html) | 38 | 1 marketplaces | active |
 | 28 | [Juicedresume](https://tashan.sh/capability/pkg-juicedresume-mcp.html) | 37 | 19/wk | active |
-| 29 | [Osf Data Marketplace](https://tashan.sh/capability/pkg-osf-data-marketplace.html) | 36 | 47/wk | active |
 
 ## What these numbers are not
 

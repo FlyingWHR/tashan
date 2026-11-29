@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 86
-- **Dashboards and reporting** — [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) · tashan score 73
+- **Dashboards and reporting** — [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) · tashan score 74
 
 ## Ranked
 
@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 43 | 87 ★ | active |
 | 6 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 98 | 239k/wk | active |
 | 7 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 86 | 207k/wk | active |
-| 8 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 73 | 42k/wk | active |
+| 8 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 74 | 10k/wk | active |
 | 9 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 57 | 558 ★ | active |
 | 10 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 53 | 64 ★ | active |
 | 11 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 51 | 23 ★ | active |
@@ -33,16 +33,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 47 | 315/wk | active |
 | 16 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 47 | 74 ★ | active |
 | 17 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 44 | 104/wk | active |
-| 18 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 41 | 7 ★ | active |
-| 19 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 41 | 12 ★ | active |
-| 20 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 40 | 6 ★ | active |
+| 18 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 41 | 12 ★ | active |
+| 19 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 40 | 6 ★ | active |
+| 20 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 40 | 7 ★ | active |
 | 21 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 40 | 87/wk | active |
 | 22 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 36 | 59 ★ | active |
 | 23 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 35 | 3 ★ | active |
 | 24 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 34 | 151 ★ | active |
 | 25 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 73 | 6k/wk | active |
-| 26 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 64 | 4k ★ | active |
-| 27 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 61 | 417 ★ | active |
+| 26 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 63 | 4k ★ | active |
+| 27 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 60 | 417 ★ | active |
 | 28 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
 | 29 | [NexQL Postgres](https://tashan.sh/capability/pkg-nexql-mcp.html) | 48 | 367/wk | active |
 | 30 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [RegiaBI apps](https://tashan.sh/capability/pkg-bicharts-chart-mcp.html) | 39 | 70/wk | active |
 | 40 | [Windsor AI](https://tashan.sh/capability/plugin-windsor-ai-claude-windsor-ai-plugin-windsor-ai.html) | 37 | 0 ★ | active |
 
-Showing the top 40 of 190. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 189. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

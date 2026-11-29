@@ -28,38 +28,38 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 26k/wk | active |
 | 9 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 65 | 2k ★ | active |
 | 10 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 61 | 2k/wk | active |
-| 11 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 59 | 1k ★ | active |
+| 11 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 58 | 1k ★ | active |
 | 12 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 55 | 914/wk | active |
 | 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
 | 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 49 | 53 ★ | active |
 | 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 47 | 315/wk | active |
 | 16 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 46 | 28 ★ | active |
-| 17 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 45 | 302 ★ | active |
-| 18 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 44 | 40 ★ | active |
+| 17 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
+| 18 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
 | 19 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 43 | 660 ★ | active |
 | 20 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 41 | 15 ★ | active |
 | 21 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 40 | 155 ★ | active |
 | 22 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 38 | 3 ★ | active |
-| 23 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 36 | 6 ★ | active |
-| 24 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 36 | 7 ★ | abandoned |
-| 25 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
+| 23 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 36 | 7 ★ | abandoned |
+| 24 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
+| 25 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
 | 26 | [Perception First Design](https://tashan.sh/capability/plugin-skovalik-perception-first-design-perception-first-design.html) | 34 | 80 ★ | active |
-| 27 | [Paper Desktop](https://tashan.sh/capability/plugin-paper-design-agent-plugins-paper-desktop.html) | 34 | 11 ★ | active |
-| 28 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 34 | 4 ★ | active |
-| 29 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 33 | 52 ★ | active |
-| 30 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | active |
-| 31 | [Next AI Drawio](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 69 | 34k ★ | active |
-| 32 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 58 | 150 ★ | active |
-| 33 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
-| 34 | [Fullstory](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-fullstory.html) | 46 | 2 marketplaces | — |
-| 35 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
-| 36 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
-| 37 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
-| 38 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 40 | 9 ★ | active |
-| 39 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 39 | 43/wk | active |
-| 40 | [Frank Grimes](https://tashan.sh/capability/plugin-misfitdev-claude-plugins-frank-grimes.html) | 39 | 2 ★ | active |
+| 27 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 34 | 4 ★ | active |
+| 28 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 33 | 52 ★ | active |
+| 29 | [Paper Desktop](https://tashan.sh/capability/plugin-paper-design-agent-plugins-paper-desktop.html) | 33 | 11 ★ | active |
+| 30 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 32 | 10 ★ | active |
+| 31 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
+| 32 | [Next AI Drawio](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 69 | 34k ★ | active |
+| 33 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 58 | 150 ★ | active |
+| 34 | [Frontend Design · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
+| 35 | [Fullstory](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-fullstory.html) | 46 | 2 marketplaces | — |
+| 36 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
+| 37 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
+| 38 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
+| 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 40 | 9 ★ | active |
+| 40 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 39 | 43/wk | active |
 
-Showing the top 40 of 197. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 202. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

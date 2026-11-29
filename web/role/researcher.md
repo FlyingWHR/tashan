@@ -24,8 +24,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 68 | 1k/wk | active |
 | 5 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
 | 6 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 61 | 1k ★ | active |
-| 7 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 57 | 143 ★ | active |
-| 8 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 57 | 542 ★ | active |
+| 7 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 57 | 542 ★ | active |
+| 8 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
 | 9 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 56 | 616/wk | active |
 | 10 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 49 | 367/wk | active |
 | 11 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 47 | 18 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 56 | 452/wk | active |
 | 40 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 55 | 154 ★ | active |
 
-Showing the top 40 of 457. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 456. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

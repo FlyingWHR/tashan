@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 55 | 638/wk | active |
+| 1 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 54 | 638/wk | active |
 | 2 | [Jobo Job Search](https://tashan.sh/capability/pkg-jobo-job-search-mcp.html) | 40 | 300/wk | active |
 | 3 | [JobYap Job Search](https://tashan.sh/capability/pkg-jobyap-mcp.html) | 37 | 167/wk | active |
 | 4 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 61 | 628/wk | active |
@@ -20,10 +20,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 50 | 109/wk | active |
 | 8 | [Aiapplyd](https://tashan.sh/capability/pkg-aiapplyd-mcp.html) | 47 | 275/wk | active |
 | 9 | [Dreamworkhq](https://tashan.sh/capability/pkg-dreamworkhq-mcp.html) | 47 | 84/wk | active |
-| 10 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 46 | 352/wk | active |
-| 11 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 46 | 301/wk | active |
-| 12 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 46 | 221/wk | active |
-| 13 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 45 | 1 marketplaces | active |
+| 10 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 46 | 301/wk | active |
+| 11 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 46 | 221/wk | active |
+| 12 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 45 | 1 marketplaces | active |
+| 13 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 45 | 352/wk | active |
 | 14 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 44 | 257/wk | active |
 | 15 | [FoundRole — AI Job Search & Application Tracker MCP for Claude & ChatGPT](https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp.html) | 44 | 94/wk | active |
 | 16 | [Delx](https://tashan.sh/capability/pkg-delx-mcp-server.html) | 43 | 73/wk | active |

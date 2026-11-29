@@ -18,25 +18,25 @@ Ranked by the tashan score
 | 5 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 5k/wk | active |
 | 6 | [Mempalace](https://tashan.sh/capability/plugin-mempalace-mempalace-mempalace.html) | 72 | 58k ★ | active |
 | 7 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 71 | 9k ★ | active |
-| 8 | [Rigour Labs](https://tashan.sh/capability/pkg-rigour-labs-mcp.html) | 71 | 1k/wk | active |
-| 9 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
+| 8 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
+| 9 | [Rigour Labs](https://tashan.sh/capability/pkg-rigour-labs-mcp.html) | 70 | 928/wk | active |
 | 10 | [Memory · cerefox](https://tashan.sh/capability/pkg-cerefox-memory.html) | 68 | 888/wk | active |
 | 11 | [Brains](https://tashan.sh/capability/pkg-brains-mcp.html) | 67 | 891/wk | active |
 | 12 | [Weft](https://tashan.sh/capability/pkg-weft-canvas.html) | 63 | 866/wk | active |
 | 13 | [Mem9](https://tashan.sh/capability/plugin-mem9-ai-mem9-mem9.html) | 62 | 1k ★ | active |
-| 14 | [Supercompress](https://tashan.sh/capability/pkg-supercompress-proxy.html) | 62 | 2k/wk | active |
+| 14 | [Supercompress](https://tashan.sh/capability/pkg-supercompress-proxy.html) | 59 | 357/wk | active |
 | 15 | [Nephew](https://tashan.sh/capability/pkg-nephew.html) | 59 | 336/wk | active |
 | 16 | [Jevmem](https://tashan.sh/capability/pkg-jevmem.html) | 58 | 158/wk | active |
-| 17 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 57 | 143 ★ | active |
-| 18 | [Flowdot AI](https://tashan.sh/capability/pkg-flowdot-ai-mcp-server.html) | 57 | 546/wk | active |
-| 19 | [Warm](https://tashan.sh/capability/pkg-warm-mcp.html) | 57 | 328/wk | active |
+| 17 | [Warm](https://tashan.sh/capability/pkg-warm-mcp.html) | 57 | 328/wk | active |
+| 18 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
+| 19 | [Flowdot AI](https://tashan.sh/capability/pkg-flowdot-ai-mcp-server.html) | 56 | 546/wk | active |
 | 20 | [Lowdown Proxy](https://tashan.sh/capability/pkg-lowdown-proxy.html) | 55 | 496/wk | active |
-| 21 | [Doc Cheap](https://tashan.sh/capability/pkg-doc-cheap-mcp.html) | 54 | 125/wk | active |
-| 22 | [Google Drive · mcp-z](https://tashan.sh/capability/pkg-mcp-z-mcp-drive.html) | 53 | 349/wk | active |
+| 21 | [Doc Cheap](https://tashan.sh/capability/pkg-doc-cheap-mcp.html) | 53 | 125/wk | active |
+| 22 | [Google Drive · mcp-z](https://tashan.sh/capability/pkg-mcp-z-mcp-drive.html) | 52 | 349/wk | active |
 | 23 | [Knowl](https://tashan.sh/capability/pkg-dat999zx-knowl.html) | 52 | 261/wk | active |
-| 24 | [Sunstone Weave: Local Semantic Code Search](https://tashan.sh/capability/pkg-blackwindow-weave-mcp.html) | 51 | 438/wk | active |
-| 25 | [Gogcli MCP Drive](https://tashan.sh/capability/pkg-gogcli-mcp-drive.html) | 51 | 220/wk | active |
-| 26 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 51 | 212/wk | active |
+| 24 | [Gogcli MCP Drive](https://tashan.sh/capability/pkg-gogcli-mcp-drive.html) | 51 | 220/wk | active |
+| 25 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 51 | 212/wk | active |
+| 26 | [Sunstone Weave: Local Semantic Code Search](https://tashan.sh/capability/pkg-blackwindow-weave-mcp.html) | 50 | 438/wk | active |
 | 27 | [Terminal Commander](https://tashan.sh/capability/pkg-terminal-commander.html) | 48 | 350/wk | active |
 | 28 | [Fileditor](https://tashan.sh/capability/pkg-fileditor-mcp.html) | 48 | 257/wk | active |
 | 29 | [Braincloud MCP Helper](https://tashan.sh/capability/pkg-braincloud-mcp-helper.html) | 48 | 123/wk | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Clio](https://tashan.sh/capability/pkg-oktopeak-clio-mcp.html) | 43 | 122/wk | active |
 | 40 | [Elephant](https://tashan.sh/capability/plugin-tonone-ai-elephant-elephant.html) | 42 | 9 ★ | active |
 
-Showing the top 40 of 61. The full ranked shelf is at https://tashan.sh/category/files.html.
+Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/category/files.html.
 
 ## What these numbers are not
 

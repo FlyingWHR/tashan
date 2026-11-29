@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1126,
-  "grade": 3816,
-  "n": 128689,
-  "scan": 9890,
-  "score": 82318,
-  "task": 5516
+  "full": 1127,
+  "grade": 3817,
+  "n": 130007,
+  "scan": 10031,
+  "score": 83134,
+  "task": 5559
  },
  "axes": [
   {
@@ -31,15 +31,15 @@
   }
  ],
  "headline": {
-  "graded_pct": 25,
+  "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 48,
+  "tasked_pct": 49,
   "tier": "top1000"
  },
  "queue": [
   {
-   "downloads": 5059932,
+   "downloads": 4823314,
    "id": "pkg:agent-install",
    "kind": "npm",
    "missing": [
@@ -55,6 +55,15 @@
     "grade"
    ],
    "name": "fallow"
+  },
+  {
+   "downloads": 1371688,
+   "id": "pkg:e2e",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "e2e"
   },
   {
    "downloads": 1264551,
@@ -95,15 +104,6 @@
    "name": "@lovable.dev/mcp-js"
   },
   {
-   "downloads": 524214,
-   "id": "pkg:mcporter",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "mcporter"
-  },
-  {
    "downloads": 496486,
    "id": "pkg:@modelcontextprotocol/inspector",
    "kind": "npm",
@@ -112,6 +112,15 @@
     "task"
    ],
    "name": "@modelcontextprotocol/inspector"
+  },
+  {
+   "downloads": 416905,
+   "id": "pkg:mcporter",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "mcporter"
   },
   {
    "downloads": 277666,
@@ -151,12 +160,11 @@
    "name": "@pandacss/mcp"
   },
   {
-   "downloads": 257895,
+   "downloads": 249284,
    "id": "pkg:@tanstack/ai-mcp",
    "kind": "npm",
    "missing": [
-    "grade",
-    "task"
+    "grade"
    ],
    "name": "@tanstack/ai-mcp"
   },
@@ -200,7 +208,7 @@
    "name": "@raishin/vanguard-frontier-agentic"
   },
   {
-   "downloads": 169774,
+   "downloads": 166604,
    "id": "pkg:@azure/mcp",
    "kind": "npm",
    "missing": [
@@ -216,6 +224,16 @@
     "grade"
    ],
    "name": "repomix"
+  },
+  {
+   "downloads": 155078,
+   "id": "pkg:@kubb/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@kubb/mcp"
   },
   {
    "downloads": 149968,
@@ -235,16 +253,6 @@
     "grade"
    ],
    "name": "@oh-my-pi/pi-mnemopi"
-  },
-  {
-   "downloads": 140788,
-   "id": "pkg:@kubb/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@kubb/mcp"
   },
   {
    "downloads": 137431,
@@ -408,33 +416,24 @@
     "task"
    ],
    "name": "@currents/mcp"
-  },
-  {
-   "downloads": 87513,
-   "id": "pkg:@mastra/mcp-docs-server",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@mastra/mcp-docs-server"
   }
  ],
  "tiers": {
   "top100": {
-   "full": 39,
-   "grade": 44,
+   "full": 38,
+   "grade": 43,
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 68
+   "task": 70
   },
   "top1000": {
-   "full": 201,
-   "grade": 247,
+   "full": 198,
+   "grade": 242,
    "n": 1000,
    "scan": 1000,
    "score": 967,
-   "task": 477
+   "task": 486
   }
  }
 }

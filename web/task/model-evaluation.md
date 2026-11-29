@@ -19,12 +19,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 47 | 74 ★ | active |
 | 7 | [Iris](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 36 | 8 ★ | active |
 | 8 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 35 | 9 ★ | active |
-| 9 | [Autoresearch AI Plugin](https://tashan.sh/capability/plugin-proyecto26-autoresearch-ai-plugin-autoresearch-ai-plugin.html) | 32 | 12 ★ | active |
+| 9 | [Autoresearch AI Plugin](https://tashan.sh/capability/plugin-proyecto26-autoresearch-ai-plugin-autoresearch-ai-plugin.html) | 31 | 12 ★ | active |
 | 10 | [HuggingFace Skills](https://tashan.sh/capability/plugin-huggingface-skills-huggingface-skills.html) | 70 | 11k ★ | active |
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 69 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 40 | 5 ★ | active |
-| 13 | [Setup](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 14 repos | active |
-| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 5 repos | active |
+| 13 | [Setup](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 15 repos | active |
+| 14 | [Skill Creator](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 8 repos | active |
 | 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 60 | 218 ★ | active |
 | 16 | [Nexus Agents](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 44 | 16 ★ | active |
 | 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 45 | 158/wk | active |

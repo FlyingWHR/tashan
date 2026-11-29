@@ -17,16 +17,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 39 | 5 ★ | active |
 | 5 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 36 | 18 ★ | abandoned |
 | 6 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
-| 7 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 48 | 466/wk | active |
+| 7 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 47 | 466/wk | active |
 | 8 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 69 | 299/wk | active |
 | 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 69 | 2k/wk | active |
 | 10 | [Awesome Aeco](https://tashan.sh/capability/pkg-awesome-aeco-mcp.html) | 60 | 369/wk | active |
 | 11 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 59 | 308/wk | active |
 | 12 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 55 | 144/wk | active |
-| 13 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-open-cad-opencad.html) | 51 | 65 ★ | active |
-| 14 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 49 | 425/wk | active |
+| 13 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-open-cad-opencad.html) | 50 | 65 ★ | active |
+| 14 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 48 | 425/wk | active |
 | 15 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 48 | 355/wk | active |
-| 16 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 45 | 99/wk | active |
+| 16 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 44 | 99/wk | active |
 | 17 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 43 | 307/wk | active |
 | 18 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 42 | 138/wk | active |
 | 19 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 42 | 208/wk | active |

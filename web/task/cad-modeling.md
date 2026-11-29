@@ -18,10 +18,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Awesome Aeco](https://tashan.sh/capability/pkg-awesome-aeco-mcp.html) | 60 | 369/wk | active |
 | 6 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 59 | 308/wk | active |
 | 7 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 55 | 144/wk | active |
-| 8 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-open-cad-opencad.html) | 51 | 65 ★ | active |
-| 9 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 49 | 425/wk | active |
+| 8 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-open-cad-opencad.html) | 50 | 65 ★ | active |
+| 9 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 48 | 425/wk | active |
 | 10 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 48 | 355/wk | active |
-| 11 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 45 | 99/wk | active |
+| 11 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 44 | 99/wk | active |
 | 12 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 43 | 307/wk | active |
 | 13 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 42 | 138/wk | active |
 | 14 | [Cadlens](https://tashan.sh/capability/pkg-cadlens-mcp-server.html) | 37 | 66/wk | active |

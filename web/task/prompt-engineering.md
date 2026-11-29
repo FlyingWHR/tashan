@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Enhance](https://tashan.sh/capability/plugin-agent-sh-enhance-enhance.html) | 38 | 3 ★ | active |
 | 12 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 37 | 9 ★ | active |
 | 13 | [Claude Md Optimizer](https://tashan.sh/capability/plugin-wrsmith108-claude-md-optimizer-claude-md-optimizer.html) | 36 | 21 ★ | active |
-| 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 36 | 6 ★ | active |
+| 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
 | 15 | [LLM Transpile](https://tashan.sh/capability/plugin-epicsagas-llm-transpile-llm-transpile.html) | 35 | 5 ★ | active |
 | 16 | [Agent Runway](https://tashan.sh/capability/plugin-rennf93-agent-runway-agent-runway.html) | 33 | 3 ★ | active |
 | 17 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 34 | 20 ★ | active |
@@ -39,18 +39,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Slimdex](https://tashan.sh/capability/pkg-slimdex-mcp.html) | 37 | 127/wk | active |
 | 27 | [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 87 | 52k/wk | active |
 | 28 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 54 | 473/wk | active |
-| 29 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 53 | 2k/wk | active |
-| 30 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 52 | 69k/wk | abandoned |
+| 29 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 52 | 69k/wk | abandoned |
+| 30 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 52 | 2k/wk | active |
 | 31 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 51 | 1k/wk | active |
 | 32 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 50 | 225/wk | active |
 | 33 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 47 | 233/wk | active |
-| 34 | [Cortex · danielblomma](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 44 | 153/wk | active |
+| 34 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 44 | 153/wk | active |
 | 35 | [Odin](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 42 | 34 ★ | active |
 | 36 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 42 | 274/wk | active |
 | 37 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 42 | 104/wk | active |
-| 38 | [Aistoragedepot](https://tashan.sh/capability/pkg-aistoragedepot-mcp.html) | 38 | 78/wk | active |
-| 39 | [Freshcontext](https://tashan.sh/capability/pkg-freshcontext-mcp.html) | 38 | 76/wk | active |
-| 40 | [Ctxfile](https://tashan.sh/capability/pkg-ctxfile.html) | 37 | 104/wk | active |
+| 38 | [Freshcontext](https://tashan.sh/capability/pkg-freshcontext-mcp.html) | 38 | 76/wk | active |
+| 39 | [Ctxfile](https://tashan.sh/capability/pkg-ctxfile.html) | 37 | 104/wk | active |
+| 40 | [Aistoragedepot](https://tashan.sh/capability/pkg-aistoragedepot-mcp.html) | 37 | 78/wk | active |
 
 Showing the top 40 of 131. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 

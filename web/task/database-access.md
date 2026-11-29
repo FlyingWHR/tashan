@@ -39,8 +39,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [DB Connect](https://tashan.sh/capability/pkg-mcp-db-connect.html) | 43 | 142/wk | active |
 | 27 | [Ainative Postgres](https://tashan.sh/capability/pkg-ainative-postgres-mcp.html) | 36 | 88/wk | active |
 | 28 | [Spacetimedb](https://tashan.sh/capability/plugin-clockworklabs-spacetimedb-spacetimedb.html) | 74 | 25k ★ | active |
-| 29 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 67 | 679/wk | active |
-| 30 | [Dbmastermind](https://tashan.sh/capability/pkg-dbmastermind-mcp.html) | 66 | 1k/wk | active |
+| 29 | [Dbmastermind](https://tashan.sh/capability/pkg-dbmastermind-mcp.html) | 66 | 1k/wk | active |
+| 30 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 66 | 679/wk | active |
 | 31 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 61 | 377/wk | active |
 | 32 | [Rowstile](https://tashan.sh/capability/pkg-rowstile.html) | 60 | 319/wk | active |
 | 33 | [Tusk](https://tashan.sh/capability/pkg-tusk-mcp.html) | 57 | 200/wk | active |
@@ -48,9 +48,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Databases (read-only, switchable)](https://tashan.sh/capability/pkg-shibbirweb-mcp-db-read-only.html) | 51 | 537/wk | active |
 | 36 | [Seedfast](https://tashan.sh/capability/pkg-seedfast.html) | 51 | 221/wk | active |
 | 37 | [Postgres · kaiva](https://tashan.sh/capability/pkg-kaiva-postgres-mcp.html) | 50 | 203/wk | active |
-| 38 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 49 | 385/wk | active |
-| 39 | [Postgres (read-only)](https://tashan.sh/capability/pkg-contextflo-postgres-mcp.html) | 49 | 284/wk | active |
-| 40 | [Jarroba Tools](https://tashan.sh/capability/pkg-jarroba-mcp.html) | 49 | 274/wk | active |
+| 38 | [Postgres (read-only)](https://tashan.sh/capability/pkg-contextflo-postgres-mcp.html) | 49 | 284/wk | active |
+| 39 | [Jarroba Tools](https://tashan.sh/capability/pkg-jarroba-mcp.html) | 49 | 274/wk | active |
+| 40 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 48 | 385/wk | active |
 
 Showing the top 40 of 74. The full ranked shelf is at https://tashan.sh/task/database-access.html.
 

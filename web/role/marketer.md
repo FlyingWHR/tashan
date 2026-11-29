@@ -21,9 +21,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 59 | 388 ★ | active |
 | 3 | [Website Auditor](https://tashan.sh/capability/pkg-website-auditor-mcp.html) | 48 | 180/wk | active |
 | 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 48 | 14 ★ | active |
-| 5 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 47 | 100 ★ | active |
+| 5 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
 | 6 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 46 | 381 ★ | active |
-| 7 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 45 | 92/wk | active |
+| 7 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 44 | 92/wk | active |
 | 8 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 42 | 13 ★ | active |
 | 9 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 40 | 6 ★ | active |
 | 10 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 38 | 3 ★ | active |
@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
 | 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 53 | 396/wk | active |
 
-Showing the top 40 of 166. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 163. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

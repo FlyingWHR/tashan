@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 65 | 2k ★ | active |
 | 7 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 65 | 2k ★ | active |
 | 8 | [Next DevTools](https://tashan.sh/capability/pkg-next-devtools-mcp.html) | 61 | 180k/wk | active |
-| 9 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 58 | 86 ★ | active |
+| 9 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 57 | 86 ★ | active |
 | 10 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 53 | 40 ★ | active |
 | 11 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 52 | 43 ★ | active |
 | 12 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 51 | 23 ★ | active |
@@ -34,15 +34,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 34 | 4 ★ | active |
 | 22 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 33 | 52 ★ | active |
 | 23 | [Brilliant Directories · brilliantdirectories](https://tashan.sh/capability/plugin-brilliantdirectories-brilliant-directories-mcp-brilliant-directories.html) | 33 | 17 ★ | active |
-| 24 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | active |
-| 25 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 74 | 3k/wk | active |
+| 24 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 32 | 10 ★ | active |
+| 25 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 74 | 4k/wk | active |
 | 26 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 5k/wk | active |
 | 27 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 61 | 476 ★ | active |
 | 28 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 59 | 476 ★ | active |
 | 29 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 57 | 153 ★ | active |
 | 30 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 54 | 725/wk | active |
 | 31 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 53 | 396/wk | active |
-| 32 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
+| 32 | [Frontend Design · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 33 | [Laravel Boost](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-laravel-boost.html) | 46 | 2 marketplaces | — |
 | 34 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
 | 35 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |

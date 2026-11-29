@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 61 | 2k/wk | active |
 | 5 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
 | 6 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 43 | 660 ★ | active |
-| 7 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 36 | 6 ★ | active |
+| 7 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
 | 8 | [Next AI Drawio](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 69 | 34k ★ | active |
 | 9 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 58 | 150 ★ | active |
 | 10 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
@@ -43,7 +43,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Chutes Media](https://tashan.sh/capability/pkg-chutes-media-mcp.html) | 41 | 98/wk | active |
 | 31 | [Qwen Image](https://tashan.sh/capability/pkg-runapi-ai-qwen-image-mcp.html) | 38 | 181/wk | active |
 | 32 | [Distribea](https://tashan.sh/capability/pkg-distribea-mcp.html) | 38 | 98/wk | active |
-| 33 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 38 | 57/wk | active |
+| 33 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 37 | 57/wk | active |
 | 34 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
 | 35 | [Gemini Image](https://tashan.sh/capability/pkg-jimothy-snicket-gemini-image-mcp.html) | 36 | 171/wk | active |
 | 36 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 84 | 64k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 70 | 2k/wk | active |
 | 40 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 91. The full ranked shelf is at https://tashan.sh/task/animation.html.
+Showing the top 40 of 92. The full ranked shelf is at https://tashan.sh/task/animation.html.
 
 ## What these numbers are not
 

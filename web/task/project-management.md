@@ -30,7 +30,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 44 | 20 ★ | active |
 | 18 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 44 | 20 ★ | active |
 | 19 | [Omnifocus MCP Enhanced](https://tashan.sh/capability/pkg-omnifocus-mcp-enhanced.html) | 42 | 94/wk | active |
-| 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 41 | 6 ★ | active |
+| 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 40 | 6 ★ | active |
 | 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 37 | 3 ★ | active |
 | 22 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 34 | 5 ★ | active |
 | 23 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 34 | 4 ★ | active |
@@ -39,18 +39,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [GitHub · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-github.html) | 46 | 2 marketplaces | — |
 | 27 | [GitLab · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-gitlab.html) | 46 | 2 marketplaces | — |
 | 28 | [Linear · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-linear.html) | 46 | 2 marketplaces | — |
-| 29 | [Sq](https://tashan.sh/capability/plugin-derekstride-sq-sq.html) | 43 | 13 ★ | active |
-| 30 | [The H AI K U Method](https://tashan.sh/capability/plugin-gigsmart-haiku-method-the-h-ai-k-u-method.html) | 39 | 24 ★ | active |
+| 29 | [Sq](https://tashan.sh/capability/plugin-derekstride-sq-sq.html) | 42 | 13 ★ | active |
+| 30 | [The H AI K U Method](https://tashan.sh/capability/plugin-gigsmart-haiku-method-the-h-ai-k-u-method.html) | 39 | 24 ★ | abandoned |
 | 31 | [Shipyard · Acendas](https://tashan.sh/capability/plugin-acendas-shipyard-shipyard.html) | 37 | 2 ★ | active |
 | 32 | [Clickup Custom](https://tashan.sh/capability/pkg-clickup-custom-mcp.html) | 37 | 58/wk | active |
 | 33 | [Launchpad](https://tashan.sh/capability/plugin-builtform-launchpad-launchpad.html) | 36 | 1 ★ | active |
 | 34 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 35 | 4 ★ | active |
 | 35 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 34 | 5 ★ | active |
-| 36 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 34 | 3 ★ | active |
-| 37 | [Executing Plans](https://tashan.sh/capability/skill-obra-executing-plans.html) | not scored | 3 repos | active |
-| 38 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 63 | 911 ★ | active |
-| 39 | [Shortcut](https://tashan.sh/capability/pkg-shortcut-mcp.html) | 61 | 14k/wk | active |
-| 40 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 51 | 38 ★ | active |
+| 36 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 33 | 3 ★ | active |
+| 37 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 63 | 911 ★ | active |
+| 38 | [Shortcut](https://tashan.sh/capability/pkg-shortcut-mcp.html) | 61 | 15k/wk | active |
+| 39 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 51 | 38 ★ | active |
+| 40 | [Gsd Plugin](https://tashan.sh/capability/plugin-jnuyens-gsd-plugin-gsd-plugin.html) | 50 | 84 ★ | active |
 
 Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/task/project-management.html.
 

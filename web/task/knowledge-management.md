@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 69 | 5k/wk | active |
 | 3 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 68 | 1k/wk | active |
 | 4 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 61 | 1k ★ | active |
-| 5 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 57 | 143 ★ | active |
+| 5 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
 | 6 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 56 | 616/wk | active |
 | 7 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 49 | 367/wk | active |
 | 8 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 47 | 18 ★ | active |
@@ -36,13 +36,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 62 | 801/wk | active |
 | 24 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 56 | 452/wk | active |
 | 25 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 55 | 154 ★ | active |
-| 26 | [Slack · slackapi](https://tashan.sh/capability/plugin-slackapi-slack-mcp-plugin-slack.html) | 54 | 86 ★ | active |
-| 27 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
-| 28 | [Miro](https://tashan.sh/capability/plugin-miroapp-miro-ai-miro.html) | 53 | 142 ★ | active |
+| 26 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
+| 27 | [Miro](https://tashan.sh/capability/plugin-miroapp-miro-ai-miro.html) | 53 | 142 ★ | active |
+| 28 | [Slack · slackapi](https://tashan.sh/capability/plugin-slackapi-slack-mcp-plugin-slack.html) | 53 | 86 ★ | active |
 | 29 | [Claude Self Reflect](https://tashan.sh/capability/plugin-ramakay-claude-self-reflect-claude-self-reflect.html) | 53 | 219 ★ | active |
 | 30 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 52 | 212 ★ | active |
 | 31 | [Mind](https://tashan.sh/capability/plugin-memvid-claude-brain-mind.html) | 52 | 533 ★ | stable |
-| 32 | [Immich Photo Manager](https://tashan.sh/capability/plugin-drolosoft-immich-photo-manager-immich-photo-manager.html) | 47 | 33 ★ | active |
+| 32 | [Immich Photo Manager](https://tashan.sh/capability/plugin-drolosoft-immich-photo-manager-immich-photo-manager.html) | 46 | 33 ★ | active |
 | 33 | [LLM Wiki Compiler](https://tashan.sh/capability/plugin-ussumant-llm-wiki-compiler-llm-wiki-compiler.html) | 46 | 303 ★ | active |
 | 34 | [Box](https://tashan.sh/capability/plugin-box-box-for-ai-box.html) | 45 | 5 ★ | active |
 | 35 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 44 | 54 ★ | active |

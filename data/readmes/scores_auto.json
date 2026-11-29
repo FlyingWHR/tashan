@@ -1,0 +1,10 @@
+[
+  {
+    "expertise": 45,
+    "verdict": "thin",
+    "note": "Docs define tools, inputs, safety, and limitations, but lack >=2 worked client-call examples showing real args/results and do not cover end-to-end setup/auth beyond a single config snippet.",
+    "evidence": "```json\n{\n  \"mcpServers\": {\n    \"kritisi\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"mcp-kritisi\"],\n      \"env\": {\n        \"OPENROUTER_API_KEY\": \"<your-api-key>\",\n        \"ETHERSCAN_API_KEY\": \"<your-etherscan-key>\"\n      }\n    }\n  }\n}\n```",
+    "id": "pkg:mcp-kritisi",
+    "model": "gpt-5.4-nano-2026-03-17"
+  }
+]

@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 40 | 43 ★ | active |
 | 7 | [Datarails Financeos](https://tashan.sh/capability/plugin-datarails-dr-claude-code-plugins-re-datarails-financeos.html) | 38 | 3 ★ | active |
 | 8 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 38 | 3 ★ | active |
-| 9 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 36 | 9 ★ | active |
-| 10 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 35 | 45 ★ | active |
+| 9 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 35 | 45 ★ | active |
+| 10 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 35 | 9 ★ | active |
 | 11 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 34 | 151 ★ | active |
 | 12 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 33 | 7 ★ | active |
 | 13 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
@@ -28,13 +28,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 39 | 4 marketplaces | active |
 | 16 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 39 | 4 marketplaces | active |
 | 17 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
-| 18 | [Followrabbit](https://tashan.sh/capability/plugin-followrabbit-ai-awesome-rabbit-followrabbit.html) | 37 | 2 ★ | active |
-| 19 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 62 | 339/wk | active |
-| 20 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 58 | 688/wk | active |
-| 21 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 53 | 3k/wk | active |
+| 18 | [Followrabbit](https://tashan.sh/capability/plugin-followrabbit-ai-awesome-rabbit-followrabbit.html) | 36 | 2 ★ | active |
+| 19 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 61 | 339/wk | active |
+| 20 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 60 | 378/wk | active |
+| 21 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 58 | 688/wk | active |
 | 22 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 43 | 262/wk | active |
-| 23 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 45 | 142/wk | active |
-| 24 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 44 | 302/wk | active |
+| 23 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 44 | 142/wk | active |
+| 24 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 43 | 302/wk | active |
 | 25 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 42 | 205/wk | active |
 | 26 | [Evidinvest](https://tashan.sh/capability/pkg-evidinvest-mcp-server.html) | 37 | 81/wk | active |
 | 27 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 57 | 663/wk | active |

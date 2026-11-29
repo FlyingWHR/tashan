@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 68 | 11k ★ | active |
 | 3 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 39 | 5 ★ | active |
 | 4 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
-| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 48 | 466/wk | active |
+| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 47 | 466/wk | active |
 | 6 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 69 | 2k/wk | active |
 | 7 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 42 | 208/wk | active |
 | 8 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 38 | 151/wk | active |
