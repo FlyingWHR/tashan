@@ -11,6 +11,7 @@
   if (!cv || !cv.getContext) return;
   var ctx = cv.getContext("2d", { alpha: true });
   if (!ctx) return;
+  var pre = document.querySelector(".ascii-range");
   var wall = cv.parentElement.classList.contains("ridge-panels");
   var motion = matchMedia("(prefers-reduced-motion: reduce)");
   var reduce = motion.matches;
@@ -276,8 +277,9 @@
     else if (reduce) { frame(0.25 * DAY_MS, 1, 0); }
   }
   function init() {
+    if (pre) pre.style.display = "none";
     reseed(); resize(); ready = true;
-    frame(0.25 * DAY_MS, 1, 0);
+    if (wall || reduce) frame(0.25 * DAY_MS, 1, 0);
     cv.classList.add("is-painted");
     sync();
   }

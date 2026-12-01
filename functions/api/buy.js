@@ -131,15 +131,21 @@ export async function onRequest({ request, env }) {
   // shape as the 43 fake checkouts our own monitoring once manufactured. The redirect still works
   // for anyone; only the METRIC excludes them, because the point of this row is counting people
   // who chose to buy.
+  const method = (request.method || "GET").toUpperCase();
   const ua = request.headers.get("user-agent") || "";
   const isSelfCheck = ua.includes("tashan-payment-check");
-  const isBot = /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|headless|python-|curl\/|wget|scrapy|semrush|ahrefs|dataforseo|petalbot|yandex/i.test(ua);
+  const isBot = /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|headless|python-|curl\/|wget|scrapy|semrush|ahrefs|dataforseo|petalbot|yandex|go-http-client|axios|undici|node-fetch|okhttp|java\/|libwww|lwp-|httpx|aiohttp|linkcheck|uptime|monitor|probe|playwright|puppeteer|lighthouse/i.test(ua);
+  let refHost = "";
   try {
-    if (env.TASHAN_AE && !isSelfCheck && !isBot) {
+    const ref = request.headers.get("referer") || "";
+    if (ref) refHost = new URL(ref).host.slice(0, 64);
+  } catch (_) {}
+  try {
+    if (env.TASHAN_AE && method === "GET" && !isSelfCheck && !isBot) {
       env.TASHAN_AE.writeDataPoint({
         indexes: ["outbound"],
-        blobs: ["outbound", "/api/buy", "", "buy.polar.sh", "buy-" + plan, "",
-                (request.cf && request.cf.country) || "", ""],
+        blobs: ["outbound", "/api/buy", refHost, "buy.polar.sh", "buy-" + plan, "",
+                (request.cf && request.cf.country) || "", ua.slice(0, 64)],
         doubles: [1],
       });
     }

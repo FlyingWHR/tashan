@@ -293,5 +293,37 @@ await ok("an agent that is not a crawler still counts", async () => {
   assert.equal((await hitBuy("tashan-cli/0.1.4")).counted, true);
 });
 
+await ok("HEAD probes redirect but are NOT counted as checkouts", async () => {
+  const rows = [];
+  const env = { TASHAN_AE: { writeDataPoint: (d) => rows.push(d) } };
+  const request = new Request(`${ORIGIN}/api/buy?plan=monthly`, {
+    method: "HEAD",
+    headers: { "user-agent": "Mozilla/5.0 Chrome/120" },
+  });
+  const res = await onRequest({ request, env });
+  assert.equal(res.status, 302);
+  assert.equal(rows.length, 0);
+});
+
+await ok("records referer host (not full URL) so site clicks separate from direct probes", async () => {
+  const rows = [];
+  const env = { TASHAN_AE: { writeDataPoint: (d) => rows.push(d) } };
+  const request = new Request(`${ORIGIN}/api/buy?plan=annual`, {
+    headers: {
+      "user-agent": "Mozilla/5.0 Chrome/120",
+      referer: "https://tashan.sh/pricing?ref=hero",
+    },
+  });
+  await onRequest({ request, env });
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].blobs[2], "tashan.sh");
+});
+
+await ok("HTTP libraries and link checkers are excluded from checkout counts", async () => {
+  for (const ua of ["Go-http-client/2.0", "axios/1.7.2", "undici", "Playwright/1.48"]) {
+    assert.equal((await hitBuy(ua)).counted, false, "counted non-buyer: " + ua);
+  }
+});
+
 console.log(`\n  ${pass} passing, ${fail} failing\n`);
 process.exit(fail ? 1 : 0);
