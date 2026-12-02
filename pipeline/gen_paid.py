@@ -176,7 +176,7 @@ def render(demand, export, today):
     else:
         h.append('<p>No successful chain measurement is available for this sample.</p>')
     h += ['<h2 class="h2">Sources and coverage</h2><p>The chain sample uses Base USDC addresses from the x402 directories. Solana and other chains, card settlements, prepaid credits and private billing are outside the volume figures. The total addressable market and buyer identities are unknown. An event does not identify an independent buyer, prove an API call succeeded or establish profit. Payments do not affect Tashan scores.</p>',
-          '<p><a class="link" href="https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=1">Coinbase Bazaar directory</a> · <a class="link" href="https://github.com/FlyingWHR/tashan/blob/main/pipeline/paid_demand.py">Measurement query and aggregation</a></p>']
+          '<p><a class="link" href="https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=1">Coinbase Bazaar directory</a> · <a class="link" href="https://github.com/SerotoLabs/tashan/blob/main/pipeline/paid_demand.py">Measurement query and aggregation</a></p>']
     if demand.get('via') in ('subgraph-mcp', 'graph-gateway'):
         sg = demand.get('source', '').split()
         if len(sg) >= 2 and sg[0] == 'subgraph' and sg[1].isalnum():

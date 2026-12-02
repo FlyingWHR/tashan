@@ -541,5 +541,24 @@ if os.path.exists(_ps_p):
     ok("mcp-prune-study.json has >= 3 measured o200k_base cases",
        _ps.get("encoding") == "o200k_base" and len(_ps.get("cases") or []) >= 3)
 
+print()
+print("# pricing proof strip and agent payment docs match live state")
+_pr_txt = text(os.path.join(WEB, "pricing.html"))
+if os.path.exists(_cs_p) and os.path.exists(_as_p):
+    ok("pricing.html proof strip matches mcp-cost-study.json (-26.9%)",
+       f"{_b60:,}" in _pr_txt and f"{_a60:,}" in _pr_txt and _pct60 in _pr_txt)
+    ok("pricing.html proof strip matches mcp-agent-cost-study.json (-23.6%)",
+       f"${_ou:.5f}" in _pr_txt and f"${_tu:.5f}" in _pr_txt and _pctu in _pr_txt)
+_hosts_txt = text(os.path.join(WEB, "for-hosts.html"))
+ok("for-hosts.html does not claim x402 settlement is dormant",
+   "absent until settlement is live" not in _hosts_txt)
+ok("for-hosts.html does not claim advisory detail is paid",
+   "advisory detail and the fix" not in _hosts_txt)
+ok("for-hosts.html announces /.well-known/x402 discovery",
+   "/.well-known/x402" in _hosts)
+_llms_txt = open(os.path.join(WEB, "llms.txt"), encoding="utf-8").read()
+ok("llms.txt announces /.well-known/x402 and does not claim settlement is dormant",
+   "/.well-known/x402" in _llms_txt and "absent until settlement is live" not in _llms_txt)
+
 print(("CLAIMS OK" if not fail else "CLAIMS FAILED"))
 sys.exit(fail)

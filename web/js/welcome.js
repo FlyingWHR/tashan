@@ -55,10 +55,10 @@
     host.innerHTML =
       '<p class="kicker">tashan Pro</p><h1>Connect your terminal</h1>' +
       '<p class="lede">Signed in as <b>' + esc(who) + '</b>. Run this command and approve the code in your browser.</p>' +
-      '<div class="callout mono fs-sm">npx tashan-cli login</div>' +
-      '<h2>Use fewer input tokens</h2><p>Put tashan wrap -- before one local MCP server’s command and reconnect. Pro now compacts JSON results from that tool.</p>' +
-      '<div class="callout mono fs-sm">tashan daily</div>' +
-      '<p><a class="link" href="/account.html">Manage subscription</a> &nbsp;·&nbsp; <a class="link" href="/support.html">Get help</a></p>';
+      '<div class="callout mono fs-sm sniprow"><code>npx tashan-cli login</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli login" data-copy-label="welcome-login">copy</button></div>' +
+      '<h2>Use fewer input tokens</h2><p>Put <code>tashan wrap --</code> before one local MCP server’s command and reconnect. Pro now compacts JSON results from that tool.</p>' +
+      '<div class="callout mono fs-sm sniprow"><code>tashan daily</code><button class="sniprow__btn" type="button" data-copy="tashan daily" data-copy-label="welcome-daily">copy</button></div>' +
+      '<p><a class="link" href="/account.html">Manage subscription</a> &nbsp;·&nbsp; <a class="link" href="/start.html#ci">CI setup</a> &nbsp;·&nbsp; <a class="link" href="/support.html">Get help</a></p>';
   }
 
   // /api/checkout redirects here with ?e= when the exchange could not complete. Say which, plainly:

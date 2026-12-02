@@ -609,7 +609,7 @@ def summary(c, gen=""):
     # a reply costs the author one click and no explaining of which page they mean.
     contest = ("" if not c.get("expertise_verdict") else
                '<a class="expert-read__fix link" href="'
-               + esc("https://github.com/FlyingWHR/tashan/issues/new?labels=grade-correction&title="
+               + esc("https://github.com/SerotoLabs/tashan/issues/new?labels=grade-correction&title="
                      + quote("Grade correction: " + (c.get("name") or c["id"]))
                      + "&body=" + quote(
                          "Capability: " + c["id"] + "\n"
