@@ -85,6 +85,18 @@ def collect(days):
     refs = sql("SELECT %s AS ref, SUM(_sample_interval) AS c FROM %s WHERE %s='pageview' "
                "AND %s != '' AND %s GROUP BY ref ORDER BY c DESC LIMIT 10"
                % (REF, DATASET, EV, REF, since))
+    # HUMAN SIGNAL. Search bots now execute JS (Googlebot, YandexBot, residential scrapers), so raw
+    # pageviews can spike 10x on a crawl day with zero real visitors. External search/social
+    # referrers and internal click-throughs (`ref` = tashan.sh) separate real navigation from crawls.
+    ext_ref = sql("SELECT SUM(_sample_interval) AS c FROM %s WHERE %s='pageview' "
+                  "AND %s != '' AND %s NOT LIKE '%%tashan.sh%%' AND %s"
+                  % (DATASET, EV, REF, REF, since))
+    int_nav = sql("SELECT SUM(_sample_interval) AS c FROM %s WHERE %s='pageview' "
+                  "AND %s LIKE '%%tashan.sh%%' AND %s"
+                  % (DATASET, EV, REF, since))
+    site_buy = sql("SELECT SUM(_sample_interval) AS c FROM %s WHERE %s='outbound' "
+                   "AND %s LIKE '%%polar%%' AND %s LIKE '%%tashan.sh%%' AND %s"
+                   % (DATASET, EV, KEY, REF, since))
     # THE AGENT FUNNEL. A 402 served is demand; a payment refused is demand with a named obstacle.
     # Both were invisible until 18 Aug, so an absence before that date means "not measured", not zero.
     x_stage = sql("SELECT %s AS stage, SUM(_sample_interval) AS c FROM %s WHERE %s='x402' AND %s "
@@ -97,6 +109,9 @@ def collect(days):
     x_ua = sql("SELECT %s AS ua, SUM(_sample_interval) AS c FROM %s WHERE %s='x402' AND %s != '' "
                "AND %s GROUP BY ua ORDER BY c DESC LIMIT 8" % (UA, DATASET, EV, UA, since))
     return {"totals": totals, "offers": offers, "checkout": checkout, "pages": pages, "refs": refs,
+            "ext_ref": sum(n(r, "c") for r in ext_ref),
+            "int_nav": sum(n(r, "c") for r in int_nav),
+            "site_buy": sum(n(r, "c") for r in site_buy),
             "x_stage": x_stage, "x_why": x_why, "x_res": x_res, "x_ua": x_ua}
 
 
@@ -166,14 +181,22 @@ def report(d, days):
     views = t.get("pageview", 0)
     ctas = t.get("cta", 0)
     buys = sum(n(r, "c") for r in d["checkout"])
+    ext_ref = d.get("ext_ref")
+    int_nav = d.get("int_nav")
+    site_buy = d.get("site_buy")
     L = []
     L.append("## Funnel — last %d days" % days)
     L.append("")
     L.append("| stage | count | of views |")
     L.append("|---|---:|---:|")
     L.append("| pageviews | %s | — |" % f"{views:,}")
+    if ext_ref is not None or int_nav is not None:
+        L.append("| ↳ external-referred arrivals | %s | %s |" % (f"{ext_ref or 0:,}", rate(ext_ref or 0, views)))
+        L.append("| ↳ internal click-throughs (`tashan.sh`) | %s | %s |" % (f"{int_nav or 0:,}", rate(int_nav or 0, views)))
     L.append("| offer clicks (`cta`) | %s | %s |" % (f"{ctas:,}", rate(ctas, views)))
     L.append("| reached Polar checkout | %s | %s |" % (f"{buys:,}", rate(buys, views)))
+    if site_buy is not None and buys:
+        L.append("| ↳ referred from `tashan.sh` | %s | %s |" % (f"{site_buy:,}", rate(site_buy, views)))
     L.append("")
     if views < 100:
         L.append("_Too little traffic to read a rate yet (%d views). Counts only._" % views)
@@ -214,9 +237,11 @@ def _selftest():
     assert n({"c": "12.0"}, "c") == 12 and n({}, "c") == 0
     d = {"totals": {"pageview": 1000, "cta": 20, "copy": 4},
          "offers": [{"k": "pro-dossier", "c": "18"}], "checkout": [{"host": "buy.polar.sh", "c": "3"}],
+         "ext_ref": 12, "int_nav": 40, "site_buy": 2,
          "pages": [{"path": "/", "c": "500"}], "refs": []}
     out = report(d, 7)
     assert "0.30%" in out and "pro-dossier" in out and "| 1,000 |" in out, out
+    assert "external-referred arrivals | 12" in out and "referred from `tashan.sh` | 2" in out, out
     empty = report({"totals": {}, "offers": [], "checkout": [], "pages": [], "refs": []}, 7)
     assert "Too little traffic" in empty and "not missing instrumentation" in empty
     # SILENCE IS NOT ZERO. Before 18 Aug nothing recorded a 402, so an empty agent funnel must say
