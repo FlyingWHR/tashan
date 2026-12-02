@@ -449,6 +449,9 @@ img { max-width: 100%; display: block; }
 .board { border:1px solid var(--hairline); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
 .board__scroll { overflow-x:auto; }
 table.board__t { width:100%; border-collapse: collapse; font-size:var(--fs-base); min-width: 720px; }
+.prose table.board__t { min-width: 0; }
+.prose table.board__t tbody tr { cursor: default; }
+.prose table.board__t tbody tr[data-href] { cursor: pointer; }
 table.payment-distribution { min-width:0; max-width:42rem; }
 .payment-distribution caption { text-align:left; color:var(--text-dim); padding-block:.6rem; }
 .payment-distribution tbody tr { cursor:default; }

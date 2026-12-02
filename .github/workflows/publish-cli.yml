@@ -17,7 +17,7 @@
 # ONE-TIME SETUP (a human must do this once — the workflow cannot grant itself trust):
 #   npmjs.com -> the `tashan-cli` package -> Settings -> Trusted Publisher -> Select your publisher
 #     Publisher:          GitHub Actions
-#     Organization/user:  FlyingWHR
+#     Organization/user:  SerotoLabs
 #     Repository:         tashan
 #     Workflow filename:  publish-cli.yml        <- FILENAME ONLY, case-sensitive, with .yml
 #     Environment:        (leave blank)

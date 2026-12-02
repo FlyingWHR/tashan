@@ -64,6 +64,20 @@
       <div class="callout use-note"><b>Check the release before installing.</b> The CLI has zero runtime dependencies. Its public source repository and npm package let you verify the release and its provenance. <a href="https://www.npmjs.com/package/tashan-cli">Inspect the published package</a> or <a href="/capability.html?id=pkg%3Atashan-cli">read its measurements</a>.</div>
     </section>
 
+    <section class="capsec use-step" id="ci">
+      <div class="capsec__hd"><h2>Audit pull requests in GitHub Actions</h2><span class="capsec__aside mono">PR summary &amp; optional gate</span></div>
+      <pre class="install__snip"><code>- uses: SerotoLabs/tashan@main
+  with:
+    fail-on: alert
+    comment: true</code></pre>
+      <p class="capsec__sub">Checks project <code>.mcp.json</code>, <code>.cursor/mcp.json</code>,
+        <code>.vscode/mcp.json</code> and <code>.claude/skills</code> locally in CI and writes a Markdown
+        summary linking every flagged package to its dossier.</p>
+      <p class="capsec__sub">Set <code>fail-on</code> to <code>none</code> (default), <code>alert</code>,
+        or <code>warn</code>. Set <code>comment: true</code> with <code>pull-requests: write</code> to
+        maintain a single updated PR comment. <a class="link" href="/learn/mcp-supply-chain-watch.html">Read the live supply-chain watch &rsaquo;</a></p>
+    </section>
+
     <section class="capsec use-step">
       <div class="capsec__hd"><h2>#2 Find what is worth adding</h2></div>
       <pre class="install__snip"><code>npx tashan-cli search database
