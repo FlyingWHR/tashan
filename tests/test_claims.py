@@ -486,5 +486,32 @@ if os.path.exists(_about_p) and os.path.exists(_exp_p):
 # The two claims it was meant to catch are fixed at their source (pipeline/gen_stats.py,
 # pipeline/gen_openapi.py). Rewrite this only with a planted-failure proof.
 
+print()
+print("# homepage showcase results must match published benchmark artifacts")
+_home_txt = text(os.path.join(WEB, "index.html"))
+_cs_p = os.path.join(WEB, "assets", "mcp-cost-study.json")
+_as_p = os.path.join(WEB, "assets", "mcp-agent-cost-study.json")
+if os.path.exists(_cs_p) and os.path.exists(_as_p):
+    _cs = json.load(open(_cs_p, encoding="utf-8"))
+    _as = json.load(open(_as_p, encoding="utf-8"))
+    _c60 = [c for c in _cs["cases"] if c.get("records") == 60][0]
+    _b60, _a60 = _c60["original"]["input_tokens"], _c60["tashan"]["input_tokens"]
+    _pct60 = f"-{100.0 * (_b60 - _a60) / _b60:.1f}%"
+    ok(f"index.html 60-row token result matches mcp-cost-study.json ({_b60:,} -> {_a60:,}, {_pct60})",
+       f"{_b60:,}" in _home_txt and f"{_a60:,}" in _home_txt and _pct60 in _home_txt,
+       "homepage showcase numbers drifted from web/assets/mcp-cost-study.json")
+    _ou = float(_as["variants"]["original"]["usd_at_list_rates"])
+    _tu = float(_as["variants"]["tashan"]["usd_at_list_rates"])
+    _pctu = f"-{100.0 * (_ou - _tu) / _ou:.1f}%"
+    ok(f"index.html end-to-end spend reduction matches mcp-agent-cost-study.json ({_pctu})",
+       f"${_ou:.5f}" in _home_txt and f"${_tu:.5f}" in _home_txt and _pctu in _home_txt,
+       "homepage agent cost showcase drifted from web/assets/mcp-agent-cost-study.json")
+if os.path.exists(cov_path):
+    _t1k = json.load(open(cov_path, encoding="utf-8"))["tiers"]["top1000"]
+    _scan_pct = round(100.0 * _t1k["scan"] / _t1k["n"])
+    ok(f"index.html top-1,000 security coverage matches coverage.json ({_scan_pct}%)",
+       f"{_scan_pct}% scanned" in _home_txt,
+       f"coverage.json reports {_scan_pct}% scanned for top 1,000")
+
 print(("CLAIMS OK" if not fail else "CLAIMS FAILED"))
 sys.exit(fail)

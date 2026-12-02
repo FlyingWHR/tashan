@@ -139,6 +139,14 @@
     var a = e.target.closest && e.target.closest("a[href]");
     var btn = e.target.closest && e.target.closest("[data-copy], .install__copy, .embed__copy");
     if (btn) {
+      var val = btn.getAttribute("data-copy");
+      if (val && !btn.hasAttribute("data-copy-el") && navigator.clipboard && navigator.clipboard.writeText) {
+        var orig = btn.textContent;
+        navigator.clipboard.writeText(val).then(function () {
+          btn.textContent = "copied";
+          setTimeout(function () { btn.textContent = orig; }, 1600);
+        }).catch(function () {});
+      }
       var what = btn.className.indexOf("embed") >= 0 ? "badge"
                : btn.className.indexOf("install") >= 0 ? "install"
                : (btn.getAttribute("data-copy-label") || "copy");
