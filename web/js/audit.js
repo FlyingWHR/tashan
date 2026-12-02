@@ -33,6 +33,33 @@
     return at > 0 ? spec.slice(0, at) : spec;
   }
 
+  /** Unwrap `tashan wrap ... -- <cmd>` or `npx -y tashan-cli wrap ... -- <cmd>`.
+   *  Mirrors cli/guard.mjs unwrapEntry(). */
+  function unwrapEntry(entry) {
+    if (!entry || typeof entry !== "object" || typeof entry.command !== "string") {
+      return { wrapped: false };
+    }
+    var parts = entry.command.split(/[\\/]/);
+    var cmdBase = parts[parts.length - 1] || "";
+    var args = Array.isArray(entry.args) ? entry.args.map(String) : [];
+    var wrapIdx = -1;
+    if (/^(?:tashan(?:-cli)?)(?:\.(?:cmd|exe|mjs))?$/i.test(cmdBase) && args[0] === "wrap") {
+      wrapIdx = 0;
+    } else if (/^npx(?:\.(?:cmd|exe))?$/i.test(cmdBase)) {
+      var pkgIdx = -1;
+      for (var i = 0; i < args.length; i++) {
+        if (args[i].charAt(0) !== "-") { pkgIdx = i; break; }
+      }
+      if (pkgIdx >= 0 && /^tashan-cli(?:@|$)/.test(args[pkgIdx]) && args[pkgIdx + 1] === "wrap") {
+        wrapIdx = pkgIdx + 1;
+      }
+    }
+    if (wrapIdx < 0) return { wrapped: false };
+    var split = args.indexOf("--", wrapIdx + 1);
+    if (split < wrapIdx + 1 || !args[split + 1]) return { wrapped: false };
+    return { wrapped: true, command: args[split + 1], args: args.slice(split + 2) };
+  }
+
   /** One config entry -> what it actually runs. Mirrors doctor.mjs identify(). */
   function identify(entry) {
     if (!entry || typeof entry !== "object") return null;
@@ -40,8 +67,9 @@
       try { return { kind: "remote", id: new URL(entry.url).host }; }
       catch (e) { return { kind: "remote", id: entry.url }; }
     }
-    var args = Array.isArray(entry.args) ? entry.args : [];
-    var cmd = String(entry.command || "");
+    var unwrapped = unwrapEntry(entry);
+    var args = unwrapped.wrapped ? unwrapped.args : (Array.isArray(entry.args) ? entry.args : []);
+    var cmd = unwrapped.wrapped ? unwrapped.command : String(entry.command || "");
     var pick = function () {
       for (var i = 0; i < args.length; i++) {
         if (typeof args[i] === "string" && args[i].charAt(0) !== "-") return args[i];

@@ -17,7 +17,9 @@ const LOOKUP = {
   scorer: "s5",
   keys: { "good-mcp": 0, "pkg:good-mcp": 0, "sick-mcp": 1, "pkg:sick-mcp": 1, "old-mcp": 2, "pkg:old-mcp": 2,
          "canary-mcp": 3, "pkg:canary-mcp": 3,
-         "helper": 4, "skill:acme/helper": 4 },
+         "helper": 4, "skill:acme/helper": 4,
+         "script-mcp": 5, "pkg:script-mcp": 5,
+         "evil-mcp": 6, "pkg:evil-mcp": 6 },
   records: [
     { id: "pkg:good-mcp", name: "good-mcp", label: "Good", slug: "pkg-good-mcp", tashan_score: 91,
       vitality: "active", rated: true, sec_advisory_count: 0,
@@ -34,6 +36,13 @@ const LOOKUP = {
     // Never security-scanned: a skill is a folder, there is no version to query OSV about.
     { id: "skill:acme/helper", name: "helper", label: "Helper", slug: "skill-acme-helper",
       tashan_score: 63, rated: true, vitality: "active" },
+    { id: "pkg:script-mcp", name: "script-mcp", label: "Script", slug: "pkg-script-mcp", tashan_score: 80,
+      vitality: "active", rated: true, sec_advisory_count: 0,
+      sec_install_script: "node scripts/postinstall.js",
+      sec_scanned_at: "2026-08-13T00:00:00Z" },
+    { id: "pkg:evil-mcp", name: "evil-mcp", label: "Evil", tashan_score: null,
+      vitality: "active", rated: false, sec_advisory_count: 1, sec_max_severity: "MALICIOUS",
+      sec_scanned_at: "2026-08-13T00:00:00Z" },
   ],
 };
 
@@ -91,6 +100,19 @@ const read = async (r) => ({ status: r.status, body: await r.json(), headers: r.
      /free and needs no account/i.test(body.note) && /never safe/i.test(body.note));
   ok("...and says what payment would add", Boolean(body.history_available));
   ok("no history leaked into the free response", body.history === undefined);
+}
+
+// ---- install-time scripts and MALICIOUS verdicts are free flags ---------------------------------
+{
+  const { body } = await read(await post({ servers: ["script-mcp", "evil-mcp"] }));
+  const sc = body.audited.find(a => a.id === "pkg:script-mcp");
+  const ev = body.audited.find(a => a.id === "pkg:evil-mcp");
+  ok("install-time scripts are flagged free with the literal command",
+     sc.verdict === "review" && sc.flags.some(f => f.k === "install-script" && f.say.includes("postinstall.js")),
+     JSON.stringify(sc));
+  ok("MALICIOUS packages get a malicious flag and replace verdict",
+     ev.verdict === "replace" && ev.flags.some(f => f.k === "malicious" && /malicious-packages/i.test(f.say)),
+     JSON.stringify(ev));
 }
 
 // ---- an unlisted row must not be handed a URL that 404s ------------------------------------------

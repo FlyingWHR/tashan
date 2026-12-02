@@ -105,9 +105,20 @@ function resolve(data, name) {
  */
 function assess(r) {
   const flags = [];
-  if (r.sec_advisory_count) flags.push({ k: "advisory", n: r.sec_advisory_count,
-    say: r.sec_advisory_count + " known advisor" + (r.sec_advisory_count === 1 ? "y" : "ies")
-       + " at the version you would install today" });
+  if (r.sec_max_severity === "MALICIOUS") {
+    flags.push({ k: "malicious",
+      say: "listed in OSV's malicious-packages database — remove it and rotate anything it could read" });
+  } else if (r.sec_advisory_count) {
+    flags.push({ k: "advisory", n: r.sec_advisory_count,
+      say: r.sec_advisory_count + " known advisor" + (r.sec_advisory_count === 1 ? "y" : "ies")
+         + " at the version you would install today" });
+  }
+  if (r.sec_install_script) {
+    const cmd = String(r.sec_install_script).trim();
+    const preview = cmd.length > 120 ? cmd.slice(0, 117) + "..." : cmd;
+    flags.push({ k: "install-script",
+      say: "runs a script at install time: " + preview });
+  }
   if (r.npm_deprecated) flags.push({ k: "deprecated", say: "the author has marked it deprecated on npm" });
   if (r.gh_archived) flags.push({ k: "archived", say: "the repository is archived" });
   if (r.registry_status === "deleted") flags.push({ k: "delisted", say: "removed from the MCP registry" });
@@ -127,7 +138,7 @@ function assess(r) {
       say: "no security scan has been run on this — advisories, install scripts and permission "
          + "surface are unknown, not clean" });
   }
-  const stop = flags.some(f => ["advisory", "deprecated", "delisted"].includes(f.k));
+  const stop = flags.some(f => ["malicious", "advisory", "deprecated", "delisted"].includes(f.k));
   // "unscanned" alone must not read as a problem we found, so it does not count toward `review`.
   const look = flags.some(f => f.k !== "unscanned");
   return {

@@ -10,9 +10,10 @@
 // Pure functions accept injected fs helpers so tests never touch a real home directory.
 
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
-import { basename } from "node:path";
+import { basename, delimiter, join } from "node:path";
 
 const TASHAN_BIN = /^(?:tashan(?:-cli)?)(?:\.(?:cmd|exe|mjs))?$/i;
+const NPX_BIN = /^npx(?:\.(?:cmd|exe))?$/i;
 
 // High-confidence credential patterns only — tuned for near-zero false positives on code/logs.
 const SECRET_RULES = [
@@ -43,19 +44,42 @@ export function redactSecrets(input) {
   return { text, count, types: [...types] };
 }
 
-/** Detect whether an MCP config entry is already wrapped with `tashan wrap ... -- <cmd> ...`. */
+/** Pick the safest runnable wrapper command for the user's machine:
+ *  use `tashan` directly when globally installed on PATH (zero npx overhead),
+ *  otherwise fall back to `npx -y tashan-cli` so configs never fail with ENOENT. */
+export function resolveGuardRunner(envPath = process.env.PATH || "", exists = existsSync, platform = process.platform) {
+  const bins = platform === "win32" ? ["tashan.cmd", "tashan.exe", "tashan"] : ["tashan"];
+  for (const dir of String(envPath).split(delimiter).filter(Boolean)) {
+    for (const b of bins) {
+      if (exists(join(dir, b))) return { command: "tashan", prefix: [] };
+    }
+  }
+  return { command: "npx", prefix: ["-y", "tashan-cli"] };
+}
+
+/** Detect whether an MCP config entry is already wrapped with either
+ *  `tashan wrap ... -- <cmd>` or `npx -y tashan-cli wrap ... -- <cmd>`. */
 export function unwrapEntry(entry) {
   if (!entry || typeof entry !== "object" || typeof entry.command !== "string") {
     return { wrapped: false };
   }
   const cmdBase = basename(entry.command);
-  const args = Array.isArray(entry.args) ? entry.args : [];
-  if (!TASHAN_BIN.test(cmdBase) || args[0] !== "wrap") return { wrapped: false };
-  const split = args.indexOf("--");
-  if (split < 1 || !args[split + 1]) return { wrapped: false };
+  const args = Array.isArray(entry.args) ? entry.args.map(String) : [];
+  let wrapIdx = -1;
+  if (TASHAN_BIN.test(cmdBase) && args[0] === "wrap") {
+    wrapIdx = 0;
+  } else if (NPX_BIN.test(cmdBase)) {
+    const pkgIdx = args.findIndex(a => !a.startsWith("-"));
+    if (pkgIdx >= 0 && /^tashan-cli(?:@|$)/.test(args[pkgIdx]) && args[pkgIdx + 1] === "wrap") {
+      wrapIdx = pkgIdx + 1;
+    }
+  }
+  if (wrapIdx < 0) return { wrapped: false };
+  const split = args.indexOf("--", wrapIdx + 1);
+  if (split < wrapIdx + 1 || !args[split + 1]) return { wrapped: false };
   return {
     wrapped: true,
-    flags: args.slice(1, split),
+    flags: args.slice(wrapIdx + 1, split),
     command: String(args[split + 1]),
     args: args.slice(split + 2).map(String),
   };
@@ -64,24 +88,29 @@ export function unwrapEntry(entry) {
 /** True when an entry is Tashan's own MCP server (never wrap ourselves recursively). */
 export function isSelfEntry(entry) {
   if (!entry || typeof entry !== "object" || typeof entry.command !== "string") return false;
+  if (unwrapEntry(entry).wrapped) return false;
   const cmdBase = basename(entry.command);
   const args = Array.isArray(entry.args) ? entry.args : [];
   if (/^tashan-mcp(?:\.(?:cmd|exe|mjs))?$/i.test(cmdBase)) return true;
   if (TASHAN_BIN.test(cmdBase) && args[0] === "mcp") return true;
-  if (/npx(?:\.cmd)?$/i.test(cmdBase) && args.some(a => /^tashan-cli(?:@|$)/.test(String(a)))) return true;
+  if (NPX_BIN.test(cmdBase) && args.some(a => /^tashan-cli(?:@|$)/.test(String(a)))) return true;
   return false;
 }
 
-/** Wrap a local stdio MCP server entry with `tashan wrap [flags...] -- <cmd> [args...]`. */
-export function wrapEntry(entry, flags = ["--prune", "--redact"], bin = "tashan") {
+/** Wrap a local stdio MCP server entry with `tashan wrap [flags...] -- <cmd> [args...]`
+ *  or `npx -y tashan-cli wrap [flags...] -- <cmd> [args...]`. */
+export function wrapEntry(entry, flags = ["--prune", "--redact"], binOrRunner = "tashan") {
   if (!entry || typeof entry !== "object" || entry.url || !entry.command) return null;
   if (isSelfEntry(entry)) return null;
+  const runner = typeof binOrRunner === "string"
+    ? { command: binOrRunner, prefix: [] }
+    : { command: binOrRunner?.command || "tashan", prefix: Array.isArray(binOrRunner?.prefix) ? binOrRunner.prefix : [] };
   const existing = unwrapEntry(entry);
   const origCmd = existing.wrapped ? existing.command : String(entry.command);
   const origArgs = existing.wrapped ? existing.args : (Array.isArray(entry.args) ? entry.args.map(String) : []);
-  const nextArgs = ["wrap", ...flags, "--", origCmd, ...origArgs];
-  const next = { ...entry, command: bin, args: nextArgs };
-  const unchanged = existing.wrapped && entry.command === bin &&
+  const nextArgs = [...runner.prefix, "wrap", ...flags, "--", origCmd, ...origArgs];
+  const next = { ...entry, command: runner.command, args: nextArgs };
+  const unchanged = existing.wrapped && entry.command === runner.command &&
     JSON.stringify(entry.args) === JSON.stringify(nextArgs);
   return { entry: next, unchanged, wasWrapped: existing.wrapped };
 }
@@ -99,7 +128,7 @@ export function planGuard(locations, opts = {}, deps = {}) {
   const read = deps.read || readFileSync;
   const mode = opts.restore ? "restore" : "wrap";
   const flags = opts.flags || ["--prune", "--redact"];
-  const bin = opts.bin || "tashan";
+  const runner = opts.runner || opts.bin || "tashan";
   const files = [];
   const problems = [];
 
@@ -137,7 +166,7 @@ export function planGuard(locations, opts = {}, deps = {}) {
         actions.push({ name, status: "skip-self" });
         continue;
       }
-      const wrapped = wrapEntry(entry, flags, bin);
+      const wrapped = wrapEntry(entry, flags, runner);
       if (!wrapped) {
         actions.push({ name, status: "skip-unknown" });
         continue;
@@ -166,15 +195,16 @@ export function planGuard(locations, opts = {}, deps = {}) {
   return { mode, flags, files, problems };
 }
 
-/** Apply a guard/restore plan to disk, creating a `.tashan.bak` backup before each write. */
+/** Apply a guard/restore plan to disk, preserving the original `.tashan.bak` backup. */
 export function applyGuard(plan, deps = {}) {
   const copy = deps.copy || copyFileSync;
   const write = deps.write || writeFileSync;
+  const exists = deps.exists || existsSync;
   const written = [];
   for (const f of plan.files) {
     if (!f.changed) continue;
     const backup = f.path + ".tashan.bak";
-    copy(f.path, backup);
+    if (!exists(backup)) copy(f.path, backup);
     write(f.path, JSON.stringify(f.nextJson, null, 2) + "\n", "utf8");
     written.push({ path: f.path, backup });
   }
