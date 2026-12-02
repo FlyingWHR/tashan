@@ -56,8 +56,9 @@
       '<p class="kicker">tashan Pro</p><h1>Connect your terminal</h1>' +
       '<p class="lede">Signed in as <b>' + esc(who) + '</b>. Run this command and approve the code in your browser.</p>' +
       '<div class="callout mono fs-sm sniprow"><code>npx tashan-cli login</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli login" data-copy-label="welcome-login">copy</button></div>' +
-      '<h2>Use fewer input tokens</h2><p>Put <code>tashan wrap --</code> before one local MCP server’s command and reconnect. Pro now compacts JSON results from that tool.</p>' +
-      '<div class="callout mono fs-sm sniprow"><code>tashan daily</code><button class="sniprow__btn" type="button" data-copy="tashan daily" data-copy-label="welcome-daily">copy</button></div>' +
+      '<h2>Shrink tokens across your MCP tools</h2><p>Wrap your local stdio MCP servers in one command (saves <code>*.tashan.bak</code> backups) and reconnect your editor:</p>' +
+      '<div class="callout mono fs-sm sniprow"><code>npx tashan-cli guard --apply</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli guard --apply" data-copy-label="welcome-guard">copy</button></div>' +
+      '<div class="callout mono fs-sm sniprow"><code>npx tashan-cli daily</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli daily" data-copy-label="welcome-daily">copy</button></div>' +
       '<p><a class="link" href="/account.html">Manage subscription</a> &nbsp;·&nbsp; <a class="link" href="/start.html#ci">CI setup</a> &nbsp;·&nbsp; <a class="link" href="/support.html">Get help</a></p>';
   }
 

@@ -64,6 +64,16 @@
       <div class="callout use-note"><b>Check the release before installing.</b> The CLI has zero runtime dependencies. Its public source repository and npm package let you verify the release and its provenance. <a href="https://www.npmjs.com/package/tashan-cli">Inspect the published package</a> or <a href="/capability.html?id=pkg%3Atashan-cli">read its measurements</a>.</div>
     </section>
 
+    <section class="capsec use-step" id="guard">
+      <div class="capsec__hd"><h2>Guard local MCP servers in one command</h2><span class="capsec__aside mono">CLI 0.4.0 &middot; reversible</span></div>
+      <pre class="install__snip"><code>npx tashan-cli guard --apply</code><button class="sniprow__btn install__copy--pre" type="button" data-copy="npx tashan-cli guard --apply" data-copy-label="start-guard">copy</button></pre>
+      <p class="capsec__sub">Wraps local stdio MCP servers across Claude Code, Cursor, VS Code and Windsurf with
+        <code>--prune --redact</code> and saves <code>*.tashan.bak</code> backups. Run without <code>--apply</code>
+        to preview first, or undo anytime with <code>npx tashan-cli guard --restore --apply</code>.</p>
+      <p class="capsec__sub">Secret redaction (<code>--redact</code>) scrubs high-confidence API keys and private
+        keys locally before model context — always free. Track daily savings with <code>npx tashan-cli daily</code>.</p>
+    </section>
+
     <section class="capsec use-step" id="ci">
       <div class="capsec__hd"><h2>Audit pull requests in GitHub Actions</h2><span class="capsec__aside mono">PR summary &amp; optional gate</span></div>
       <pre class="install__snip"><code>- uses: SerotoLabs/tashan@main
