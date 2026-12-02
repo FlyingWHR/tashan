@@ -43,7 +43,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FlyingWHR/tashan.git",
+    "url": "git+https://github.com/SerotoLabs/tashan.git",
     "directory": "cli"
   },
   "bugs": {
