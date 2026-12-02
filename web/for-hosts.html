@@ -22,6 +22,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Geist-Variable.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/GeistMono-Variable.woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css?v=308">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"tashan Agent API — MCP subregistry, free risk lookups, and x402 per-call settlement","description":"Byte-compatible MCP subregistry with public scores and OSV findings, plus live x402 v2 Base USDC per-call endpoints for verified kits and score history.","url":"https://tashan.sh/for-hosts","author":{"@type":"Organization","name":"tashan","url":"https://tashan.sh/"},"publisher":{"@type":"Organization","name":"tashan","url":"https://tashan.sh/"}}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a><nav class="nav"><div class="wrap nav__in"><a class="brand" href="/"><span class="brand__mark"></span><span class="brand__wm">tashan</span></a><div class="nav__links"><a href="/">Index</a><a href="/paid.html">Payments</a><a href="/for-hosts.html" aria-current="page">Agent API</a><a href="/pricing.html">Pricing</a><a class="nav__acct" id="navAcct" href="/account.html" title="Your account" aria-label="Your account"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span class="nav__pro mono" id="navPro" hidden>Pro</span></a></div></div></nav>
@@ -29,8 +30,8 @@
   <main class="wrap" id="main"><article class="prose">
     <h1>Agent API</h1>
     <p class="lede">Check an MCP server or agent skill before adding it to a stack. Search, single-package lookups and current risk findings are free.</p>
-    <pre class="snip"><code>curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'</code></pre>
-    <p><a class="link" href="/openapi.json">OpenAPI specification</a> · <a class="link" href="/llms.txt">Agent guide</a> · <a class="link" href="/start.html">Local MCP server</a></p>
+    <div class="callout mono fs-sm sniprow"><code>curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'</code><button class="sniprow__btn" type="button" data-copy="curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'" data-copy-label="hosts-lookup">copy</button></div>
+    <p><a class="link" href="/openapi.json">OpenAPI specification</a> · <a class="link" href="/.well-known/x402">x402 discovery</a> · <a class="link" href="/llms.txt">Agent guide</a> · <a class="link" href="/start.html">Local MCP server</a></p>
 
     <p class="lede">If your host, IDE or agent already reads the official MCP registry, it can read
       tashan instead and get the same payload with a measurement attached. No SDK. No integration.
@@ -63,67 +64,73 @@
     <p>If you only need a number at decision time, <span class="mono">/v0.1/scores</span> is a flat
       map — name to <span class="mono">[score, vitality, evidence]</span> — so you are not pulling the
       full catalogue to check one package.</p>
-    <div class="callout mono fs-sm">curl -s https://tashan.sh/v0.1/scores | jq '."tavily-mcp"'</div>
+    <div class="callout mono fs-sm sniprow"><code>curl -s https://tashan.sh/v0.1/scores | jq '."tavily-mcp"'</code><button class="sniprow__btn" type="button" data-copy='curl -s https://tashan.sh/v0.1/scores | jq '\''."tavily-mcp"'\''' data-copy-label="hosts-scores">copy</button></div>
 
     <h2>Terms</h2>
     <ul>
-      <li><b>Free to ask.</b> Every score, and every risk we hold about a capability you name. No
-        key, no quota, CC BY 4.0. We want you calling it. That is the distribution.</li>
-      <li><b>Priced to assemble.</b> The kit with versions pinned, the advisory detail and the fix,
-        the history behind a row. A licence, or an agent pays per call with x402. No account.</li>
-      <li><b>Never pay-to-rank.</b> Nobody can buy a score, a position or a removal. If that ever
-        changed, the number would be worth nothing to you.</li>
-      <li><b>Not a security audit.</b> A tashan score measures adoption and upkeep. It is not a CVE
-        scan or a code review, and it should not be presented to your users as one.</li>
+      <li><b>Free to ask.</b> Every score, every OSV advisory ID and fix version, install-script commands,
+        build provenance, and declared permissions. No key, no quota, CC BY 4.0.</li>
+      <li><b>Priced for assembly and history.</b> Verified pinned kits (<code>/v0.1/kit</code>) and
+        longitudinal score series (<code>/v0.1/audit</code>, <code>/api/history</code>). Pay with a Pro
+        licence or per call with x402 on Base USDC.</li>
+      <li><b>Never pay-to-rank.</b> Nobody can buy a score, a position or a removal. Enforced by
+        <code>tests/test_firewall.py</code>.</li>
+      <li><b>Scope of security checks.</b> A tashan score measures adoption and upkeep. OSV advisory,
+        install-script and provenance findings are reported separately — we do not review source code or
+        test for prompt injection.</li>
     </ul>
 
-    <h2>Support</h2>
-    <p>The static files above carry no uptime or schema-stability commitment, because they are files.
-      If you are shipping tashan inside a product and need a keyed endpoint, versioning guarantees or
-      change webhooks, that is a conversation:
-      <a class="link" href="mailto:hello@tashan.sh?subject=tashan%20in%20our%20product">hello@tashan.sh</a>.</p>
-
-    <h2>Per-call pricing</h2>
+    <h2>Per-call agent payments (x402 v2 live)</h2>
     <p class="lede">A licence assumes a human &mdash; sign up, hold a key, amortise a month. An agent
-      deciding once has none of that.</p>
-    <p>These endpoints answer in one request, and price in one request.</p>
+      deciding once pays per call in Base USDC with zero account setup.</p>
 
-    <h3><code>POST /v0.1/kit</code> &mdash; name a job, get something that runs</h3>
-    <div class="callout mono fs-sm">curl -X POST https://tashan.sh/v0.1/kit \<br>
+    <div class="board"><div class="board__scroll"><table class="board__t">
+      <thead><tr><th scope="col">Endpoint</th><th scope="col">Free response</th><th class="num" scope="col">Paid (x402)</th><th scope="col">What payment unlocks</th></tr></thead>
+      <tbody>
+        <tr><td><code>POST /v0.1/kit</code></td><td>Ranked shortlist + exclusions</td><td class="num">$0.05</td><td>Verified clean version pins + host config (<code>kit: true</code>)</td></tr>
+        <tr><td><code>POST /v0.1/audit</code></td><td>All current risk findings</td><td class="num">$0.01</td><td>Score series &amp; trajectory per server (<code>history: true</code>)</td></tr>
+        <tr><td><code>GET /api/history</code></td><td>402 quote + free routes</td><td class="num">$0.01</td><td>Full dated score history for one capability ID</td></tr>
+      </tbody>
+    </table></div></div>
+
+    <h3><code>POST /v0.1/kit</code> &mdash; name a job, get a pinned setup</h3>
+    <div class="callout mono fs-sm sniprow"><code>curl -X POST https://tashan.sh/v0.1/kit \<br>
       &nbsp;&nbsp;-H 'content-type: application/json' \<br>
-      &nbsp;&nbsp;-d '{"task":"web-scraping","client":"claude-code"}'</div>
-    <ul class="prose">
-      <li><b>Free</b> &mdash; the ranked shortlist for that job, plus everything we excluded and why.
-        An exclusion is a risk, and risks are never behind a paywall.</li>
-      <li><b>$0.05</b> &mdash; add <code>{"kit": true}</code> and it is assembled: every pick pinned
-        to the version the advisory scan cleared, and a config for your host.</li>
-    </ul>
-    <p>An unpinned config is an unverified one. The verification is the product.</p>
+      &nbsp;&nbsp;-d '{"task":"web-scraping","client":"claude-code"}'</code><button class="sniprow__btn" type="button" data-copy='curl -X POST https://tashan.sh/v0.1/kit -H "content-type: application/json" -d '\''{"task":"web-scraping","client":"claude-code"}'\''' data-copy-label="hosts-kit">copy</button></div>
+    <p>Add <code>"kit": true</code> to request verified clean version pins and a host config for
+      <code>claude-code</code>, <code>cursor</code>, <code>codex</code>, <code>vscode</code>, or
+      <code>windsurf</code> ($0.05 via x402 or Pro licence).</p>
 
-    <h3><code>POST /v0.1/audit</code> &mdash; hand over a config, get back what is rotting</h3>
-    <ul class="prose">
-      <li><b>Free</b> &mdash; every risk we hold about every capability you name: advisories at the
-        version you would install today, deprecation, archived repos, one maintainer left.</li>
-      <li><b>$0.01</b> &mdash; add <code>{"history": true}</code> for the score series behind each
-        row and its direction of travel.</li>
-    </ul>
-    <p>Direction is the one thing a static index cannot tell you.</p>
+    <h3><code>POST /v0.1/audit</code> &mdash; check a stack or quote privately</h3>
+    <p>Send <code>{"servers": ["tavily-mcp", "firecrawl-mcp"]}</code> for every current risk free.
+      Add <code>"history": true</code> ($0.01) for the score series behind each row, or send
+      <code>{"history": true, "count": 5}</code> to quote without naming packages.</p>
 
-    <h3>Paying without an account</h3>
-    <p>Every paid endpoint answers an unauthenticated caller with <b>HTTP 402</b> and the terms in
-      the body: price, checkout link, and the free endpoints answering the same question.</p>
-    <p>Callers with a wallet can pay per request over
-      <a class="link" rel="nofollow" href="https://github.com/coinbase/x402">x402</a> v2, instead of
-      holding a subscription. The <code>accepts</code> array is absent until settlement is live here
-      &mdash; quoting a payment we cannot verify would waste your signature.</p>
+    <h3>How x402 v2 settlement works here</h3>
+    <ol>
+      <li><b>Discover:</b> fetch <a class="link" href="/.well-known/x402"><code>/.well-known/x402</code></a>
+        or call any paid endpoint unauthenticated to receive <b>HTTP 402</b> with a base64
+        <code>PAYMENT-REQUIRED</code> header and Coinbase Bazaar schema.</li>
+      <li><b>Sign &amp; retry:</b> sign an EIP-712 exact USDC authorization on Base (<code>eip155:8453</code>)
+        and resend the request with the <code>PAYMENT-SIGNATURE</code> header.</li>
+      <li><b>Verify &amp; settle:</b> we verify before executing and settle on-chain after the payload is
+        ready, returning the on-chain receipt in <code>PAYMENT-RESPONSE</code>.</li>
+    </ol>
+    <p>Over MCP stdio (<code>npx -y tashan-cli mcp</code>), call <code>find_capability</code> with
+      <code>quote_kit: true</code> for a free quote, then <code>get_tool_kit</code> with a wallet payment
+      to buy and receive the settlement receipt.</p>
 
     <h3>What is not for sale</h3>
-    <p>We do not sell anyone&rsquo;s skill or server content. A capability is its author&rsquo;s work
-      under their licence; every pick links to its source and you fetch it from them.</p>
-    <p>What is paid for is ours: the measurement, the selection over it, the version that is clean
-      today, and the assembly. Nobody can pay to change a score, a rank, or a listing.</p>
+    <p>We do not sell anyone&rsquo;s skill or server content. Every pick links to its own source and
+      licence. Payment covers measurement assembly, clean-version verification, and longitudinal history.
+      Nobody can pay to change a score, rank, or listing.</p>
 
-    <p class="mt-12"><a class="btn btn--ghost" href="/methodology.html">How the score is computed &rsaquo;</a></p>
+    <h2>Support</h2>
+    <p>The static feeds carry no uptime or schema-stability SLA. If you are embedding tashan inside a
+      host or enterprise gateway and need dedicated endpoints or webhooks, write to
+      <a class="link" href="mailto:hello@tashan.sh?subject=tashan%20in%20our%20product">hello@tashan.sh</a>.</p>
+
+    <p class="mt-12"><a class="btn btn--primary" href="/pricing.html">Compare Free, Pro &amp; Agent API &rsaquo;</a> &nbsp; <a class="btn btn--ghost" href="/methodology.html">How the score is computed &rsaquo;</a></p>
 
   </article></main>
 

@@ -40,10 +40,12 @@ Sitemap: https://tashan.sh/sitemap.xml
 # Feed: https://tashan.sh/changes.xml
 
 # agent-facing measurement endpoints (JSON, keyless, CORS-open; see llms.txt)
-# /v0.1/lookup?name=<pkg>   — ONE measurement. Use this to check one package, not the bulk feeds.
-# /v0.1/search?q=<query>    — ranked matches, exact name first
-# /v0.1/scores              — bulk: name -> [score, vitality, evidence, page slug]
-# /v0.1/servers             — bulk: full records in MCP-registry shape
+# /openapi.json              — OpenAPI 3.1 contract for free and paid routes
+# /.well-known/x402          — live pay-per-call Base USDC resources (x402 v2)
+# /v0.1/lookup?name=<pkg>    — ONE measurement. Use this to check one package, not the bulk feeds.
+# /v0.1/search?q=<query>     — ranked matches, exact name first
+# /v0.1/scores               — bulk: name -> [score, vitality, evidence, page slug]
+# /v0.1/servers              — bulk: full records in MCP-registry shape
 
 # Plain-markdown twins — the same facts without the chrome, one per capability AND one per hub.
 # The hubs are the high-intent tier: "best MCP server for <category>", "what to use for <task>",

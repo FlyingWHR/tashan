@@ -667,12 +667,11 @@ def pricing_block():
         "carrying the price, the checkout URL and the free endpoints that answer the same "
         "question — so an agent never has to guess.",
         "- **Paying as software, not as a subscriber:** those same 402s speak "
-        "[x402](https://github.com/coinbase/x402) v2 — a `PAYMENT-REQUIRED` header and an `accepts` "
-        "array — so a caller with a wallet can pay per request instead of holding an account. "
-        "`POST /v0.1/kit` costs $0.05 a call that way, `POST /v0.1/audit` $0.01, and one "
-        "capability's history $0.01. "
-        "The `accepts` array is absent until settlement is live on this deployment, because "
-        "quoting a payment option we cannot verify would waste your signature.",
+        "[x402](https://github.com/coinbase/x402) v2 on Base USDC (`eip155:8453`) — a "
+        "`PAYMENT-REQUIRED` header, an `accepts` array with Coinbase Bazaar metadata, and on-chain "
+        "settlement receipts in `PAYMENT-RESPONSE`. `POST /v0.1/kit` costs $0.05 a call, "
+        "`POST /v0.1/audit` $0.01, and `GET /api/history` $0.01. Machine-readable discovery list: "
+        + BASE + "/.well-known/x402.",
         "",
         "Nobody can pay to change a score, a rank, or a listing, and no listing is paid. If that "
         "were ever untrue the measurement would be worthless, so it is the one rule with a test "
@@ -684,15 +683,22 @@ def pricing_block():
 def llms_txt(caps, cats, by_cat, gen, roles=()):
     """The /llms.txt convention: a plain-markdown map an answer engine can read without running JS."""
     L = ["# tashan", "",
-         "> The intelligence layer for AI capabilities. tashan scores MCP servers and agent skills on "
-         "public evidence — npm downloads and publish cadence, GitHub activity, registry status, and how "
-         "often a server appears in real public agent configs. Nobody can pay to change a score, rank, or "
-         "listing; payment buys depth and tooling only.", "",
+         "> Token saving, security checks, and public evidence for AI agent tools. tashan cuts MCP "
+         "JSON token overhead locally, audits installed servers and skills against OSV advisories, "
+         "install-time scripts and CI provenance, and scores MCP servers and agent skills on public "
+         "evidence. Nobody can pay to change a score, rank, or listing; payment buys compression, "
+         "history, and assembly only.", "",
          "Measurement date: " + (gen or "unknown")[:10] + ". Published dossiers: " + str(len(caps)) + ".", "",
          "## Connect", "",
          "- [API contract](https://tashan.sh/openapi.json): request schemas, free routes and paid operations.",
+         "- [x402 discovery](https://tashan.sh/.well-known/x402): live pay-per-call Base USDC resources.",
          "- [Lookup example](https://tashan.sh/v0.1/lookup?name=tavily-mcp): a dated result for one package.",
-         "- [Local MCP and CLI](https://tashan.sh/start): run `npx -y tashan-cli mcp` for stdio.", "",
+         "- [Local MCP, CLI & GitHub Action](https://tashan.sh/start): run `npx tashan-cli`, `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.", "",
+         "## Empirical studies (reproducible, dated)", "",
+         "- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).",
+         "- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.",
+         "- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.",
+         "- [Agent payment activity](https://tashan.sh/paid): Coinbase Bazaar, PayAI, MPP coverage and indexed Base USDC receipts (`/data/demand.json`).", "",
          # THE MARKDOWN CONVENTION, ANNOUNCED. Every capability has a plain-markdown twin at
          # <page>.md — no JS, no chrome, the same facts. They were generated and then mentioned
          # nowhere: not the sitemap, not a link, not here. An answer engine cannot use a convention

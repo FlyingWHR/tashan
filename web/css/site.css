@@ -1470,6 +1470,28 @@ code.paid { font-family: var(--font-mono); font-size:var(--fs-xs); color: var(--
 .plans--buyers > .plan--pro { background:#111a16; box-shadow:inset 0 2px var(--jade); }
 .plans--buyers .plan__buys { margin-top:auto; }
 .wall-pricing .capsec { border-top:1px solid var(--hairline); padding-top:var(--sp-6); }
+
+/* ---------- pricing evidence strip + inline copyable snippets ---------- */
+.proofstrip { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--sp-3);
+  margin:var(--sp-6) 0 var(--sp-8); border:1px solid var(--hairline); border-radius:var(--radius);
+  background:var(--surface); padding:var(--sp-5) var(--sp-6); }
+.proofstrip__i { min-width:0; }
+.proofstrip__n { font-family:var(--font-mono); font-size:var(--fs-lg); font-weight:600; color:var(--jade); margin:0; }
+.proofstrip__l { font-size:var(--fs-sm); color:var(--text-dim); margin:var(--sp-1) 0 0; line-height:1.45; }
+.proofstrip__l a { color:var(--text); }
+@media (max-width:860px) { .proofstrip { grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--sp-4); } }
+@media (max-width:480px) { .proofstrip { grid-template-columns:1fr; } }
+
+#discovery table.board__t { min-width:0; }
+#discovery table.board__t tbody tr { cursor:default; }
+#discovery .board { margin:var(--sp-4) 0 var(--sp-6); }
+
+.sniprow { display:flex; align-items:flex-start; justify-content:space-between; gap:var(--sp-3); }
+.sniprow > code { min-width:0; flex:1 1 auto; }
+.sniprow__btn { flex:0 0 auto; font-family:var(--font-mono); font-size:var(--fs-micro); letter-spacing:.04em;
+  text-transform:uppercase; color:var(--text-dim); background:transparent; border:1px solid var(--hairline);
+  border-radius:5px; padding:.22rem .55rem; cursor:pointer; transition:border-color .12s, color .12s; }
+.sniprow__btn:hover, .sniprow__btn:focus-visible { border-color:var(--jade-line); color:var(--jade); }
 .wall-index .section--figures { padding-top:0; }
 .wall-index .section--figures dl.stat { gap:0; padding:0; margin:0; border-radius:0; }
 .wall-index .stat__i { padding:var(--sp-5); }
