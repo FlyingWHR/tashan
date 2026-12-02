@@ -45,7 +45,7 @@
         <ul class="plan__feat">
           <li>Find tools and skills by task.</li>
           <li>Check known risks, fixes and permissions.</li>
-          <li>Check your setup with <code>tashan doctor</code>.</li>
+          <li>Audit configs with <code>tashan doctor</code> and scrub leaked secrets free (<code>--redact</code>).</li>
           <li><a class="link" href="#tokens">Try the token counter.</a> See potential savings by day.</li>
         </ul>
         <a class="btn btn--ghost plan__cta" href="/">Browse the Index &rsaquo;</a>
@@ -57,7 +57,7 @@
           <span class="plan__name">tashan Pro</span>
           <span class="plan__price" id="proPrice">$6<small>/mo</small></span>
         </div>
-        <p class="plan__for">Connect a local MCP tool once. Pro shortens its JSON results on the way back to your agent.</p>
+        <p class="plan__for">Connect local MCP tools in one command. Pro shrinks JSON results on the way back to your agent.</p>
         <ul class="plan__feat">
           <li><a class="link" href="#tokens">Export compact tool results.</a> Track tokens removed each day.</li>
           <li>Get score history and suggested replacements.</li>
@@ -124,7 +124,7 @@
     </section>
 
     <section class="capsec" id="tokens">
-      <div class="capsec__hd"><h2>How many tokens could you save?</h2><span class="capsec__aside mono">CLI 0.3.0</span></div>
+      <div class="capsec__hd"><h2>How many tokens could you save?</h2><span class="capsec__aside mono">CLI 0.4.0</span></div>
       <p class="capsec__sub">Paste one JSON result from a tool you use. The counter runs on your device. <a class="link" href="/learn/reduce-mcp-tool-output-cost.html">See measured API costs and when Pro pays for itself.</a></p>
       <form id="tokenPreview" class="token-preview">
         <label for="tokenPayload">Tool result</label>
@@ -133,13 +133,15 @@
         <div class="token-preview__actions"><button class="btn btn--primary" type="submit" disabled>Count tokens</button><button class="btn btn--ghost" type="button">Try 20 search results</button></div>
         <output aria-live="polite"></output>
       </form>
-      <h3>Use it with your agent</h3>
-      <p>In one local MCP server’s settings, put <code>tashan wrap --</code> before its usual command and reconnect. For example, <code>node server.js</code> becomes <code>tashan wrap -- node server.js</code>. Use <code>--table</code> before the separator if your agent accepts rows and columns.</p>
-      <div class="callout mono fs-sm sniprow"><code>tashan daily</code><button class="sniprow__btn" type="button" data-copy="tashan daily" data-copy-label="pricing-daily">copy</button></div>
-      <p>Free shows how many tokens you could remove. With Pro, the same connection returns the smaller result automatically. The daily report counts tokens removed from tool text using o200k_base.</p>
+      <h3>Connect your agent in one command</h3>
+      <p>Wrap local stdio MCP servers across Claude Code, Cursor, VS Code and Windsurf with automatic <code>*.tashan.bak</code> backups (reversible via <code>--restore --apply</code>):</p>
+      <div class="callout mono fs-sm sniprow"><code>npx tashan-cli guard --apply</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli guard --apply" data-copy-label="pricing-guard">copy</button></div>
+      <p>Or wrap one server manually with <code>tashan wrap --prune --redact --table -- &lt;cmd&gt;</code>. Secret redaction (<code>--redact</code>) is always free; Pro shrinks payloads live (<code>--prune</code>, <code>--table</code>, <code>--spill</code>).</p>
+      <div class="callout mono fs-sm sniprow"><code>npx tashan-cli daily</code><button class="sniprow__btn" type="button" data-copy="npx tashan-cli daily" data-copy-label="pricing-daily">copy</button></div>
+      <p>Free measures removable tokens and scrubs leaked keys on the wire. Pro returns the smaller result automatically and tracks daily savings in <code>o200k_base</code>.</p>
       <details><summary>Try the same comparison in your terminal</summary>
         <p><a class="link" href="/assets/tool-results.json" download="results.json">Download the example</a>, then run this command.</p>
-        <div class="callout mono fs-sm sniprow"><code>tashan tokens results.json --table<br><span class="o-50"># with Pro: add --emit to export</span></code><button class="sniprow__btn" type="button" data-copy="tashan tokens results.json --table" data-copy-label="pricing-tokens">copy</button></div>
+        <div class="callout mono fs-sm sniprow"><code>tashan tokens results.json --prune --table<br><span class="o-50"># with Pro: add --emit to export</span></code><button class="sniprow__btn" type="button" data-copy="tashan tokens results.json --prune --table" data-copy-label="pricing-tokens">copy</button></div>
       </details>
     </section>
 
