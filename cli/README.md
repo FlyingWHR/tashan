@@ -43,23 +43,34 @@ run, drawn as a sparkline with its direction. When something you depend on dies,
 measured replacement. $6/mo, 7 days free: [tashan.sh/pricing](https://tashan.sh/pricing). Sign in with
 `tashan login`; in CI, set `TASHAN_KEY=<key>`.
 
-## Automatic savings in Claude Code and Codex
+## Automatic savings & secret redaction in Claude Code, Cursor and Codex
 
-Connect one local stdio MCP server at a time. In its existing configuration, set the command to the installed `tashan` binary and prepend `["wrap", "--", originalCommand]` to its original argument list. Keep its working directory and server-specific environment. For example, a server started with `node /path/server.js` becomes:
+Guard all local stdio MCP servers in one command (dry-run by default; `--apply` writes a `*.tashan.bak` backup first and `--restore --apply` undoes cleanly):
 
-```json
-{"command":"tashan","args":["wrap","--","node","/path/server.js"]}
+```bash
+npx tashan-cli guard                    # preview which local MCP configs can be guarded
+npx tashan-cli guard --apply            # wrap with --prune --redact (saves *.tashan.bak)
+npx tashan-cli guard --restore --apply  # restore original commands and arguments
 ```
 
-Reconnect the server and use the tool as usual. Free mode measures JSON objects and arrays in text results. An active Pro licence automatically removes redundant JSON whitespace when that saves tokens. For a model that accepts tables, use `["wrap","--table","--", ...]` to write repeated field names once. Table mode changes the text representation. Structured MCP results, errors, images and other text pass through.
+Or wrap one local stdio MCP server by hand:
 
-Run `tashan daily` or `tashan daily --json`. **Removed** counts tokens actually taken out of returned text. **Available** shows additional reductions seen in free mode. Counts cover measured JSON text in o200k_base. The local ledger beside your Tashan licence stores the date and counts only. For whole-task spend, compare paired runs with `tashan costs`.
+```json
+{"command":"tashan","args":["wrap","--prune","--redact","--","node","/path/server.js"]}
+```
+
+Reconnect the server and use the tool as usual:
+
+- **`--redact` (always free):** scrubs high-confidence API keys, tokens and PEM private keys locally before tool text enters model context.
+- **`--prune` / `--table` / `--spill`:** Free mode measures removable JSON tokens (`Available`). An active Pro licence automatically removes redundant whitespace, drops empty noise fields (`null`, `""`, `[]`, `{}` with `--prune`), packs uniform arrays (`--table`), and spills oversized outputs (`>4,000` tokens with `--spill`) to a local `0600` file with a compact head+tail pointer.
+
+Run `tashan daily` or `tashan daily --json`. **Removed** counts tokens actually taken out of returned text. **Available** shows additional reductions seen in free mode. **Secrets** counts credentials scrubbed locally. Counts cover measured tool text in `o200k_base`. The local ledger beside your Tashan licence stores the date and counts only. For whole-task spend, compare paired runs with `tashan costs`.
 
 ## Use fewer tokens for tool results
 
-Run `tashan tokens response.json` for a free before/after count in o200k_base. Use `-` to read stdin or `--json` for a machine-readable receipt. With `--table`, uniform arrays can become a JSON object containing columns and rows. Use this option only for a consumer that accepts that layout. The default preserves the JSON structure and numeric literals.
+Run `tashan tokens response.json` (add `--prune` and/or `--table`) for a free before/after count in `o200k_base`. Use `-` to read stdin or `--json` for a machine-readable receipt. With `--table`, uniform arrays become a JSON object containing `columns` and `rows`. With `--prune`, empty noise fields (`null`, `""`, `[]`, `{}`) are dropped and huge inline base64 data URIs are collapsed while preserving `false`, `0`, and array order.
 
-With an active Pro licence, `tashan tokens response.json --emit` writes the chosen payload to stdout. Add the same `--table` flag for a table export. The input stays on your machine. Only licence validation uses the network. Counts measure this text in the named encoding. Provider billing and Claude token counts require run usage.
+With an active Pro licence, `tashan tokens response.json --emit` writes the chosen payload to stdout. The input stays on your machine. Only licence validation uses the network. Counts measure this text in the named encoding. Provider billing and Claude token counts require run usage.
 
 ## Flags
 
