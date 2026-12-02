@@ -6,7 +6,7 @@
   "version": "0.4.0",
   "websiteUrl": "https://tashan.sh",
   "repository": {
-    "url": "https://github.com/FlyingWHR/tashan",
+    "url": "https://github.com/SerotoLabs/tashan",
     "source": "github",
     "subfolder": "cli"
   },
