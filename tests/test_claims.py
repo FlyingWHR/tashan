@@ -513,5 +513,33 @@ if os.path.exists(cov_path):
        f"{_scan_pct}% scanned" in _home_txt,
        f"coverage.json reports {_scan_pct}% scanned for top 1,000")
 
+print()
+print("# supply-chain watch and prune study stay grounded in live data")
+_scw_p = os.path.join(WEB, "learn", "mcp-supply-chain-watch.html")
+if os.path.exists(_scw_p):
+    _scw_t = text(_scw_p)
+    _sc_scanned = [c for c in caps if c.get("sec_scanned_at") or c.get("sec_advisory_count") is not None]
+    _sc_no_prov = sum(1 for c in _sc_scanned if not c.get("sec_provenance"))
+    _sc_install = sum(1 for c in _sc_scanned if c.get("sec_install_script"))
+    _sc_pct = f"{100.0 * _sc_no_prov / max(len(_sc_scanned), 1):.1f}%"
+    ok(f"mcp-supply-chain-watch.html scanned count matches export ({len(_sc_scanned):,})",
+       f"{len(_sc_scanned):,}" in _scw_t,
+       "re-run python3 pipeline/gen_content.py")
+    ok(f"mcp-supply-chain-watch.html missing-provenance share matches export ({_sc_pct})",
+       _sc_pct in _scw_t,
+       "re-run python3 pipeline/gen_content.py")
+    ok(f"mcp-supply-chain-watch.html install-script count matches export ({_sc_install:,})",
+       f"{_sc_install:,}" in _scw_t,
+       "re-run python3 pipeline/gen_content.py")
+else:
+    ok("web/learn/mcp-supply-chain-watch.html exists", False, "run python3 pipeline/gen_content.py")
+
+_ps_p = os.path.join(WEB, "assets", "mcp-prune-study.json")
+ok("web/assets/mcp-prune-study.json exists", os.path.exists(_ps_p), "run node tools/benchmark-mcp-prune.mjs")
+if os.path.exists(_ps_p):
+    _ps = json.load(open(_ps_p, encoding="utf-8"))
+    ok("mcp-prune-study.json has >= 3 measured o200k_base cases",
+       _ps.get("encoding") == "o200k_base" and len(_ps.get("cases") or []) >= 3)
+
 print(("CLAIMS OK" if not fail else "CLAIMS FAILED"))
 sys.exit(fail)

@@ -1,0 +1,132 @@
+{
+  "observed_at": "2026-12-02T06:48:00.681637+00:00",
+  "encoding": "o200k_base",
+  "tool": "cli/tokens.mjs::compareJson",
+  "note": "Measured locally with gpt-tokenizer (o200k_base) on public repository JSON payloads. Prune removes null, empty string, empty array and empty object fields while preserving false, 0 and non-empty values.",
+  "cases": [
+    {
+      "name": "tool-results-20-minified",
+      "description": "20 measured MCP server records (web/assets/tool-results.json, already minified, no null fields)",
+      "bytes": 1543,
+      "encoding": "o200k_base",
+      "original_tokens": 431,
+      "compact_json": {
+        "tokens": 431,
+        "saved": 0,
+        "reduction_pct": 0,
+        "format": "original"
+      },
+      "table": {
+        "tokens": 270,
+        "saved": 161,
+        "reduction_pct": 37.4,
+        "format": "columns-and-rows"
+      },
+      "prune": {
+        "tokens": 431,
+        "saved": 0,
+        "reduction_pct": 0,
+        "format": "original"
+      },
+      "prune_table": {
+        "tokens": 270,
+        "saved": 161,
+        "reduction_pct": 37.4,
+        "format": "columns-and-rows"
+      }
+    },
+    {
+      "name": "tool-results-20-indented",
+      "description": "20 measured MCP server records (web/assets/tool-results.json, 2-space indented)",
+      "bytes": 2024,
+      "encoding": "o200k_base",
+      "original_tokens": 676,
+      "compact_json": {
+        "tokens": 431,
+        "saved": 245,
+        "reduction_pct": 36.2,
+        "format": "compact-json"
+      },
+      "table": {
+        "tokens": 270,
+        "saved": 406,
+        "reduction_pct": 60.1,
+        "format": "columns-and-rows"
+      },
+      "prune": {
+        "tokens": 431,
+        "saved": 245,
+        "reduction_pct": 36.2,
+        "format": "compact-json"
+      },
+      "prune_table": {
+        "tokens": 270,
+        "saved": 406,
+        "reduction_pct": 60.1,
+        "format": "columns-and-rows"
+      }
+    },
+    {
+      "name": "capabilities-20-indented",
+      "description": "First 20 full capability dossiers from web/data/capabilities.json (2-space indented, real nullable fields)",
+      "bytes": 67913,
+      "encoding": "o200k_base",
+      "original_tokens": 21393,
+      "compact_json": {
+        "tokens": 15786,
+        "saved": 5607,
+        "reduction_pct": 26.2,
+        "format": "compact-json"
+      },
+      "table": {
+        "tokens": 15786,
+        "saved": 5607,
+        "reduction_pct": 26.2,
+        "format": "compact-json"
+      },
+      "prune": {
+        "tokens": 15615,
+        "saved": 5778,
+        "reduction_pct": 27,
+        "format": "pruned-json"
+      },
+      "prune_table": {
+        "tokens": 15615,
+        "saved": 5778,
+        "reduction_pct": 27,
+        "format": "pruned-json"
+      }
+    },
+    {
+      "name": "capabilities-60-minified",
+      "description": "First 60 full capability dossiers from web/data/capabilities.json (already minified, real nullable fields)",
+      "bytes": 145652,
+      "encoding": "o200k_base",
+      "original_tokens": 44256,
+      "compact_json": {
+        "tokens": 44256,
+        "saved": 0,
+        "reduction_pct": 0,
+        "format": "original"
+      },
+      "table": {
+        "tokens": 44256,
+        "saved": 0,
+        "reduction_pct": 0,
+        "format": "original"
+      },
+      "prune": {
+        "tokens": 43639,
+        "saved": 617,
+        "reduction_pct": 1.4,
+        "format": "pruned-json"
+      },
+      "prune_table": {
+        "tokens": 43639,
+        "saved": 617,
+        "reduction_pct": 1.4,
+        "format": "pruned-json"
+      }
+    }
+  ]
+}

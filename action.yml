@@ -1,0 +1,105 @@
+name: "tashan — MCP & Agent Skill Auditor"
+description: "Audit .mcp.json, .cursor/mcp.json, .vscode/mcp.json and .claude/skills against public OSV, install-script, provenance and upkeep evidence."
+branding:
+  icon: "shield"
+  color: "green"
+
+inputs:
+  working-directory:
+    description: "Directory containing project MCP configs or .claude/skills"
+    required: false
+    default: "."
+  fail-on:
+    description: "Fail the workflow step on findings: none | alert | warn"
+    required: false
+    default: "none"
+  comment:
+    description: "Post or update a single sticky PR comment (requires pull-requests: write permission)"
+    required: false
+    default: "false"
+  cli-version:
+    description: "tashan-cli version or npm dist-tag to execute"
+    required: false
+    default: "latest"
+  tashan-key:
+    description: "Optional Tashan Pro licence key for score-trend checks"
+    required: false
+    default: ""
+
+outputs:
+  total:
+    description: "Total MCP servers, plugins and skills checked"
+    value: ${{ steps.report.outputs.total }}
+  alerts:
+    description: "Number of items with alert-level findings"
+    value: ${{ steps.report.outputs.alerts }}
+  warnings:
+    description: "Number of items with warn-level findings"
+    value: ${{ steps.report.outputs.warnings }}
+  markdown-path:
+    description: "Path to the generated Markdown report"
+    value: ${{ steps.report.outputs.markdown_path }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run tashan doctor
+      id: doctor
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        TASHAN_KEY: ${{ inputs.tashan-key }}
+        CLI_VERSION: ${{ inputs.cli-version }}
+      run: |
+        OUT_JSON="${RUNNER_TEMP}/tashan-doctor.json"
+        npx --yes "tashan-cli@${CLI_VERSION}" doctor --json > "${OUT_JSON}"
+        echo "json_path=${OUT_JSON}" >> "${GITHUB_OUTPUT}"
+
+    - name: Format audit summary
+      id: report
+      shell: bash
+      env:
+        FAIL_ON: ${{ inputs.fail-on }}
+        JSON_PATH: ${{ steps.doctor.outputs.json_path }}
+      run: |
+        OUT_MD="${RUNNER_TEMP}/tashan-report.md"
+        set +e
+        node "${GITHUB_ACTION_PATH}/tools/action_report.mjs" \
+          "${JSON_PATH}" \
+          --fail-on "${FAIL_ON}" \
+          --out "${OUT_MD}" \
+          --summary "${GITHUB_STEP_SUMMARY}" \
+          --github-output "${GITHUB_OUTPUT}"
+        GATE_EXIT=$?
+        set -e
+        echo "gate_exit=${GATE_EXIT}" >> "${GITHUB_OUTPUT}"
+
+    - name: Post or update PR comment
+      if: ${{ inputs.comment == 'true' && github.event_name == 'pull_request' }}
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        REPO: ${{ github.repository }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        MD_PATH: ${{ steps.report.outputs.markdown_path }}
+      run: |
+        MARKER="<!-- tashan-audit-report -->"
+        EXISTING_ID="$(gh api "repos/${REPO}/issues/${PR_NUMBER}/comments" --paginate \
+          --jq ".[] | select(.body | contains(\"${MARKER}\")) | .id" | head -n 1 || true)"
+        if [ -n "${EXISTING_ID}" ]; then
+          gh api --method PATCH "repos/${REPO}/issues/comments/${EXISTING_ID}" \
+            -F "body=@${MD_PATH}" >/dev/null
+        else
+          gh api --method POST "repos/${REPO}/issues/${PR_NUMBER}/comments" \
+            -F "body=@${MD_PATH}" >/dev/null
+        fi
+
+    - name: Enforce fail-on policy
+      if: ${{ steps.report.outputs.gate_exit != '0' }}
+      shell: bash
+      env:
+        GATE_EXIT: ${{ steps.report.outputs.gate_exit }}
+        FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        echo "::error::tashan audit triggered fail-on=${FAIL_ON}. See job summary for details."
+        exit "${GATE_EXIT}"

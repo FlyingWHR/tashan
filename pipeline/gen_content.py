@@ -315,6 +315,165 @@ def x402_article(caps):
     }
 
 
+def supply_chain_watch(caps):
+    """Live supply-chain metrics over every security-scanned capability in capabilities.json.
+
+    BUILT FROM THE EXPORT EVERY NIGHT, NEVER HARDCODED. Provenance adoption, install-time lifecycle
+    scripts, remote-content reach and declared permissions shift as packages publish new versions.
+    """
+    scanned = [c for c in caps if c.get("sec_scanned_at") or c.get("sec_advisory_count") is not None]
+    no_prov = [c for c in scanned if not c.get("sec_provenance")]
+    install = sorted(
+        (c for c in scanned if c.get("sec_install_script")),
+        key=lambda c: -(c.get("npm_downloads") or 0),
+    )
+    remote = [c for c in scanned if c.get("sec_remote_content")]
+    advisories = sorted(
+        (c for c in scanned if (c.get("sec_advisory_count") or 0) > 0),
+        key=lambda c: -(c.get("npm_downloads") or 0),
+    )
+    perms = {}
+    for c in scanned:
+        raw = c.get("sec_permissions")
+        if not raw:
+            continue
+        if isinstance(raw, str):
+            try:
+                parsed = json.loads(raw)
+            except ValueError:
+                parsed = []
+        elif isinstance(raw, list):
+            parsed = raw
+        else:
+            parsed = []
+        for p in parsed:
+            k = str(p).strip().lower()
+            if k:
+                perms[k] = perms.get(k, 0) + 1
+    perm_rows = sorted(perms.items(), key=lambda kv: (-kv[1], kv[0]))
+    return {
+        "total": len(caps),
+        "scanned": scanned,
+        "no_prov": no_prov,
+        "with_prov": len(scanned) - len(no_prov),
+        "install": install,
+        "remote": remote,
+        "advisories": advisories,
+        "perms": perm_rows,
+    }
+
+
+def supply_chain_article(caps):
+    m = supply_chain_watch(caps)
+    n_scan = len(m["scanned"])
+    if n_scan < 100:
+        return None
+    n_no_prov = len(m["no_prov"])
+    pct_no_prov = 100.0 * n_no_prov / n_scan
+    pct_prov = 100.0 * m["with_prov"] / n_scan
+    n_install = len(m["install"])
+    pct_install = 100.0 * n_install / n_scan
+    n_remote = len(m["remote"])
+    pct_remote = 100.0 * n_remote / n_scan
+    n_adv = len(m["advisories"])
+
+    summary_rows = "".join([
+        f'<tr><td>Security-scanned npm packages</td><td class="num">{n_scan:,}</td><td class="num">of {m["total"]:,}</td></tr>',
+        f'<tr><td>No CI build provenance (<code>dist.attestations</code>)</td><td class="num">{n_no_prov:,}</td><td class="num">{pct_no_prov:.1f}%</td></tr>',
+        f'<tr><td>Published with CI build provenance</td><td class="num">{m["with_prov"]:,}</td><td class="num">{pct_prov:.1f}%</td></tr>',
+        f'<tr><td>Run an install-time script (<code>postinstall</code> / <code>preinstall</code>)</td><td class="num">{n_install:,}</td><td class="num">{pct_install:.1f}%</td></tr>',
+        f'<tr><td>Fetch or serve remote content</td><td class="num">{n_remote:,}</td><td class="num">{pct_remote:.1f}%</td></tr>',
+        f'<tr><td>Known OSV advisories at latest release</td><td class="num">{n_adv:,}</td><td class="num">latest</td></tr>',
+    ])
+
+    install_rows = ""
+    for c in m["install"][:15]:
+        pkg = c.get("npm_pkg") or c.get("id") or ""
+        dl = f"{c['npm_downloads']:,}" if c.get("npm_downloads") else "&mdash;"
+        cmd = str(c.get("sec_install_script") or "")
+        if len(cmd) > 56:
+            cmd = cmd[:53] + "..."
+        ev = ('<a class="link" href="/capability/' + esc(c["slug"]) + '.html">dossier</a>'
+              if c.get("slug") else "&mdash;")
+        install_rows += (
+            f'<tr><td><code>{esc(pkg)}</code></td>'
+            f'<td class="num">{dl}</td>'
+            f'<td><code>{esc(cmd)}</code></td>'
+            f'<td>{ev}</td></tr>'
+        )
+
+    perm_rows = "".join(
+        f'<tr><td><code>{esc(k)}</code></td><td class="num">{v:,}</td>'
+        f'<td class="num">{100.0 * v / n_scan:.1f}%</td></tr>'
+        for k, v in m["perms"][:10]
+    )
+
+    return {
+        "slug": "mcp-supply-chain-watch",
+        "lang": "en",
+        "title": "MCP supply-chain watch: provenance & install scripts",
+        "desc": (f"Nightly scan of {n_scan:,} MCP packages: {pct_no_prov:.1f}% lack CI provenance, "
+                 f"{n_install:,} run install scripts, and {n_remote:,} fetch remote content."),
+        "quick": (f"Across <b>{n_scan:,}</b> security-scanned MCP packages in tashan&rsquo;s nightly index, "
+                  f"<b>{n_no_prov:,} ({pct_no_prov:.1f}%)</b> publish without npm CI build provenance, "
+                  f"<b>{n_install:,} ({pct_install:.1f}%)</b> execute a lifecycle script during "
+                  f"<code>npm install</code>, and <b>{n_remote:,}</b> reach remote content. "
+                  f"Every count below is derived nightly from public npm and OSV metadata."),
+        "sections": [
+            {"q": "What does the latest nightly scan show?",
+             "body": '<div class="board"><div class="board__scroll"><table class="board__t"><thead><tr>'
+                     '<th scope="col">Signal</th><th class="num" scope="col">Packages</th>'
+                     '<th class="num" scope="col">Share</th></tr></thead><tbody>'
+                     + summary_rows + '</tbody></table></div></div>'
+                     '<p>An install script or missing attestation is not proof of malice. '
+                     'It marks where code runs automatically or lacks a verifiable link to source.</p>'},
+            {"q": "Which widely used packages run install-time scripts?",
+             "body": '<p>Running <code>npx -y &lt;pkg&gt;</code> executes lifecycle hooks before the server starts. '
+                     'These are the highest-adoption scanned packages carrying an install script today:</p>'
+                     '<div class="board"><div class="board__scroll"><table class="board__t"><thead><tr>'
+                     '<th scope="col">Package</th><th class="num" scope="col">Weekly</th>'
+                     '<th scope="col">Lifecycle script</th><th scope="col">Evidence</th></tr></thead><tbody>'
+                     + install_rows + '</tbody></table></div></div>'
+                     '<p>Many hooks are benign, such as setting executable bits or downloading platform binaries. '
+                     'Inspect the exact command in each dossier before approving it on a developer laptop.</p>'},
+            {"q": "What permissions do scanned MCP servers declare?",
+             "body": '<p>tashan extracts declared capability reach from package metadata and tool schemas. '
+                     'High-privilege surfaces are common across developer tools:</p>'
+                     '<div class="board"><div class="board__scroll"><table class="board__t"><thead><tr>'
+                     '<th scope="col">Surface</th><th class="num" scope="col">Packages</th>'
+                     '<th class="num" scope="col">Share</th></tr></thead><tbody>'
+                     + perm_rows + '</tbody></table></div></div>'},
+            {"q": "How can I audit my config locally or in pull requests?",
+             "body": '<p>Check every local client config without uploading anything:</p>'
+                     '<pre class="snip"><code>npx tashan-cli doctor</code></pre>'
+                     '<p>Or drop the GitHub Action into CI to check <code>.mcp.json</code>, '
+                     '<code>.cursor/mcp.json</code> and <code>.claude/skills</code> on every pull request:</p>'
+                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@main\n'
+                     '  with:\n'
+                     '    fail-on: alert\n'
+                     '    comment: true</code></pre>'
+                     '<p>See <a class="link" href="/start.html#ci">CI setup instructions</a> or '
+                     '<a class="link" href="/audit.html">paste a config in the browser</a>.</p>'},
+        ],
+        "howto": [
+            "Run npx tashan-cli doctor to inspect installed MCP servers locally without uploading configs.",
+            "Review any package with a postinstall or preinstall script before using npx -y.",
+            "Prefer packages with CI build provenance (dist.attestations) and pinned versions.",
+            "Add SerotoLabs/tashan@main to GitHub Actions to flag risky config edits in pull requests.",
+        ],
+        "faq": [
+            ("Does missing CI provenance mean a package is malicious?",
+             "No. Most npm packages are still published without Sigstore attestations. "
+             "Provenance proves a tarball came from a specific CI workflow rather than an untraceable local publish."),
+            ("Does a postinstall script mean a server is unsafe?",
+             "No. Legitimate servers use install scripts to set file permissions or fetch binaries. "
+             "Because the script runs immediately on install, tashan surfaces the exact command so you can verify it."),
+            ("How often are these numbers updated?",
+             "Every night from live npm registry metadata, GitHub repository state, OSV advisories and the MCP registry."),
+        ],
+    }
+
+
 def tool_cost_article():
     from decimal import Decimal, ROUND_CEILING
     with open(os.path.join(ROOT, "web/assets/mcp-cost-study.json")) as f:
@@ -380,7 +539,7 @@ def tool_cost_article():
              "We priced those counts at $0.40, $0.10 and $1.60 per million respectively.</p><p>"
              '<a href="https://developers.openai.com/api/docs/models/gpt-4.1-mini">OpenAI model rates</a> · '
              '<a href="/assets/mcp-cost-study.json">Download the measurements</a> · '
-             '<a href="https://github.com/FlyingWHR/tashan/blob/main/tools/benchmark-mcp-cost.py">Run the benchmark</a>.</p>'
+             '<a href="https://github.com/SerotoLabs/tashan/blob/main/tools/benchmark-mcp-cost.py">Run the benchmark</a>.</p>'
              '<p>To check one of your own JSON results locally, <a href="/pricing.html#tokens">try the token counter</a>.</p>'},
         ],
     }
@@ -388,6 +547,9 @@ def tool_cost_article():
 
 def build_articles(caps):
     A = [tool_cost_article()]
+    scw = supply_chain_article(caps)
+    if scw:
+        A.append(scw)
     dep = deprecated_article(caps)
     if dep:
         A.append(dep)
