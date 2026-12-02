@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Review Cycle Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-review-cycle-pack.html) | 39 | 1 marketplaces | active |
 | 3 | [Editing Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-editing-pack.html) | 39 | 1 marketplaces | active |
 | 4 | [Design Thinking Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-design-thinking-pack.html) | 39 | 1 marketplaces | active |
-| 5 | [Fourchan](https://tashan.sh/capability/pkg-fourchan-mcp.html) | 44 | 193/wk | active |
+| 5 | [Fourchan](https://tashan.sh/capability/pkg-fourchan-mcp.html) | 43 | 193/wk | active |
 
 ## What these numbers are not
 

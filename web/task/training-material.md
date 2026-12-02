@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 72 | 945/wk | active |
-| 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 47 | 117 ★ | active |
+| 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 46 | 117 ★ | active |
 | 3 | [Campus CLI](https://tashan.sh/capability/pkg-campus-cli.html) | 41 | 50/wk | active |
 | 4 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 36 | 26 ★ | abandoned |
 | 5 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 51 | 226/wk | active |
@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
 | 12 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 44 | 330/wk | active |
 | 13 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 44 | 212/wk | active |
-| 14 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 44 | 81/wk | active |
+| 14 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 43 | 81/wk | active |
 | 15 | [UNESCO UIS — Education, Science & Culture Statistics (provenance-first)](https://tashan.sh/capability/pkg-uis-mcp-server.html) | 38 | 46/wk | active |
 
 ## What these numbers are not

@@ -13,11 +13,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 63 | 4k ★ | active |
 | 2 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 38 | 123 ★ | active |
-| 3 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 53 | 1k ★ | active |
+| 3 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 52 | 1k ★ | active |
 | 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 47 | 238 ★ | active |
-| 5 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 32 | 19 ★ | active |
+| 5 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 31 | 19 ★ | active |
 | 6 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 63 | 5k ★ | active |
-| 7 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 55 | 970/wk | active |
+| 7 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 54 | 970/wk | active |
 | 8 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 46 | 208/wk | active |
 | 9 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 44 | 209/wk | active |
 | 10 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 43 | 67/wk | active |

@@ -19,37 +19,37 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 | 7 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 8 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 52 | 68 ★ | active |
-| 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 50 | 104 ★ | active |
+| 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 49 | 104 ★ | active |
 | 10 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 758/wk | abandoned |
-| 11 | [Pixeltable](https://tashan.sh/capability/plugin-pixeltable-pixeltable-skill-pixeltable.html) | 43 | 5 ★ | active |
-| 12 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 39 | 20 ★ | active |
+| 11 | [Pixeltable](https://tashan.sh/capability/plugin-pixeltable-pixeltable-skill-pixeltable.html) | 42 | 5 ★ | active |
+| 12 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 38 | 20 ★ | active |
 | 13 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 38 | 20 ★ | abandoned |
 | 14 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 37 | 3 ★ | abandoned |
 | 15 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 36 | 51 ★ | active |
 | 16 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 34 | 25 ★ | abandoned |
 | 17 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 77 | 11k/wk | active |
-| 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 74 | 9k/wk | active |
-| 19 | [Hypequery](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 73 | 7k/wk | active |
+| 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 9k/wk | active |
+| 19 | [Hypequery](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 72 | 7k/wk | active |
 | 20 | [Openora](https://tashan.sh/capability/pkg-openora-mcp.html) | 52 | 4k/wk | active |
 | 21 | [Sap AI Core](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-ai-core.html) | 42 | 1 marketplaces | — |
 | 22 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 34 | 3 ★ | active |
 | 23 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 53 | 402 ★ | active |
 | 24 | [Local RAG](https://tashan.sh/capability/pkg-mcp-local-rag.html) | 69 | 2k/wk | active |
 | 25 | [Socraticode](https://tashan.sh/capability/pkg-socraticode.html) | 68 | 2k/wk | active |
-| 26 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 62 | 3k ★ | active |
-| 27 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 48 | 212/wk | active |
-| 28 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 47 | 347/wk | active |
-| 29 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 47 | 104/wk | active |
+| 26 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 61 | 3k ★ | active |
+| 27 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 47 | 347/wk | active |
+| 28 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 47 | 212/wk | active |
+| 29 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 46 | 104/wk | active |
 | 30 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 45 | 144/wk | active |
-| 31 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 43 | 258/wk | active |
-| 32 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 43 | 42/wk | active |
-| 33 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 42 | 180/wk | active |
-| 34 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 42 | 154/wk | active |
-| 35 | [Scrivener](https://tashan.sh/capability/pkg-scrivener-mcp.html) | 42 | 141/wk | active |
-| 36 | [Memory Graph](https://tashan.sh/capability/pkg-mcp-memory-graph.html) | 41 | 141/wk | active |
-| 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 78 | 97k/wk | active |
+| 31 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 42 | 258/wk | active |
+| 32 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 42 | 154/wk | active |
+| 33 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 42 | 42/wk | active |
+| 34 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 41 | 180/wk | active |
+| 35 | [Scrivener](https://tashan.sh/capability/pkg-scrivener-mcp.html) | 41 | 141/wk | active |
+| 36 | [Memory Graph](https://tashan.sh/capability/pkg-mcp-memory-graph.html) | 40 | 141/wk | active |
+| 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 77 | 97k/wk | active |
 | 38 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 69 | 1k/wk | active |
-| 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 61 | 1k/wk | active |
+| 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 60 | 1k/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 2k/wk | active |
 
 Showing the top 40 of 112. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.

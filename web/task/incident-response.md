@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
 | 7 | [Firehydrant](https://tashan.sh/capability/pkg-firehydrant-mcp.html) | 38 | 783/wk | abandoned |
 | 8 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 49 | 18 ★ | active |
-| 9 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 43 | 190/wk | active |
+| 9 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 42 | 190/wk | active |
 
 ## What these numbers are not
 

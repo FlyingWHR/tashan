@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1127,
+  "full": 1124,
   "grade": 3817,
-  "n": 130007,
-  "scan": 10031,
-  "score": 83134,
-  "task": 5559
+  "n": 132085,
+  "scan": 10101,
+  "score": 83886,
+  "task": 5593
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 49,
+  "tasked_pct": 48,
   "tier": "top1000"
  },
  "queue": [
@@ -57,6 +57,16 @@
    "name": "fallow"
   },
   {
+   "downloads": 2617774,
+   "id": "pkg:@modelcontextprotocol/server-pdf",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@modelcontextprotocol/server-pdf"
+  },
+  {
    "downloads": 1371688,
    "id": "pkg:e2e",
    "kind": "npm",
@@ -73,16 +83,6 @@
     "task"
    ],
    "name": "@modelcontextprotocol/server-filesystem"
-  },
-  {
-   "downloads": 1221903,
-   "id": "pkg:@modelcontextprotocol/server-pdf",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@modelcontextprotocol/server-pdf"
   },
   {
    "downloads": 1059103,
@@ -179,6 +179,16 @@
    "name": "@azure-devops/mcp"
   },
   {
+   "downloads": 208965,
+   "id": "pkg:@sentry/mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@sentry/mcp-server"
+  },
+  {
    "downloads": 182844,
    "id": "pkg:@modelcontextprotocol/server-slack",
    "kind": "npm",
@@ -262,16 +272,6 @@
     "grade"
    ],
    "name": "figma-developer-mcp"
-  },
-  {
-   "downloads": 134579,
-   "id": "pkg:@sentry/mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@sentry/mcp-server"
   },
   {
    "downloads": 132252,
@@ -370,7 +370,7 @@
    "name": "agentic-flow"
   },
   {
-   "downloads": 93514,
+   "downloads": 95381,
    "id": "pkg:@launchdarkly/mcp-server",
    "kind": "npm",
    "missing": [
@@ -420,20 +420,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 38,
-   "grade": 43,
+   "full": 39,
+   "grade": 44,
    "n": 100,
    "scan": 100,
    "score": 96,
    "task": 70
   },
   "top1000": {
-   "full": 198,
-   "grade": 242,
+   "full": 195,
+   "grade": 237,
    "n": 1000,
    "scan": 1000,
-   "score": 967,
-   "task": 486
+   "score": 969,
+   "task": 485
   }
  }
 }

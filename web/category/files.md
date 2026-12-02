@@ -11,45 +11,45 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem.html) | 98 | 1.3m/wk | active |
-| 2 | [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) | 97 | 213k/wk | active |
+| 1 | [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) | 98 | 212k/wk | active |
+| 2 | [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem.html) | 97 | 1.3m/wk | active |
 | 3 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 996k/wk | active |
 | 4 | [Discourse](https://tashan.sh/capability/pkg-discourse-mcp.html) | 73 | 21k/wk | active |
-| 5 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 5k/wk | active |
-| 6 | [Mempalace](https://tashan.sh/capability/plugin-mempalace-mempalace-mempalace.html) | 72 | 58k ★ | active |
-| 7 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 71 | 9k ★ | active |
+| 5 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 72 | 5k/wk | active |
+| 6 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 71 | 9k ★ | active |
+| 7 | [Mempalace](https://tashan.sh/capability/plugin-mempalace-mempalace-mempalace.html) | 71 | 58k ★ | active |
 | 8 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
 | 9 | [Rigour Labs](https://tashan.sh/capability/pkg-rigour-labs-mcp.html) | 70 | 928/wk | active |
-| 10 | [Memory · cerefox](https://tashan.sh/capability/pkg-cerefox-memory.html) | 68 | 888/wk | active |
-| 11 | [Brains](https://tashan.sh/capability/pkg-brains-mcp.html) | 67 | 891/wk | active |
-| 12 | [Weft](https://tashan.sh/capability/pkg-weft-canvas.html) | 63 | 866/wk | active |
-| 13 | [Mem9](https://tashan.sh/capability/plugin-mem9-ai-mem9-mem9.html) | 62 | 1k ★ | active |
-| 14 | [Supercompress](https://tashan.sh/capability/pkg-supercompress-proxy.html) | 59 | 357/wk | active |
-| 15 | [Nephew](https://tashan.sh/capability/pkg-nephew.html) | 59 | 336/wk | active |
-| 16 | [Jevmem](https://tashan.sh/capability/pkg-jevmem.html) | 58 | 158/wk | active |
+| 10 | [Brains](https://tashan.sh/capability/pkg-brains-mcp.html) | 67 | 891/wk | active |
+| 11 | [Memory · cerefox](https://tashan.sh/capability/pkg-cerefox-memory.html) | 67 | 888/wk | active |
+| 12 | [Weft](https://tashan.sh/capability/pkg-weft-canvas.html) | 62 | 866/wk | active |
+| 13 | [Mem9](https://tashan.sh/capability/plugin-mem9-ai-mem9-mem9.html) | 61 | 1k ★ | active |
+| 14 | [BukDesk cloud helper](https://tashan.sh/capability/pkg-bukdesk-cloud-mcp.html) | 61 | 552/wk | active |
+| 15 | [Supercompress](https://tashan.sh/capability/pkg-supercompress-proxy.html) | 58 | 357/wk | active |
+| 16 | [Nephew](https://tashan.sh/capability/pkg-nephew.html) | 58 | 336/wk | active |
 | 17 | [Warm](https://tashan.sh/capability/pkg-warm-mcp.html) | 57 | 328/wk | active |
 | 18 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
 | 19 | [Flowdot AI](https://tashan.sh/capability/pkg-flowdot-ai-mcp-server.html) | 56 | 546/wk | active |
-| 20 | [Lowdown Proxy](https://tashan.sh/capability/pkg-lowdown-proxy.html) | 55 | 496/wk | active |
+| 20 | [Lowdown Proxy](https://tashan.sh/capability/pkg-lowdown-proxy.html) | 54 | 496/wk | active |
 | 21 | [Doc Cheap](https://tashan.sh/capability/pkg-doc-cheap-mcp.html) | 53 | 125/wk | active |
 | 22 | [Google Drive · mcp-z](https://tashan.sh/capability/pkg-mcp-z-mcp-drive.html) | 52 | 349/wk | active |
 | 23 | [Knowl](https://tashan.sh/capability/pkg-dat999zx-knowl.html) | 52 | 261/wk | active |
 | 24 | [Gogcli MCP Drive](https://tashan.sh/capability/pkg-gogcli-mcp-drive.html) | 51 | 220/wk | active |
 | 25 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 51 | 212/wk | active |
-| 26 | [Sunstone Weave: Local Semantic Code Search](https://tashan.sh/capability/pkg-blackwindow-weave-mcp.html) | 50 | 438/wk | active |
-| 27 | [Terminal Commander](https://tashan.sh/capability/pkg-terminal-commander.html) | 48 | 350/wk | active |
-| 28 | [Fileditor](https://tashan.sh/capability/pkg-fileditor-mcp.html) | 48 | 257/wk | active |
-| 29 | [Braincloud MCP Helper](https://tashan.sh/capability/pkg-braincloud-mcp-helper.html) | 48 | 123/wk | active |
-| 30 | [Srift](https://tashan.sh/capability/pkg-srift-transfer.html) | 47 | 253/wk | active |
-| 31 | [Beepflow](https://tashan.sh/capability/pkg-beepflow-mcp.html) | 47 | 214/wk | active |
-| 32 | [Evernode](https://tashan.sh/capability/pkg-evernode-mcp.html) | 46 | 198/wk | active |
-| 33 | [Engram](https://tashan.sh/capability/pkg-devinmlowe-engram.html) | 45 | 219/wk | active |
-| 34 | [Kawacode](https://tashan.sh/capability/pkg-kawacode-mcp.html) | 45 | 135/wk | active |
-| 35 | [Bourdon](https://tashan.sh/capability/pkg-getbourdon-mcp-server.html) | 45 | 77/wk | active |
-| 36 | [Recall · @clauderecallhq](https://tashan.sh/capability/pkg-clauderecallhq-cli.html) | 44 | 221/wk | active |
-| 37 | [Daileyos](https://tashan.sh/capability/pkg-daileyos-mcp-server.html) | 44 | 109/wk | active |
-| 38 | [Desktop Commander · tokor](https://tashan.sh/capability/pkg-tokor-desktop-commander.html) | 44 | 101/wk | active |
-| 39 | [Clio](https://tashan.sh/capability/pkg-oktopeak-clio-mcp.html) | 43 | 122/wk | active |
+| 26 | [Sunstone Weave: Local Semantic Code Search](https://tashan.sh/capability/pkg-blackwindow-weave-mcp.html) | 49 | 438/wk | active |
+| 27 | [Terminal Commander](https://tashan.sh/capability/pkg-terminal-commander.html) | 47 | 350/wk | active |
+| 28 | [Fileditor](https://tashan.sh/capability/pkg-fileditor-mcp.html) | 47 | 257/wk | active |
+| 29 | [Beepflow](https://tashan.sh/capability/pkg-beepflow-mcp.html) | 47 | 214/wk | active |
+| 30 | [Braincloud MCP Helper](https://tashan.sh/capability/pkg-braincloud-mcp-helper.html) | 47 | 123/wk | active |
+| 31 | [Srift](https://tashan.sh/capability/pkg-srift-transfer.html) | 46 | 253/wk | active |
+| 32 | [Engram](https://tashan.sh/capability/pkg-devinmlowe-engram.html) | 45 | 219/wk | active |
+| 33 | [Evernode](https://tashan.sh/capability/pkg-evernode-mcp.html) | 45 | 198/wk | active |
+| 34 | [Recall · @clauderecallhq](https://tashan.sh/capability/pkg-clauderecallhq-cli.html) | 44 | 221/wk | active |
+| 35 | [Kawacode](https://tashan.sh/capability/pkg-kawacode-mcp.html) | 44 | 135/wk | active |
+| 36 | [Bourdon](https://tashan.sh/capability/pkg-getbourdon-mcp-server.html) | 44 | 77/wk | active |
+| 37 | [Clio](https://tashan.sh/capability/pkg-oktopeak-clio-mcp.html) | 43 | 122/wk | active |
+| 38 | [Daileyos](https://tashan.sh/capability/pkg-daileyos-mcp-server.html) | 43 | 109/wk | active |
+| 39 | [Desktop Commander · tokor](https://tashan.sh/capability/pkg-tokor-desktop-commander.html) | 43 | 101/wk | active |
 | 40 | [Elephant](https://tashan.sh/capability/plugin-tonone-ai-elephant-elephant.html) | 42 | 9 ★ | active |
 
 Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/category/files.html.

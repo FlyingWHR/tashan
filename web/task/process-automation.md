@@ -13,13 +13,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 60 | 1k ★ | active |
 | 2 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 51 | 80 ★ | active |
-| 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 46 | 381 ★ | active |
-| 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 44 | 24 ★ | active |
+| 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
+| 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
 | 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 996k/wk | active |
-| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 39k/wk | active |
-| 7 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 71 | 5k/wk | active |
-| 8 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 67 | 3k ★ | active |
-| 9 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 64 | 3k/wk | active |
+| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 78 | 54k/wk | active |
+| 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
+| 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 71 | 5k/wk | active |
+| 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 67 | 3k ★ | active |
 | 10 | [Claude Harness](https://tashan.sh/capability/plugin-chachamaru127-claude-code-harness-claude-harness.html) | 63 | 3k ★ | active |
 | 11 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 60 | 426 ★ | active |
 | 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 49 | 49 ★ | active |
@@ -33,26 +33,26 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | active |
 | 21 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 35 | 38 ★ | active |
 | 22 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 35 | 6 ★ | active |
-| 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 35 | 5 ★ | active |
-| 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 33 | 26 ★ | abandoned |
-| 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 86 | 249k/wk | active |
-| 26 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 74 | 9k/wk | active |
-| 27 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 69 | 5k/wk | active |
+| 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 34 | 5 ★ | active |
+| 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
+| 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 85 | 249k/wk | active |
+| 26 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 9k/wk | active |
+| 27 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 68 | 5k/wk | active |
 | 28 | [Openowl](https://tashan.sh/capability/pkg-openowl.html) | 52 | 2k/wk | active |
 | 29 | [Sap Btp Cias](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cias.html) | 42 | 1 marketplaces | — |
 | 30 | [Sap Btp Integration Suite](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-integration-suite.html) | 42 | 1 marketplaces | — |
 | 31 | [Sap Btp Intelligent Situation Automation](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-intelligent-situation-automation.html) | 42 | 1 marketplaces | — |
 | 32 | [Sap Btp Job Scheduling](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-job-scheduling.html) | 42 | 1 marketplaces | — |
 | 33 | [Imessage · adelaidasofia](https://tashan.sh/capability/plugin-adelaidasofia-imessage-mcp-imessage-mcp.html) | 37 | 2 ★ | active |
-| 34 | [Mise](https://tashan.sh/capability/plugin-brentmitchell25-mise-plugin-mise.html) | 37 | 2 ★ | active |
-| 35 | [Shippo](https://tashan.sh/capability/plugin-goshippo-ai-shippo.html) | 36 | 1 ★ | active |
-| 36 | [Slack · adelaidasofia](https://tashan.sh/capability/plugin-adelaidasofia-slack-mcp-slack-mcp.html) | 36 | 1 ★ | active |
-| 37 | [Superglue](https://tashan.sh/capability/plugin-superglue-ai-cli-superglue.html) | 36 | 1 ★ | active |
-| 38 | [Wu Whatsapp](https://tashan.sh/capability/plugin-ibrahimhajjaj-wu-cli-wu-whatsapp.html) | 32 | 14 ★ | active |
-| 39 | [Sn](https://tashan.sh/capability/plugin-tehubersheezy-servicenow-cli-sn.html) | 30 | 3 ★ | active |
-| 40 | [Zapier](https://tashan.sh/capability/plugin-zapier-zapier-mcp-zapier.html) | 60 | 363 ★ | active |
+| 34 | [Slack · adelaidasofia](https://tashan.sh/capability/plugin-adelaidasofia-slack-mcp-slack-mcp.html) | 36 | 1 ★ | active |
+| 35 | [Superglue](https://tashan.sh/capability/plugin-superglue-ai-cli-superglue.html) | 36 | 1 ★ | active |
+| 36 | [Mise](https://tashan.sh/capability/plugin-brentmitchell25-mise-plugin-mise.html) | 36 | 2 ★ | active |
+| 37 | [Wu Whatsapp](https://tashan.sh/capability/plugin-ibrahimhajjaj-wu-cli-wu-whatsapp.html) | 31 | 14 ★ | active |
+| 38 | [Sn](https://tashan.sh/capability/plugin-tehubersheezy-servicenow-cli-sn.html) | 30 | 3 ★ | active |
+| 39 | [Zapier](https://tashan.sh/capability/plugin-zapier-zapier-mcp-zapier.html) | 59 | 363 ★ | active |
+| 40 | [Servicenow SDK](https://tashan.sh/capability/plugin-servicenow-sdk-servicenow-sdk.html) | 55 | 104 ★ | active |
 
-Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
+Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
 
 ## What these numbers are not
 
