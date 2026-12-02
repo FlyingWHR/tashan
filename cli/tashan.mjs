@@ -663,17 +663,18 @@ const rowsOf = (d) => (Array.isArray(d) ? d : d.capabilities || []);
 // The first line says what the tool DOES, not what it is. "The measured layer for AI capabilities"
 // is a positioning statement; nobody can act on it.
 const USAGE = `
-${bold("tashan")} — check your agent's toolbox: anything dead, deprecated or malicious? ${dim("· " + SITE)}
+${bold("tashan")} — keep your agent's toolbox lean and safe ${dim("· " + SITE)}
 
-  ${jade("tashan")}                      check the toolbox you already have ${dim("(the default)")}
+  ${jade("tashan")}                      check your stack: risks, advisories, dead or unused tools ${dim("(default)")}
+  ${jade("tashan guard")} [--apply]      guard local MCP configs (prune tokens + scrub secrets; --restore undoes)
+  ${jade("tashan wrap")} [--prune --redact --table --spill] -- <cmd> [args]   wrap one stdio MCP server
+  ${jade("tashan daily")}                show daily tokens removed, available savings, and secrets scrubbed
+  ${jade("tashan tokens")} <file|->      preview input tokens (--prune / --table / --ci, --emit with Pro)
+  ${jade("tashan costs")} <file>         compare usage and spend for paired runs
   ${jade("tashan search")} <query>       find MCP servers & skills, ranked on public evidence
   ${jade("tashan info")} <name>          one capability in full, and how to install it
-  ${jade("tashan wrap")} [--table] -- <server> [args]   measure MCP tool results, compact automatically with Pro
-  ${jade("tashan daily")}                 show daily input tokens removed and still available
-  ${jade("tashan costs")} <file>       compare usage and spend for the same tasks
-  ${jade("tashan tokens")} <file|->    preview input tokens (--table for JSON, --emit with Pro)
   ${jade("tashan mcp")}                  run tashan as an MCP server, so your agent can ask
-  ${dim("tashan login")} ${dim("/")} ${dim("logout")}         ${dim("Pro: the replacement for anything dead, and 30 days of history")}
+  ${dim("tashan login")} ${dim("/")} ${dim("logout")}       ${dim("Pro: automatic token compression, replacements, and score history")}
 
   ${dim("flags:")}  --json   --all   --limit <n>   ${dim("· CI: TASHAN_KEY=<key> tashan doctor")}
 `;
@@ -912,8 +913,52 @@ export function renderDoctor(results, problems, sum, pro = false, verbose = fals
 export const NEEDS_INDEX = new Set(["search", "top", "info", "add", "doctor"]);
 
 export async function main(argv) {
+  if (argv[0] === "guard") {
+    try {
+      const { planGuard, applyGuard, formatGuardPlan } = await import("./guard.mjs");
+      const { configLocations } = await import("./doctor.mjs");
+      const rest = argv.slice(1);
+      const apply = rest.includes("--apply");
+      const restore = rest.includes("--restore");
+      const asJson = rest.includes("--json");
+      const table = rest.includes("--table");
+      const spill = rest.includes("--spill");
+      const prune = !rest.includes("--no-prune");
+      const redact = !rest.includes("--no-redact");
+      const cfgIdx = rest.indexOf("--config");
+      const cfgPath = cfgIdx >= 0 ? rest[cfgIdx + 1] : null;
+      const flags = [];
+      if (prune) flags.push("--prune");
+      if (redact) flags.push("--redact");
+      if (table) flags.push("--table");
+      if (spill) flags.push("--spill");
+      const locations = cfgPath
+        ? [{ client: "Custom", scope: "custom", path: absolutePath(cfgPath), key: "mcpServers" }]
+        : configLocations();
+      const plan = planGuard(locations, { restore, flags });
+      const written = apply ? applyGuard(plan) : [];
+      if (asJson) {
+        process.stdout.write(JSON.stringify({
+          mode: plan.mode,
+          applied: apply,
+          flags: plan.flags,
+          written,
+          files: plan.files.map(({ nextJson: _n, ...f }) => f),
+          problems: plan.problems,
+        }) + "\n");
+      } else {
+        process.stdout.write(formatGuardPlan(plan, apply));
+      }
+      return 0;
+    } catch (err) {
+      process.stderr.write(err.message + "\n");
+      return 1;
+    }
+  }
   if (argv[0] === "wrap" || argv[0] === "daily") {
-    const path = join(dirname(keyPath()), "tool-usage.jsonl");
+    const baseDir = dirname(keyPath());
+    const path = join(baseDir, "tool-usage.jsonl");
+    const spillDir = join(baseDir, "spill");
     try {
       const { wrapServer, dailySavings, dailyText } = await import("./savings.mjs");
       if (argv[0] === "daily") {
@@ -926,11 +971,16 @@ export async function main(argv) {
         return 0;
       }
       const split = argv.indexOf("--");
-      const table = split === 2 && argv[1] === "--table";
-      if ((!table && split !== 1) || !argv[split + 1]) {
-        process.stderr.write("Usage: tashan wrap [--table] -- <MCP server command> [arguments]\n");
+      const wrapFlags = split > 0 ? argv.slice(1, split) : [];
+      const known = new Set(["--table", "--prune", "--redact", "--spill"]);
+      if (split < 1 || !argv[split + 1] || wrapFlags.some(f => !known.has(f))) {
+        process.stderr.write("Usage: tashan wrap [--table] [--prune] [--redact] [--spill] -- <MCP server command> [arguments]\n");
         return 2;
       }
+      const table = wrapFlags.includes("--table");
+      const prune = wrapFlags.includes("--prune");
+      const redact = wrapFlags.includes("--redact");
+      const spill = wrapFlags.includes("--spill");
       let active = false, expires = 0;
       async function getPro() {
         if (Date.now() >= expires) {
@@ -942,7 +992,7 @@ export async function main(argv) {
         }
         return active;
       }
-      return await wrapServer(argv[split + 1], argv.slice(split + 2), { path, table, getPro });
+      return await wrapServer(argv[split + 1], argv.slice(split + 2), { path, table, prune, redact, spill, spillDir, getPro });
     } catch (err) {
       process.stderr.write(err.message + "\n");
       return 1;
@@ -990,10 +1040,12 @@ export async function main(argv) {
     const args = a._.slice(1);
     const emit = args.includes("--emit");
     const ci = args.includes("--ci");
-    const files = args.filter(t => !["--emit", "--ci", "--table"].includes(t));
+    const table = args.includes("--table");
+    const prune = args.includes("--prune");
+    const files = args.filter(t => !["--emit", "--ci", "--table", "--prune"].includes(t));
     if (files.length !== 1 || (files[0] === "-" && process.stdin.isTTY) || (emit && a.json) ||
-        (ci && (files[0] === "-" || args.includes("--table")))) {
-      process.stderr.write("Usage: tashan tokens <file.json|-> [--table] [--json | --emit]\n       tashan tokens <build.log> --ci [--json | --emit]\n");
+        (ci && (files[0] === "-" || table || prune))) {
+      process.stderr.write("Usage: tashan tokens <file.json|-> [--table] [--prune] [--json | --emit]\n       tashan tokens <build.log> --ci [--json | --emit]\n");
       return 2;
     }
     if (emit) {
@@ -1015,7 +1067,7 @@ export async function main(argv) {
       }
       const input = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(bytes);
       const { compareCiLog, compareJson } = await import("./tokens.mjs");
-      const { output, report } = ci ? compareCiLog(input, absolutePath(files[0])) : compareJson(input, args.includes("--table"));
+      const { output, report } = ci ? compareCiLog(input, absolutePath(files[0])) : compareJson(input, { table, prune });
       if (emit) process.stdout.write(output);
       else if (a.json) process.stdout.write(JSON.stringify(report) + "\n");
       else process.stdout.write(`${report.encoding} input tokens  ${report.before} → ${report.after}  (${report.saved} fewer)\nFormat: ${report.format}\n`);

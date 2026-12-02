@@ -238,6 +238,7 @@ node cli/tashan.test.mjs || fail=1
 echo; echo "── mcp server (agent surface) ─────────────────"
 node cli/mcp.test.mjs || fail=1
 node cli/tokens.test.mjs || fail=1
+node cli/guard.test.mjs || fail=1
 
 echo
 [ "$fail" = 0 ] && echo "ALL SUITES GREEN ✓" || echo "SOME SUITES FAILED ✗"
