@@ -23,6 +23,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
+import { unwrapEntry } from "./guard.mjs";
 
 // Where the clients actually keep their config. Order matters only for reporting.
 export function configLocations(home = homedir(), cwd = process.cwd()) {
@@ -70,22 +71,24 @@ export function identify(entry) {
   if (entry.url) {                                   // remote / streamable-http server
     try { return { kind: "remote", id: new URL(entry.url).host }; } catch { return { kind: "remote", id: entry.url }; }
   }
-  const args = Array.isArray(entry.args) ? entry.args : [];
-  const cmd = String(entry.command || "");
+  const unwrapped = unwrapEntry(entry);
+  const args = unwrapped.wrapped ? unwrapped.args : (Array.isArray(entry.args) ? entry.args : []);
+  const cmd = unwrapped.wrapped ? unwrapped.command : String(entry.command || "");
+  const extra = unwrapped.wrapped ? { wrapped: true } : {};
   // npx -y <pkg>  |  npx <pkg>  — the overwhelmingly common shape
   if (/npx$/.test(cmd)) {
     const pkg = args.find((x) => typeof x === "string" && !x.startsWith("-"));
-    if (pkg) return { kind: "npm", id: stripVersion(String(pkg)), version: versionOf(String(pkg)) };
+    if (pkg) return { kind: "npm", id: stripVersion(String(pkg)), version: versionOf(String(pkg)), ...extra };
   }
   if (/^(uvx|uv)$/.test(cmd)) {
     const pkg = args.find((x) => typeof x === "string" && !x.startsWith("-"));
-    if (pkg) return { kind: "python", id: pkg };
+    if (pkg) return { kind: "python", id: pkg, ...extra };
   }
   if (/docker$/.test(cmd)) {
     const img = args.find((x) => typeof x === "string" && !x.startsWith("-") && x !== "run");
-    if (img) return { kind: "docker", id: img };
+    if (img) return { kind: "docker", id: img, ...extra };
   }
-  return cmd ? { kind: "local", id: cmd } : null;
+  return cmd ? { kind: "local", id: cmd, ...extra } : null;
 }
 
 /** Read every config we can find. Never throws on a malformed or unreadable file — a broken config is

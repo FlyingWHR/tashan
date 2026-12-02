@@ -16,6 +16,7 @@
     "tashan.mjs",
     "doctor.mjs",
     "inventory.mjs",
+    "guard.mjs",
     "tokens.mjs",
     "savings.mjs",
     "costs.mjs",
@@ -34,7 +35,7 @@
   "homepage": "https://tashan.sh",
   "license": "MIT",
   "scripts": {
-    "test": "node tashan.test.mjs && node mcp.test.mjs && node tokens.test.mjs"
+    "test": "node tashan.test.mjs && node mcp.test.mjs && node tokens.test.mjs && node guard.test.mjs"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
