@@ -130,9 +130,12 @@ import { identify } from "./doctor.mjs";
     const applied = spawnSync(process.execPath, [cli, "guard", "--config", cfgPath, "--apply", "--json"], { encoding: "utf8" });
     assert.equal(applied.status, 0, applied.stderr);
     assert(existsSync(cfgPath + ".tashan.bak"), "backup must exist before write");
+    const bakBefore = readFileSync(cfgPath + ".tashan.bak", "utf8");
     const guarded = JSON.parse(readFileSync(cfgPath, "utf8"));
-    assert.equal(guarded.mcpServers.context7.command, "tashan");
-    assert.deepEqual(guarded.mcpServers.context7.args, ["wrap", "--prune", "--redact", "--", "npx", "-y", "@upstash/context7-mcp@1.0.0"]);
+    const unwrapped = unwrapEntry(guarded.mcpServers.context7);
+    assert.equal(unwrapped.wrapped, true, "context7 must be wrapped cleanly");
+    assert.equal(unwrapped.command, "npx");
+    assert.deepEqual(unwrapped.args, ["-y", "@upstash/context7-mcp@1.0.0"]);
     assert.deepEqual(guarded.mcpServers.remoteDocs, original.mcpServers.remoteDocs);
     assert.deepEqual(guarded.mcpServers.tashan, original.mcpServers.tashan);
 
@@ -140,16 +143,26 @@ import { identify } from "./doctor.mjs";
     const ident = identify(guarded.mcpServers.context7);
     assert.deepEqual(ident, { kind: "npm", id: "@upstash/context7-mcp", version: "1.0.0", wrapped: true });
 
-    // Second apply is idempotent (already-guarded)
-    const second = planGuard([{ client: "Custom", scope: "custom", path: cfgPath, key: "mcpServers" }], { flags: ["--prune", "--redact"] });
-    assert.equal(second.files[0].changed, false);
+    // Second apply with different flags updates entry WITHOUT clobbering original .tashan.bak
+    const updated = spawnSync(process.execPath, [cli, "guard", "--config", cfgPath, "--table", "--apply", "--json"], { encoding: "utf8" });
+    assert.equal(updated.status, 0, updated.stderr);
+    assert.equal(readFileSync(cfgPath + ".tashan.bak", "utf8"), bakBefore, "original .tashan.bak must never be overwritten");
 
     // Restore unwraps cleanly back to exact original command/args
     const restored = spawnSync(process.execPath, [cli, "guard", "--config", cfgPath, "--restore", "--apply", "--json"], { encoding: "utf8" });
     assert.equal(restored.status, 0, restored.stderr);
     assert.deepEqual(JSON.parse(readFileSync(cfgPath, "utf8")), original);
 
-    // Direct helper sanity
+    // Direct helper sanity: both `tashan wrap` and `npx -y tashan-cli wrap` runners
+    const { resolveGuardRunner, isSelfEntry } = await import("./guard.mjs");
+    assert.deepEqual(resolveGuardRunner("/no/such/bin", () => false), { command: "npx", prefix: ["-y", "tashan-cli"] });
+    assert.deepEqual(resolveGuardRunner("/usr/local/bin", (p) => p.endsWith("/tashan")), { command: "tashan", prefix: [] });
+    const npxWrapped = wrapEntry({ command: "node", args: ["s.js"] }, ["--prune", "--redact"], { command: "npx", prefix: ["-y", "tashan-cli"] });
+    assert.equal(npxWrapped.entry.command, "npx");
+    assert.equal(isSelfEntry(npxWrapped.entry), false, "npx tashan-cli wrap must not be misclassified as self MCP server");
+    assert.equal(isSelfEntry({ command: "npx", args: ["-y", "tashan-cli", "mcp"] }), true);
+    assert.equal(unwrapEntry(npxWrapped.entry).wrapped, true);
+    assert.deepEqual(restoreEntry(npxWrapped.entry), { command: "node", args: ["s.js"] });
     assert.equal(unwrapEntry({ command: "npx", args: ["-y", "foo"] }).wrapped, false);
     assert.equal(restoreEntry({ command: "npx", args: ["-y", "foo"] }), null);
     assert(wrapEntry({ command: "node", args: ["s.js"] }).entry.command === "tashan");
@@ -158,10 +171,12 @@ import { identify } from "./doctor.mjs";
   }
 }
 
-// 6. dailyText formats Secrets column and honest list-rate USD reference.
+// 6. dailyText formats Secrets column and honest list-rate USD reference (including sub-cent).
 {
   const txt = dailyText([{ date: "2026-12-01", calls: 12, original: 50000, returned: 15000, removed: 35000, available: 0, secrets: 2 }]);
   assert(txt.includes("Secrets") && txt.includes("35,000") && txt.includes("$3/M") && txt.includes("$15/M"));
+  const small = dailyText([{ date: "2026-12-02", calls: 1, original: 867, returned: 867, removed: 0, available: 626, secrets: 1 }]);
+  assert(small.includes("<$0.01"), "small positive savings should format as <$0.01 instead of ~$0.00");
 }
 
 console.log("ok — guard (secret redaction, --prune, --spill, one-command wrap/restore, doctor unwrap)");

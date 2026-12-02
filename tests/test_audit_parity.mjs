@@ -37,6 +37,8 @@ const ENTRIES = [
   { command: "uv", args: ["--directory", "/x", "run", "srv"] },
   { command: "docker", args: ["run", "-i", "--rm", "ghcr.io/x/y:1"] },
   { command: "node", args: ["./local.js"] },
+  { command: "tashan", args: ["wrap", "--prune", "--redact", "--", "npx", "-y", "@upstash/context7-mcp@1.0.0"] },
+  { command: "npx", args: ["-y", "tashan-cli", "wrap", "--prune", "--redact", "--", "npx", "-y", "firecrawl-mcp"] },
   { url: "https://mcp.example.com/sse" },
   { url: "not a url" },
   {}, null, "string", { args: ["x"] },

@@ -22,12 +22,24 @@
 
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { homedir } from "node:os";
-import { join } from "node:path";
+import { join, resolve as resolvePath } from "node:path";
 import { unwrapEntry } from "./guard.mjs";
+
+function dedupeByPath(items, field) {
+  const seen = new Set();
+  const out = [];
+  for (const it of items) {
+    const k = resolvePath(it[field]);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(it);
+  }
+  return out;
+}
 
 // Where the clients actually keep their config. Order matters only for reporting.
 export function configLocations(home = homedir(), cwd = process.cwd()) {
-  return [
+  return dedupeByPath([
     { client: "Claude Code",    path: join(home, ".claude.json"),        key: "mcpServers" },
     { client: "Claude Code",    path: join(cwd, ".mcp.json"),            key: "mcpServers", scope: "project" },
     { client: "Claude Desktop", path: join(home, "Library", "Application Support", "Claude", "claude_desktop_config.json"), key: "mcpServers" },
@@ -36,14 +48,14 @@ export function configLocations(home = homedir(), cwd = process.cwd()) {
     { client: "Cursor",         path: join(cwd, ".cursor", "mcp.json"),  key: "mcpServers", scope: "project" },
     { client: "VS Code",        path: join(cwd, ".vscode", "mcp.json"),  key: "servers", scope: "project" },
     { client: "Windsurf",       path: join(home, ".codeium", "windsurf", "mcp_config.json"), key: "mcpServers" },
-  ];
+  ], "path");
 }
 
 export function skillLocations(home = homedir(), cwd = process.cwd()) {
-  return [
+  return dedupeByPath([
     { scope: "user",    dir: join(home, ".claude", "skills") },
     { scope: "project", dir: join(cwd, ".claude", "skills") },
-  ];
+  ], "dir");
 }
 
 /** Drop a trailing @version/@tag from an npm specifier.
@@ -159,6 +171,16 @@ export function resolve(item, lookup) {
   // party's fork and `frontend-design` on one of three rows — the GENERIC defect below, one level up.
   // inventory.pluginId() reads the real home off the marketplace manifest; no id means unknown.
   if (item.kind === "plugin") return rec(item.id);
+  // A LOCAL SKILL FOLDER MUST ONLY MATCH A SKILL RECORD. A bare folder name like `pdf` or `docs`
+  // otherwise collides with an unrelated npm package (e.g. `yaktool-pdf-mcp`), attributing that
+  // package's score and risks to the user's own SKILL.md.
+  if (item.kind === "skill") {
+    const id = item.id || item.name || "";
+    const byKind = rec(`skill:${id}`);
+    if (byKind && byKind.kind === "skill") return byKind;
+    const byName = rec(id);
+    return (byName && byName.kind === "skill") ? byName : null;
+  }
   const id = item.id || item.name || "";
   const bare = String(id).replace(/^@[^/]+\//, "");
   // NEVER STRIP A SCOPE DOWN TO A GENERIC LEAF. `@playwright/mcp` — Microsoft's official server —

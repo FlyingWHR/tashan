@@ -915,7 +915,7 @@ export const NEEDS_INDEX = new Set(["search", "top", "info", "add", "doctor"]);
 export async function main(argv) {
   if (argv[0] === "guard") {
     try {
-      const { planGuard, applyGuard, formatGuardPlan } = await import("./guard.mjs");
+      const { planGuard, applyGuard, formatGuardPlan, resolveGuardRunner } = await import("./guard.mjs");
       const { configLocations } = await import("./doctor.mjs");
       const rest = argv.slice(1);
       const apply = rest.includes("--apply");
@@ -935,7 +935,8 @@ export async function main(argv) {
       const locations = cfgPath
         ? [{ client: "Custom", scope: "custom", path: absolutePath(cfgPath), key: "mcpServers" }]
         : configLocations();
-      const plan = planGuard(locations, { restore, flags });
+      const runner = resolveGuardRunner();
+      const plan = planGuard(locations, { restore, flags, runner });
       const written = apply ? applyGuard(plan) : [];
       if (asJson) {
         process.stdout.write(JSON.stringify({

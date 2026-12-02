@@ -146,23 +146,37 @@ console.log("ok — trend is scorer-aware");
 
 // ---- resolve(): the lookup table, not the board -------------------------------------------------
 {
-  const { resolve, match, identify } = await import("./doctor.mjs");
+  const { resolve, match, identify, configLocations, skillLocations } = await import("./doctor.mjs");
+  // Deduplication when cwd === home: ~/.cursor/mcp.json and ~/.claude/skills must appear once.
+  const sameLocs = configLocations("/tmp/same-home", "/tmp/same-home");
+  assert.strictEqual(new Set(sameLocs.map(l => l.path)).size, sameLocs.length, "configLocations must deduplicate identical paths");
+  const sameSkills = skillLocations("/tmp/same-home", "/tmp/same-home");
+  assert.strictEqual(sameSkills.length, 1, "skillLocations must deduplicate identical dirs when cwd === home");
+
   // Shape of web/data/lookup.json: records + a key->index map covering every identity a config yields.
   const lookup = {
     records: [
-      { id: "pkg:tavily-mcp", name: "tavily", npm_pkg: "tavily-mcp", tashan_score: 86 },
+      { id: "pkg:tavily-mcp", name: "tavily", npm_pkg: "tavily-mcp", kind: "npm", tashan_score: 86 },
       { id: "docker:mcp/thinking", name: "thinking", kind: "docker", tashan_score: 40 },
       { id: "py:some-tool", name: "some-tool", kind: "python", tashan_score: 33 },
-      { id: "pkg:@scope/thing", name: "thing", npm_pkg: "@scope/thing", tashan_score: 55 },
+      { id: "pkg:@scope/thing", name: "thing", npm_pkg: "@scope/thing", kind: "npm", tashan_score: 55 },
+      { id: "pkg:yaktool-pdf-mcp", name: "pdf", npm_pkg: "yaktool-pdf-mcp", kind: "npm", tashan_score: 43 },
+      { id: "skill:acme/review", name: "review", kind: "skill", tashan_score: null },
     ],
     keys: { "tavily-mcp": 0, "tavily": 0, "pkg:tavily-mcp": 0,
             "docker:mcp/thinking": 1, "mcp/thinking": 1, "thinking": 1,
             "py:some-tool": 2, "some-tool": 2,
+            "pdf": 4, "pkg:yaktool-pdf-mcp": 4,
+            "review": 5, "skill:review": 5,
             "@scope/thing": 3, "thing": 3, "pkg:@scope/thing": 3 },
   };
   const board = [{ id: "pkg:tavily-mcp", name: "tavily", npm_pkg: "tavily-mcp", tashan_score: 86 }];
 
   assert.strictEqual(resolve({ kind: "npm", id: "tavily-mcp" }, lookup).name, "tavily");
+  assert.strictEqual(resolve({ kind: "skill", id: "pdf", name: "pdf" }, lookup), null,
+    "a local skill folder named pdf must never falsely match an npm package");
+  assert.strictEqual(resolve({ kind: "skill", id: "review", name: "review" }, lookup)?.id, "skill:acme/review",
+    "a local skill still matches a real skill record");
 
   // THE WORST FALSE POSITIVE THIS TOOL HAS PRODUCED — found by installing the published CLI and
   // running it on a real machine. A config entry for `@playwright/mcp`, Microsoft's official server,
@@ -172,12 +186,13 @@ console.log("ok — trend is scorer-aware");
   // of a shared last path segment. Same defect as the slug collision that sent @stripe/mcp to a
   // third-party page — a scoped name's identity is the WHOLE name.
   lookup.records.push({ id: "pkg:@rendobar/mcp", name: "mcp", registry_status: "deleted" });
-  lookup.keys["@rendobar/mcp"] = 4;
-  lookup.keys["mcp"] = 4;
+  const badIdx = lookup.records.length - 1;
+  lookup.keys["@rendobar/mcp"] = badIdx;
+  lookup.keys["mcp"] = badIdx;
   assert.strictEqual(resolve({ kind: "npm", id: "@playwright/mcp" }, lookup), null,
     "unmeasured is the honest answer; a deleted stranger that shares a leaf is a libel");
   for (const leaf of ["server", "cli", "core", "client", "sdk"]) {
-    lookup.keys[leaf] = 4;
+    lookup.keys[leaf] = badIdx;
     assert.strictEqual(resolve({ kind: "npm", id: `@someone/${leaf}` }, lookup), null,
       `@someone/${leaf} must not match a stranger sharing the leaf "${leaf}"`);
   }

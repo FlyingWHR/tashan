@@ -52,8 +52,12 @@ export function dailyText(days) {
   const totalRemoved = days.reduce((n, r) => n + r.removed, 0);
   const totalAvail = days.reduce((n, r) => n + r.available, 0);
   const refTok = totalRemoved || totalAvail;
+  const fmtUsd = (rate) => {
+    const v = refTok * rate / 1e6;
+    return v > 0 && v < 0.005 ? "<$0.01" : `~$${v.toFixed(2)}`;
+  };
   const usdLine = refTok > 0
-    ? `\nList-rate reference (${totalRemoved ? "removed" : "available"} ${refTok.toLocaleString()} tok): ~$${(refTok * 3 / 1e6).toFixed(2)} at $3/M · ~$${(refTok * 15 / 1e6).toFixed(2)} at $15/M.`
+    ? `\nList-rate reference (${totalRemoved ? "removed" : "available"} ${refTok.toLocaleString()} tok): ${fmtUsd(3)} at $3/M · ${fmtUsd(15)} at $15/M.`
     : "";
   return [columns, ...rows].map(row => row.map((value, i) => value.padStart(widths[i])).join("  ")).join("\n")
     + "\nTool text · o200k_base · Available = additional tokens removable in preview mode." + usdLine + "\n";
