@@ -150,6 +150,7 @@ python3 tests/test_chrome.py || fail=1
 # 3c. config parser — a wrong capability id invents one row AND loses the real one
 echo; echo "── config parser (capability_id) ──────────────"
 python3 tests/test_scrape.py || fail=1
+python3 tests/test_ingest_skills.py || fail=1
 
 # 4. generated tier: asset versioning, hubs, skills, llms.txt, orphan pages
 echo; echo "── hubs / SEO+GEO tier ────────────────────────"

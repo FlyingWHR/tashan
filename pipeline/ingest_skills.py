@@ -164,6 +164,56 @@ def mark_scanned(con, repo, n):
                 ("skills:" + repo, datetime.now(timezone.utc).isoformat(), None, n, "skill walk"))
 
 
+EMPTY_CUTOFF = int(os.environ.get("SKILL_EMPTY_CUTOFF", "50"))
+
+
+def scan_repo(repo, official, paths, cache, fetch=raw, cap=CAP, empty_cutoff=EMPTY_CUTOFF):
+    """Walk one repository's SKILL.md blobs with hard bounds on HTTP work.
+
+    WHY `examined` (not just `taken`) IS CAPPED. A single mega-repo of auto-generated stubs
+    (majiayu000/claude-skill-registry: 33,559 SKILL.md files, 0 with a usable description)
+    never incremented `taken`, so `taken >= CAP` never fired. It made 33,559 sequential HTTP
+    fetches, ran 83+ minutes, blew the 90-minute daily workflow timeout, and stayed unscanned in
+    R2 — hanging every subsequent nightly run in a loop.
+    """
+    records, taken, thin, examined, stopped = [], 0, 0, 0, None
+    for d, path, sha in paths:
+        if examined >= cap:
+            stopped = f"capped at {cap} examined; {len(paths) - examined} more in this repo not scanned"
+            break
+        if taken == 0 and empty_cutoff > 0 and examined >= empty_cutoff:
+            stopped = f"stopped after {examined} unusable SKILL.md files (0 usable of {len(paths)})"
+            break
+        examined += 1
+        md = cache.get(sha)
+        if md is None:
+            md = fetch(repo, path)
+            if md is None:
+                continue
+        fm = frontmatter(md)
+        nm = fm.get("name") or (d.rsplit("/", 1)[-1] if d else repo.split("/")[-1])
+        desc = fm.get("description")
+        key = norm(nm)
+        if not key or not desc or len(desc) < 20:
+            # Cache a sentinel empty string rather than a multi-KB unusable body so re-runs stay
+            # free without bloating skills_cache.json with dead stubs.
+            cache[sha] = ""
+            if key:
+                thin += 1                       # identity without a description isn't a usable entry
+            continue
+        cache[sha] = md
+        home = f"https://github.com/{repo}/tree/HEAD/{d}" if d else f"https://github.com/{repo}"
+        records.append((key, {
+            "name": nm, "desc": desc, "repo": repo, "home": home, "official": official,
+            # carry the FULL SKILL.md body through to the DB. It was already fetched and cached
+            # here and then dropped on the floor; it is the richest prose in the whole corpus
+            # (p50 ~2,950 chars vs a 100-char registry blurb) and the task tagger reads it.
+            "body": md,
+        }))
+        taken += 1
+    return records, taken, thin, examined, stopped
+
+
 def main():
     con = build.db()
     cache = load_cache()
@@ -175,34 +225,13 @@ def main():
     # they are the adoption signal, so nothing is discarded here.
     for repo, official in SKILL_REPOS + extra:
         paths = skill_paths(repo)
-        taken = 0
-        for d, path, sha in paths:
-            if taken >= CAP:
-                print(f"    (capped at {CAP}; {len(paths) - taken} more in this repo not scanned)", flush=True)
-                break
-            md = cache.get(sha)
-            if md is None:
-                md = raw(repo, path)
-                if md is None:
-                    continue
-                cache[sha] = md
-            fm = frontmatter(md)
-            nm = fm.get("name") or (d.rsplit("/", 1)[-1] if d else repo.split("/")[-1])
-            desc = fm.get("description")
-            key = norm(nm)
-            if not key:
-                continue
-            if not desc or len(desc) < 20:
-                thin += 1                       # identity without a description isn't a usable entry
-                continue
-            home = f"https://github.com/{repo}/tree/HEAD/{d}" if d else f"https://github.com/{repo}"
-            found.setdefault(key, []).append(
-                {"name": nm, "desc": desc, "repo": repo, "home": home, "official": official,
-                 # carry the FULL SKILL.md body through to the DB. It was already fetched and cached
-                 # here and then dropped on the floor; it is the richest prose in the whole corpus
-                 # (p50 ~2,950 chars vs a 100-char registry blurb) and the task tagger reads it.
-                 "body": md})
-            taken += 1; scanned += 1
+        records, taken, repo_thin, _examined, stopped = scan_repo(repo, official, paths, cache)
+        if stopped:
+            print(f"    ({stopped})", flush=True)
+        for key, rec in records:
+            found.setdefault(key, []).append(rec)
+        thin += repo_thin
+        scanned += taken
         mark_scanned(con, repo, taken)
         con.commit()          # per repo, NOT at the end of the walk: a 300-repo pass takes ~40 minutes
                               # and anything that interrupts it (ctrl-c, a CI timeout, a dropped proxy)
