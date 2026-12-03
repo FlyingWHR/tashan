@@ -12,16 +12,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 48 | 18 ★ | active |
-| 2 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 43 | 87 ★ | active |
+| 2 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 42 | 87 ★ | active |
 | 3 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 36 | 143 ★ | active |
 | 4 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 57 | 916/wk | active |
 | 5 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 53 | 284 ★ | active |
 | 6 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 51 | 78 ★ | active |
-| 7 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 51 | 23 ★ | active |
+| 7 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 50 | 23 ★ | active |
 | 8 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 9 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 47 | 74 ★ | active |
-| 10 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 46 | 197/wk | active |
-| 11 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 44 | 4 ★ | active |
+| 10 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 45 | 197/wk | active |
+| 11 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 43 | 4 ★ | active |
 | 12 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 40 | 87/wk | active |
 | 13 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 38 | 5 ★ | active |
 | 14 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 35 | 5 ★ | active |
@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Sap Hana Ml](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-ml.html) | 42 | 1 marketplaces | — |
 | 22 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
 | 23 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 73 | 45k ★ | active |
-| 24 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 64 | 501/wk | active |
+| 24 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
 | 25 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 60 | 612/wk | active |
 | 26 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 44 | 243/wk | active |
 | 27 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 42 | 127/wk | active |

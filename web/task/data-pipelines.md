@@ -14,11 +14,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 52 | 415/wk | active |
 | 2 | [Oe](https://tashan.sh/capability/pkg-openenthrium-oe-mcp.html) | 51 | 301/wk | active |
 | 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 41 | 9 ★ | active |
-| 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 61 | 498 ★ | active |
+| 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 60 | 498 ★ | active |
 | 5 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 57 | 228 ★ | active |
 | 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 56 | 151 ★ | active |
 | 7 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 52 | 212 ★ | active |
-| 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 51 | 23 ★ | active |
+| 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 50 | 23 ★ | active |
 | 9 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 50 | 34 ★ | active |
 | 10 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 49 | 32 ★ | active |
 | 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 47 | 100 ★ | active |
@@ -33,14 +33,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Sap Hana Cloud Data Intelligence](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cloud-data-intelligence.html) | 42 | 1 marketplaces | — |
 | 21 | [Astronomer Data Agents](https://tashan.sh/capability/plugin-astronomer-agents-astronomer-data-agents.html) | 36 | 3 marketplaces | active |
 | 22 | [Data Engineering · astronomer](https://tashan.sh/capability/plugin-astronomer-agents-data-engineering.html) | 36 | 3 marketplaces | active |
-| 23 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 34 | 3 ★ | active |
+| 23 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 33 | 3 ★ | active |
 | 24 | [Atlan](https://tashan.sh/capability/plugin-atlanhq-agent-toolkit-atlan.html) | 48 | 32 ★ | active |
 | 25 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 48 | 25 ★ | active |
 | 26 | [Bigtable](https://tashan.sh/capability/plugin-googlecloudplatform-cloud-bigtable-ecosystem-bigtable.html) | 44 | 20 ★ | active |
 | 27 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 42 | 12 ★ | active |
-| 28 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 40 | 6 ★ | active |
+| 28 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 39 | 6 ★ | active |
 | 29 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 35 | 3 ★ | active |
-| 30 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 2k/wk | active |
+| 30 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 70 | 2k/wk | active |
 | 31 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 55 | 436/wk | active |
 | 32 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 54 | 138/wk | active |
 | 33 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 52 | 36 ★ | active |

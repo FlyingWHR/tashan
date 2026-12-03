@@ -26,11 +26,11 @@ Ranked by the tashan score
 | 13 | [Cube](https://tashan.sh/capability/pkg-edgescaleai-cube-mcp.html) | 73 | 1k/wk | active |
 | 14 | [Local](https://tashan.sh/capability/pkg-local-mcp.html) | 72 | 6k/wk | active |
 | 15 | [Bitbucket](https://tashan.sh/capability/pkg-nexus2520-bitbucket-mcp-server.html) | 72 | 6k/wk | active |
-| 16 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 2k/wk | active |
-| 17 | [Qmd · tobi](https://tashan.sh/capability/plugin-tobi-qmd-qmd.html) | 71 | 29k ★ | active |
-| 18 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 71 | 4k/wk | active |
-| 19 | [Monday API](https://tashan.sh/capability/pkg-mondaydotcomorg-monday-api-mcp.html) | 71 | 4k/wk | active |
-| 20 | [Hevy](https://tashan.sh/capability/pkg-hevy-mcp.html) | 71 | 3k/wk | active |
+| 16 | [Qmd · tobi](https://tashan.sh/capability/plugin-tobi-qmd-qmd.html) | 71 | 29k ★ | active |
+| 17 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 71 | 4k/wk | active |
+| 18 | [Monday API](https://tashan.sh/capability/pkg-mondaydotcomorg-monday-api-mcp.html) | 71 | 4k/wk | active |
+| 19 | [Hevy](https://tashan.sh/capability/pkg-hevy-mcp.html) | 71 | 3k/wk | active |
+| 20 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 71 | 2k/wk | active |
 | 21 | [Jira](https://tashan.sh/capability/pkg-atlassian-dc-mcp-jira.html) | 70 | 6k/wk | active |
 | 22 | [WireCat linear](https://tashan.sh/capability/pkg-wirecat-linear-cli.html) | 70 | 3k/wk | active |
 | 23 | [WireCat ydisk](https://tashan.sh/capability/pkg-wirecat-yandex-disk-cli.html) | 70 | 2k/wk | active |
@@ -42,17 +42,17 @@ Ranked by the tashan score
 | 29 | [Linkbreakers](https://tashan.sh/capability/pkg-linkbreakers-mcp.html) | 69 | 1k/wk | active |
 | 30 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 68 | 26k/wk | active |
 | 31 | [Apple Notes](https://tashan.sh/capability/pkg-apple-notes-mcp.html) | 68 | 6k/wk | active |
-| 32 | [Haven](https://tashan.sh/capability/pkg-chitmark-haven-mcp.html) | 68 | 1k/wk | active |
+| 32 | [Polarion](https://tashan.sh/capability/pkg-polarion-mcp.html) | 68 | 1k/wk | active |
 | 33 | [Zoteus](https://tashan.sh/capability/pkg-oscardvs-zoteus.html) | 68 | 1k/wk | active |
 | 34 | [Linear CLI](https://tashan.sh/capability/plugin-schpet-linear-cli-linear-cli.html) | 67 | 964 ★ | active |
 | 35 | [Chorus](https://tashan.sh/capability/plugin-chorus-aidlc-chorus-chorus.html) | 67 | 1k ★ | active |
 | 36 | [Memoria](https://tashan.sh/capability/pkg-xinzzu-memoria.html) | 67 | 1k/wk | active |
 | 37 | [Hearthis](https://tashan.sh/capability/pkg-hearthis-mcp.html) | 67 | 1k/wk | active |
-| 38 | [Agentome](https://tashan.sh/capability/pkg-agentome.html) | 67 | 975/wk | active |
-| 39 | [Kipu](https://tashan.sh/capability/pkg-hundredeuk2-kipu-mcp.html) | 66 | 1k/wk | active |
-| 40 | [Polarion](https://tashan.sh/capability/pkg-polarion-mcp.html) | 66 | 1k/wk | active |
+| 38 | [Agentome](https://tashan.sh/capability/pkg-agentome.html) | 66 | 975/wk | active |
+| 39 | [Rive VS Code](https://tashan.sh/capability/pkg-rive-vscode-mcp-server.html) | 66 | 599/wk | active |
+| 40 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 65 | 2k/wk | active |
 
-Showing the top 40 of 607. The full ranked shelf is at https://tashan.sh/category/productivity.html.
+Showing the top 40 of 605. The full ranked shelf is at https://tashan.sh/category/productivity.html.
 
 ## What these numbers are not
 

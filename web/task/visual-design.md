@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 46 | 28 ★ | active |
 | 10 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
 | 11 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
-| 12 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 40 | 15 ★ | active |
-| 13 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 39 | 155 ★ | active |
+| 12 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
+| 13 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 40 | 15 ★ | active |
 | 14 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
 | 15 | [Perception First Design](https://tashan.sh/capability/plugin-skovalik-perception-first-design-perception-first-design.html) | 34 | 80 ★ | active |
 | 16 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 34 | 4 ★ | active |
@@ -37,9 +37,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 39 | 43/wk | active |
 | 25 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 38 | 1 ★ | active |
 | 26 | [Pluginos Figma Operations Platform](https://tashan.sh/capability/plugin-lsdimi-pluginos-pluginos-figma-operations-platform.html) | 36 | 2 ★ | active |
-| 27 | [Brand Guidelines](https://tashan.sh/capability/skill-anthropics-brand-guidelines.html) | not scored | 3 repos | active |
+| 27 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 7 repos | active |
 | 28 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 48 | 84 ★ | active |
-| 29 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 86 | 27k/wk | active |
+| 29 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 89 | 77k/wk | active |
 | 30 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
 | 31 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 56 | 184/wk | active |
 | 32 | [Figma MCP Express](https://tashan.sh/capability/pkg-figma-mcp-express.html) | 43 | 154/wk | active |
@@ -49,10 +49,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [UI Design To Code](https://tashan.sh/capability/pkg-ui-design-to-code-mcp.html) | 37 | 93/wk | active |
 | 37 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 61 | 829/wk | active |
 | 38 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 53 | 362/wk | active |
-| 39 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 44 | 113/wk | active |
-| 40 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 43 | 391/wk | stable |
+| 39 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 43 | 391/wk | stable |
+| 40 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 43 | 113/wk | active |
 
-Showing the top 40 of 95. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
+Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
 
 ## What these numbers are not
 

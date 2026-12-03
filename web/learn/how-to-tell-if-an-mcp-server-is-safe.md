@@ -1,7 +1,7 @@
 # How to tell if an MCP server is safe
 
 Canonical: https://tashan.sh/learn/how-to-tell-if-an-mcp-server-is-safe
-Measured: 2026-12-02
+Measured: 2026-12-03
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** An MCP server runs tools your agent invokes, so treat it like installing a CLI. Check five things: a **named, active maintainer** (not a single anonymous one), **recent upkeep**, a clear **permission surface** (does it read/write files, run shells, or reach the network?), **no unpatched advisories**, and whether it's **official** from a model company. tashan surfaces these per server so you don't have to dig.

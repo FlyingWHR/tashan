@@ -18,12 +18,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Claudish](https://tashan.sh/capability/pkg-claudish.html) | 50 | 267/wk | active |
 | 6 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 46 | 191 ★ | active |
 | 7 | [Pith](https://tashan.sh/capability/plugin-abhisekjha-pith-pith.html) | 46 | 97 ★ | stable |
-| 8 | [Cursor Delegate](https://tashan.sh/capability/pkg-cursor-delegate-mcp.html) | 46 | 157/wk | active |
+| 8 | [Cursor Delegate](https://tashan.sh/capability/pkg-cursor-delegate-mcp.html) | 45 | 157/wk | active |
 | 9 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 44 | 19 ★ | active |
 | 10 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
 | 11 | [Claude RPC](https://tashan.sh/capability/plugin-rar-file-claude-rpc-claude-rpc.html) | 42 | 13 ★ | active |
 | 12 | [Budgetclaw](https://tashan.sh/capability/plugin-roninforge-budgetclaw-budgetclaw.html) | 40 | 8 ★ | active |
-| 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 39 | 163 ★ | active |
+| 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 38 | 163 ★ | active |
 | 14 | [Agented](https://tashan.sh/capability/plugin-frane-agented-agented.html) | 37 | 5 ★ | active |
 | 15 | [Mr Meeseeks](https://tashan.sh/capability/plugin-thephw-claude-meseeks-mr-meeseeks.html) | 36 | 79 ★ | active |
 | 16 | [Cc Suite](https://tashan.sh/capability/plugin-xiaolai-cc-suite-cc-suite.html) | 34 | 29 ★ | active |
@@ -44,15 +44,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Nlpm](https://tashan.sh/capability/plugin-xiaolai-nlpm-for-claude-nlpm.html) | 50 | 95 ★ | active |
 | 32 | [Agent Session Resume](https://tashan.sh/capability/plugin-hacktivist123-agent-session-resume-agent-session-resume.html) | 50 | 235 ★ | active |
 | 33 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 49 | 32 ★ | active |
-| 34 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 48 | 61 ★ | active |
-| 35 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 48 | 48 ★ | active |
+| 34 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
+| 35 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 48 | 61 ★ | active |
 | 36 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 48 | 70 ★ | active |
-| 37 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 47 | 121 ★ | active |
-| 38 | [Imprint](https://tashan.sh/capability/plugin-ilang-ai-imprint-imprint.html) | 47 | 98 ★ | active |
+| 37 | [Imprint](https://tashan.sh/capability/plugin-ilang-ai-imprint-imprint.html) | 47 | 98 ★ | active |
+| 38 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 47 | 48 ★ | active |
 | 39 | [Superpowers Optimized](https://tashan.sh/capability/plugin-repozy-superpowers-optimized-superpowers-optimized.html) | 47 | 128 ★ | stable |
-| 40 | [Darkroom](https://tashan.sh/capability/plugin-darkroomengineering-cc-settings-darkroom.html) | 47 | 40 ★ | active |
+| 40 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 46 | 117 ★ | active |
 
-Showing the top 40 of 128. The full ranked shelf is at https://tashan.sh/task/agent-configuration.html.
+Showing the top 40 of 126. The full ranked shelf is at https://tashan.sh/task/agent-configuration.html.
 
 ## What these numbers are not
 

@@ -3,10 +3,10 @@
  "all": {
   "full": 1124,
   "grade": 3817,
-  "n": 132085,
-  "scan": 10101,
-  "score": 83886,
-  "task": 5593
+  "n": 133571,
+  "scan": 10208,
+  "score": 84644,
+  "task": 5641
  },
  "axes": [
   {
@@ -31,10 +31,10 @@
   }
  ],
  "headline": {
-  "graded_pct": 24,
+  "graded_pct": 23,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 48,
+  "tasked_pct": 49,
   "tier": "top1000"
  },
  "queue": [
@@ -85,15 +85,6 @@
    "name": "@modelcontextprotocol/server-filesystem"
   },
   {
-   "downloads": 1059103,
-   "id": "pkg:@copilotkit/aimock",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@copilotkit/aimock"
-  },
-  {
    "downloads": 664714,
    "id": "pkg:@lovable.dev/mcp-js",
    "kind": "npm",
@@ -102,6 +93,15 @@
     "task"
    ],
    "name": "@lovable.dev/mcp-js"
+  },
+  {
+   "downloads": 645806,
+   "id": "pkg:@copilotkit/aimock",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@copilotkit/aimock"
   },
   {
    "downloads": 496486,
@@ -158,6 +158,16 @@
     "task"
    ],
    "name": "@pandacss/mcp"
+  },
+  {
+   "downloads": 264285,
+   "id": "pkg:@swmansion/argent",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@swmansion/argent"
   },
   {
    "downloads": 249284,
@@ -244,16 +254,6 @@
     "task"
    ],
    "name": "@kubb/mcp"
-  },
-  {
-   "downloads": 149968,
-   "id": "pkg:@swmansion/argent",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@swmansion/argent"
   },
   {
    "downloads": 143783,
@@ -370,6 +370,15 @@
    "name": "agentic-flow"
   },
   {
+   "downloads": 96762,
+   "id": "pkg:@mastra/mcp-docs-server",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@mastra/mcp-docs-server"
+  },
+  {
    "downloads": 95381,
    "id": "pkg:@launchdarkly/mcp-server",
    "kind": "npm",
@@ -377,16 +386,6 @@
     "grade"
    ],
    "name": "@launchdarkly/mcp-server"
-  },
-  {
-   "downloads": 92956,
-   "id": "pkg:@azure/mcp-linux-x64",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@azure/mcp-linux-x64"
   },
   {
    "downloads": 92487,
@@ -420,20 +419,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 39,
-   "grade": 44,
+   "full": 41,
+   "grade": 46,
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 70
+   "task": 71
   },
   "top1000": {
-   "full": 195,
-   "grade": 237,
+   "full": 190,
+   "grade": 231,
    "n": 1000,
    "scan": 1000,
-   "score": 969,
-   "task": 485
+   "score": 968,
+   "task": 490
   }
  }
 }

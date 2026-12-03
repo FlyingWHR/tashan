@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [AI Context](https://tashan.sh/capability/pkg-vibgrate-cli.html) | 57 | 853/wk | active |
-| 2 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 65 | 765/wk | active |
+| 2 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 64 | 765/wk | active |
 | 3 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 45 | 241/wk | active |
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 42 | 234/wk | active |
@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Switch402](https://tashan.sh/capability/pkg-switch402-mcp.html) | 60 | 557/wk | active |
 | 9 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 58 | 449 ★ | active |
 | 10 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 53 | 597/wk | active |
-| 11 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 52 | 107/wk | active |
+| 11 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 51 | 107/wk | active |
 | 12 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 49 | 290/wk | active |
 | 13 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 48 | 368/wk | active |
 | 14 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 48 | 100/wk | active |

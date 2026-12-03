@@ -15,20 +15,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 49 | 143 ★ | active |
 | 3 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 70 | 8k/wk | active |
 | 4 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 57 | 315/wk | active |
-| 5 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 49 | 167 ★ | active |
+| 5 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 6 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 45 | 33 ★ | active |
 | 7 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 44 | 72 ★ | active |
 | 8 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
 | 9 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 41 | 11 ★ | active |
-| 10 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 39 | 4 ★ | active |
-| 11 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
-| 12 | [Sync Docs](https://tashan.sh/capability/plugin-agent-sh-sync-docs-sync-docs.html) | 38 | 3 ★ | active |
+| 10 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
+| 11 | [Sync Docs](https://tashan.sh/capability/plugin-agent-sh-sync-docs-sync-docs.html) | 38 | 3 ★ | active |
+| 12 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
 | 13 | [Jamdesk](https://tashan.sh/capability/plugin-jamdesk-jamdesk-claude-plugin-jamdesk.html) | 37 | 3 ★ | active |
 | 14 | [Bleu](https://tashan.sh/capability/plugin-nirvaan05-bleu-plugin-bleu.html) | 35 | 3 ★ | active |
-| 15 | [Html Skills](https://tashan.sh/capability/plugin-f-labs-io-agent-html-skills-html-skills.html) | 34 | 40 ★ | active |
+| 15 | [Html Skills](https://tashan.sh/capability/plugin-f-labs-io-agent-html-skills-html-skills.html) | 33 | 40 ★ | active |
 | 16 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 32 | 3 ★ | active |
-| 17 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 28 | 5 ★ | active |
-| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 88k/wk | active |
+| 17 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
+| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 87 | 97k/wk | active |
 | 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 79 | 2.7m/wk | active |
 | 20 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 77 | 164k/wk | active |
 | 21 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
@@ -40,19 +40,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Mintlify · mintlify](https://tashan.sh/capability/plugin-mintlify-mintlify-claude-plugin-mintlify.html) | 38 | 5 ★ | active |
 | 28 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 31 | 11 ★ | active |
 | 29 | [Doccupine](https://tashan.sh/capability/pkg-doccupine.html) | 49 | 323/wk | active |
-| 30 | [Wso2 Docs](https://tashan.sh/capability/pkg-wso2-docs-mcp-server.html) | 45 | 362/wk | active |
-| 31 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 70 | 60k ★ | active |
+| 30 | [Wso2 Docs](https://tashan.sh/capability/pkg-wso2-docs-mcp-server.html) | 44 | 362/wk | active |
+| 31 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
 | 32 | [Sourcey](https://tashan.sh/capability/pkg-sourcey.html) | 69 | 2k/wk | active |
-| 33 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 49 | 371/wk | active |
-| 34 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 74 | 12k/wk | active |
-| 35 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 57 | 17 ★ | active |
+| 33 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
+| 34 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 73 | 12k/wk | active |
+| 35 | [Casama](https://tashan.sh/capability/pkg-casama-mcp.html) | 60 | 550/wk | active |
 | 36 | [Lockdocs](https://tashan.sh/capability/pkg-sylphx-lockdocs.html) | 57 | 678/wk | active |
-| 37 | [Adobe Commerce Docs](https://tashan.sh/capability/pkg-adobe-commerce-docs-mcp.html) | 51 | 758/wk | active |
-| 38 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 49 | 355/wk | active |
-| 39 | [Ignis Docs](https://tashan.sh/capability/pkg-venizia-ignis-docs.html) | 46 | 140/wk | active |
-| 40 | [Google Tools](https://tashan.sh/capability/pkg-google-tools-mcp.html) | 43 | 165/wk | active |
+| 37 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 56 | 17 ★ | active |
+| 38 | [Adobe Commerce Docs](https://tashan.sh/capability/pkg-adobe-commerce-docs-mcp.html) | 51 | 758/wk | active |
+| 39 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 49 | 355/wk | active |
+| 40 | [Ignis Docs](https://tashan.sh/capability/pkg-venizia-ignis-docs.html) | 46 | 140/wk | active |
 
-Showing the top 40 of 43. The full ranked shelf is at https://tashan.sh/task/technical-documentation.html.
+Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/task/technical-documentation.html.
 
 ## What these numbers are not
 

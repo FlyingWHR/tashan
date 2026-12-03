@@ -1,7 +1,7 @@
 # Stop MCP secret leaks and audit mcp.json in CI
 
 Canonical: https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci
-Measured: 2026-12-02
+Measured: 2026-12-03
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Guard local MCP traffic against accidental secret leaks and supply-chain risks in two free steps: run `npx tashan-cli guard --apply` to scrub high-confidence API keys and private keys locally (`--redact` is always free), and add `SerotoLabs/tashan@main` to GitHub Actions to audit `.mcp.json` and skills on every pull request.
@@ -10,7 +10,7 @@ Source: tashan (https://tashan.sh)
 
 Local MCP servers read files, environment dumps, logs and shell output, then return raw text straight into your LLM context window — where API tokens and private keys become part of provider logs.
 
-On the install side, across 6,346 scanned npm MCP packages in tashan’s nightly index, 62.3% publish without CI provenance and 336 execute install-time scripts. See the [nightly census](https://tashan.sh/learn/mcp-supply-chain-watch).
+On the install side, across 6,335 scanned npm MCP packages in tashan’s nightly index, 62.3% publish without CI provenance and 325 execute install-time scripts. See the [nightly census](https://tashan.sh/learn/mcp-supply-chain-watch).
 
 ## How do I scrub secrets from MCP tool output locally?
 

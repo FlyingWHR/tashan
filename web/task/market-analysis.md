@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 2k/wk | active |
 | 7 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 63 | 868/wk | active |
 | 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 49 | 18 ★ | active |
-| 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 48 | 256/wk | active |
+| 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 47 | 256/wk | active |
 | 10 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
 | 11 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 43 | 220/wk | active |
 | 12 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 43 | 125/wk | active |

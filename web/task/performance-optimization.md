@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 65 | 3k ★ | active |
 | 2 | [Swift Patterns](https://tashan.sh/capability/plugin-efremidze-swift-patterns-skill-swift-patterns.html) | 26 | 8 ★ | abandoned |
 | 3 | [Webperf Snippets](https://tashan.sh/capability/pkg-webperf-snippets.html) | 67 | 719/wk | active |
-| 4 | [Lighthouse](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 55 | 3k/wk | active |
+| 4 | [Lighthouse](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 54 | 2k/wk | active |
 | 5 | [Javaperf](https://tashan.sh/capability/pkg-javaperf.html) | 53 | 522/wk | active |
 | 6 | [Lighthouse · priyankark](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 52 | 752/wk | active |
 | 7 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 50 | 234/wk | active |
@@ -26,10 +26,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Callstack Skills](https://tashan.sh/capability/plugin-kingstinct-github-callstack-skills.html) | 42 | 1 marketplaces | — |
 | 14 | [React · kingstinct](https://tashan.sh/capability/plugin-kingstinct-github-react.html) | 42 | 1 marketplaces | — |
 | 15 | [Prompt Optimizer](https://tashan.sh/capability/pkg-mcp-prompt-optimizer.html) | 42 | 123/wk | active |
-| 16 | [Pkgdiet](https://tashan.sh/capability/pkg-pkgdiet.html) | 42 | 83/wk | active |
-| 17 | [Memorylens](https://tashan.sh/capability/pkg-memorylens-mcp.html) | 41 | 90/wk | active |
+| 16 | [Memorylens](https://tashan.sh/capability/pkg-memorylens-mcp.html) | 41 | 90/wk | active |
+| 17 | [Pkgdiet](https://tashan.sh/capability/pkg-pkgdiet.html) | 41 | 83/wk | active |
 | 18 | [Resume Optimizer](https://tashan.sh/capability/pkg-resume-optimizer.html) | 39 | 153/wk | active |
-| 19 | [Auditor · sitelint](https://tashan.sh/capability/pkg-sitelint-auditor-mcp.html) | 39 | 48/wk | active |
+| 19 | [Auditor · sitelint](https://tashan.sh/capability/pkg-sitelint-auditor-mcp.html) | 38 | 48/wk | active |
 
 ## What these numbers are not
 

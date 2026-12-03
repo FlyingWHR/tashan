@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 39 | 46 ★ | active |
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 45 | 37 ★ | active |
 | 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 48 | 33 ★ | active |
-| 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 41 | 41 ★ | active |
+| 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
 | 6 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 65 | 742/wk | active |
 | 7 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 59 | 327/wk | active |
 | 8 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 38 | 139/wk | active |

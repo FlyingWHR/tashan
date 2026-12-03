@@ -12,12 +12,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 59 | 388 ★ | active |
-| 2 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 48 | 14 ★ | active |
+| 2 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 47 | 14 ★ | active |
 | 3 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
 | 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
-| 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 57 | 168 ★ | active |
+| 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 56 | 168 ★ | active |
 | 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
-| 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 47 | 238 ★ | active |
+| 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 46 | 238 ★ | active |
 | 8 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 38 | 73 ★ | active |
 | 9 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 35 | 3 ★ | active |
 | 10 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 31 | 22 ★ | active |
@@ -41,16 +41,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 57 | 3k ★ | active |
 | 29 | [Bulkpublish](https://tashan.sh/capability/pkg-bulkpublish-mcp-server.html) | 55 | 140/wk | active |
 | 30 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 54 | 970/wk | active |
-| 31 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 53 | 679/wk | active |
-| 32 | [Meta Ads](https://tashan.sh/capability/pkg-mikusnuz-meta-ads-mcp.html) | 53 | 434/wk | active |
+| 31 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 52 | 679/wk | active |
+| 32 | [Meta Ads](https://tashan.sh/capability/pkg-mikusnuz-meta-ads-mcp.html) | 52 | 434/wk | active |
 | 33 | [Omnisocials](https://tashan.sh/capability/pkg-omnisocials-mcp-server.html) | 50 | 179/wk | active |
 | 34 | [Persuasion Taxonomy](https://tashan.sh/capability/pkg-coppica-persuasion-mcp.html) | 49 | 282/wk | active |
-| 35 | [Planvortex](https://tashan.sh/capability/pkg-planvortex-mcp.html) | 47 | 157/wk | active |
-| 36 | [Postquickai](https://tashan.sh/capability/pkg-postquickai-mcp.html) | 47 | 73/wk | active |
-| 37 | [Marketing Studio](https://tashan.sh/capability/plugin-ucsandman-marketing-studio-marketing-studio.html) | 46 | 248 ★ | active |
-| 38 | [Fetch](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 46 | 2k/wk | active |
-| 39 | [Posterly](https://tashan.sh/capability/pkg-posterly-mcp-server.html) | 46 | 310/wk | active |
-| 40 | [Postsider](https://tashan.sh/capability/pkg-postsider-mcp.html) | 46 | 274/wk | active |
+| 35 | [Postquickai](https://tashan.sh/capability/pkg-postquickai-mcp.html) | 47 | 73/wk | active |
+| 36 | [Marketing Studio](https://tashan.sh/capability/plugin-ucsandman-marketing-studio-marketing-studio.html) | 46 | 248 ★ | active |
+| 37 | [Fetch](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 46 | 2k/wk | active |
+| 38 | [Posterly](https://tashan.sh/capability/pkg-posterly-mcp-server.html) | 46 | 310/wk | active |
+| 39 | [Postsider](https://tashan.sh/capability/pkg-postsider-mcp.html) | 46 | 274/wk | active |
+| 40 | [Postraid](https://tashan.sh/capability/pkg-postraid-mcp.html) | 46 | 244/wk | active |
 
 Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
 

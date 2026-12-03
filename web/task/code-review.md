@@ -31,14 +31,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Tilth](https://tashan.sh/capability/pkg-tilth.html) | 49 | 280/wk | active |
 | 19 | [Codescene Codehealth](https://tashan.sh/capability/plugin-codescene-oss-codescene-mcp-server-codescene-codehealth.html) | 48 | 58 ★ | active |
 | 20 | [Delphi Dev](https://tashan.sh/capability/plugin-adrianosantostreina-delphi-dev-delphi-dev.html) | 46 | 71 ★ | active |
-| 21 | [Fixmap](https://tashan.sh/capability/pkg-aryam-fixmap.html) | 46 | 177/wk | active |
+| 21 | [Fixmap](https://tashan.sh/capability/pkg-aryam-fixmap.html) | 45 | 177/wk | active |
 | 22 | [Monocle](https://tashan.sh/capability/plugin-josephschmitt-monocle-monocle.html) | 44 | 70 ★ | active |
 | 23 | [Devflow](https://tashan.sh/capability/plugin-the01geek-devflow-autopilot-devflow.html) | 44 | 17 ★ | active |
 | 24 | [Consensus Rnd](https://tashan.sh/capability/plugin-chronoaiproject-consensus-rnd-consensus-rnd.html) | 43 | 23 ★ | active |
-| 25 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 41 | 35 ★ | active |
-| 26 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 40 | 22 ★ | active |
-| 27 | [Argot](https://tashan.sh/capability/pkg-tmonier-argot.html) | 40 | 34/wk | active |
-| 28 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
+| 25 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 40 | 22 ★ | active |
+| 26 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 40 | 35 ★ | active |
+| 27 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
+| 28 | [Argot](https://tashan.sh/capability/pkg-tmonier-argot.html) | 39 | 34/wk | active |
 | 29 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 34 | 9 ★ | active |
 | 30 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 34 | 6 ★ | active |
 | 31 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 34 | 5 ★ | active |

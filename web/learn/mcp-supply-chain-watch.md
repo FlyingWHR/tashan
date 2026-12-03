@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2026-12-02
+Measured: 2026-12-03
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **6,346** security-scanned MCP packages in tashan’s nightly index, **3,953 (62.3%)** publish without npm CI build provenance, **336 (5.3%)** execute a lifecycle script during `npm install`, and **589** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **6,335** security-scanned MCP packages in tashan’s nightly index, **3,945 (62.3%)** publish without npm CI build provenance, **325 (5.1%)** execute a lifecycle script during `npm install`, and **586** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 6,346 | of 12,973 |
-| No CI build provenance (dist.attestations) | 3,953 | 62.3% |
-| Published with CI build provenance | 2,393 | 37.7% |
-| Run an install-time script (postinstall / preinstall) | 336 | 5.3% |
-| Fetch or serve remote content | 589 | 9.3% |
+| Security-scanned npm packages | 6,335 | of 12,991 |
+| No CI build provenance (dist.attestations) | 3,945 | 62.3% |
+| Published with CI build provenance | 2,390 | 37.7% |
+| Run an install-time script (postinstall / preinstall) | 325 | 5.1% |
+| Fetch or serve remote content | 586 | 9.3% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -51,13 +51,13 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 514 | 8.1% |
-| network | 441 | 6.9% |
-| database | 267 | 4.2% |
+| credentials | 507 | 8.0% |
+| network | 438 | 6.9% |
+| database | 261 | 4.1% |
 | filesystem | 184 | 2.9% |
 | browser | 176 | 2.8% |
-| shell | 65 | 1.0% |
-| cloud | 48 | 0.8% |
+| shell | 64 | 1.0% |
+| cloud | 47 | 0.7% |
 
 ## How can I audit my config locally or in pull requests?
 

@@ -29,13 +29,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 68 | 1k/wk | active |
 | 8 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
 | 9 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 60 | 1k ★ | active |
-| 10 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 60 | 1k ★ | active |
-| 11 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 57 | 542 ★ | active |
-| 12 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 56 | 143 ★ | active |
+| 10 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 59 | 1k ★ | active |
+| 11 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
+| 12 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 55 | 143 ★ | active |
 | 13 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 55 | 616/wk | active |
-| 14 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 53 | 387/wk | active |
-| 15 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 51 | 80 ★ | active |
-| 16 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
+| 14 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 52 | 387/wk | active |
+| 15 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
+| 16 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 50 | 80 ★ | active |
 | 17 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 49 | 367/wk | active |
 | 18 | [Freightutils](https://tashan.sh/capability/pkg-freightutils-mcp.html) | 48 | 311/wk | active |
 | 19 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 47 | 18 ★ | active |
@@ -43,14 +43,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 46 | 191 ★ | active |
 | 22 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 45 | 228/wk | active |
 | 23 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
-| 24 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 44 | 32 ★ | active |
-| 25 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 43 | 11 ★ | active |
-| 26 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
+| 24 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 43 | 11 ★ | active |
+| 25 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
+| 26 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
 | 27 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
-| 28 | [Notebooklm](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 42 | 4k/wk | abandoned |
-| 29 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 41 | 3 ★ | active |
-| 30 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 41 | 10 ★ | active |
-| 31 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
+| 28 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 41 | 4k/wk | abandoned |
+| 29 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 41 | 10 ★ | active |
+| 30 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
+| 31 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 32 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 40 | 121/wk | active |
 | 33 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 40 | 154/wk | active |
 | 34 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 39 | 51 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
 | 40 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 
-Showing the top 40 of 930. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 926. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 71 | 33k ★ | active |
 | 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 62 | 379/wk | active |
 | 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 60 | 432/wk | active |
-| 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 52 | 239/wk | active |
+| 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 51 | 239/wk | active |
 | 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 50 | 508/wk | active |
 | 12 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 46 | 196/wk | active |
 | 13 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 44 | 353/wk | active |

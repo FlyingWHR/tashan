@@ -1,10 +1,10 @@
 # Which official MCP reference servers are deprecated?
 
 Canonical: https://tashan.sh/learn/official-mcp-servers-deprecated
-Measured: 2026-12-02
+Measured: 2026-12-03
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** npm currently marks **4** of the `@modelcontextprotocol/server-*` reference servers as **deprecated — “Package no longer supported”**: `@modelcontextprotocol/server-brave-search`, `@modelcontextprotocol/server-gdrive`, `@modelcontextprotocol/server-postgres`, `@modelcontextprotocol/server-puppeteer`. Still published without a deprecation notice: `@modelcontextprotocol/server-basic-preact`, `@modelcontextprotocol/server-basic-react`, `@modelcontextprotocol/server-basic-solid`, `@modelcontextprotocol/server-basic-svelte`, `@modelcontextprotocol/server-basic-vanillajs`, `@modelcontextprotocol/server-basic-vue`, `@modelcontextprotocol/server-budget-allocator`, `@modelcontextprotocol/server-cohort-heatmap`, `@modelcontextprotocol/server-customer-segmentation`, `@modelcontextprotocol/server-debug`, `@modelcontextprotocol/server-everything`, `@modelcontextprotocol/server-filesystem`, `@modelcontextprotocol/server-lazy-auth`, `@modelcontextprotocol/server-map`, `@modelcontextprotocol/server-memory`, `@modelcontextprotocol/server-pdf`, `@modelcontextprotocol/server-scenario-modeler`, `@modelcontextprotocol/server-sequential-thinking`, `@modelcontextprotocol/server-shadertoy`, `@modelcontextprotocol/server-sheet-music`, `@modelcontextprotocol/server-system-monitor`, `@modelcontextprotocol/server-threejs`, `@modelcontextprotocol/server-transcript`, `@modelcontextprotocol/server-video-resource`, `@modelcontextprotocol/server-wiki-explorer`. These were the canonical examples for two years, so they are what an assistant recommends from memory.
+> **Quick answer.** npm currently marks **5** of the `@modelcontextprotocol/server-*` reference servers as **deprecated — “Package no longer supported”**: `@modelcontextprotocol/server-brave-search`, `@modelcontextprotocol/server-gdrive`, `@modelcontextprotocol/server-github`, `@modelcontextprotocol/server-postgres`, `@modelcontextprotocol/server-puppeteer`. Still published without a deprecation notice: `@modelcontextprotocol/server-basic-preact`, `@modelcontextprotocol/server-basic-react`, `@modelcontextprotocol/server-basic-solid`, `@modelcontextprotocol/server-basic-svelte`, `@modelcontextprotocol/server-basic-vanillajs`, `@modelcontextprotocol/server-basic-vue`, `@modelcontextprotocol/server-budget-allocator`, `@modelcontextprotocol/server-cohort-heatmap`, `@modelcontextprotocol/server-customer-segmentation`, `@modelcontextprotocol/server-debug`, `@modelcontextprotocol/server-everything`, `@modelcontextprotocol/server-filesystem`, `@modelcontextprotocol/server-lazy-auth`, `@modelcontextprotocol/server-map`, `@modelcontextprotocol/server-memory`, `@modelcontextprotocol/server-pdf`, `@modelcontextprotocol/server-scenario-modeler`, `@modelcontextprotocol/server-sequential-thinking`, `@modelcontextprotocol/server-shadertoy`, `@modelcontextprotocol/server-sheet-music`, `@modelcontextprotocol/server-system-monitor`, `@modelcontextprotocol/server-threejs`, `@modelcontextprotocol/server-transcript`, `@modelcontextprotocol/server-video-resource`, `@modelcontextprotocol/server-wiki-explorer`. These were the canonical examples for two years, so they are what an assistant recommends from memory.
 
 ## Which ones does npm mark as no longer supported?
 
@@ -12,6 +12,7 @@ Source: tashan (https://tashan.sh)
 | --- | --- | --- |
 | @modelcontextprotocol/server-brave-search | 0.6.2 | measurement |
 | @modelcontextprotocol/server-gdrive | 2025.1.14 | measurement |
+| @modelcontextprotocol/server-github | 2025.4.8 | measurement |
 | @modelcontextprotocol/server-postgres | 0.6.2 | measurement |
 | @modelcontextprotocol/server-puppeteer | 2025.5.12 | measurement |
 

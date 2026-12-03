@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 895k/wk | active |
 | 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
-| 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 39 | 163 ★ | active |
+| 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 38 | 163 ★ | active |
 | 4 | [Qmd Ja](https://tashan.sh/capability/plugin-joycodetech-qmd-ja-qmd-ja.html) | 38 | 3 ★ | active |
 | 5 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 37 | 12 ★ | active |
 | 6 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
@@ -28,11 +28,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 36 | 51 ★ | active |
 | 16 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 34 | 25 ★ | abandoned |
 | 17 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 77 | 11k/wk | active |
-| 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 9k/wk | active |
+| 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 7k/wk | active |
 | 19 | [Hypequery](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 72 | 7k/wk | active |
 | 20 | [Openora](https://tashan.sh/capability/pkg-openora-mcp.html) | 52 | 4k/wk | active |
 | 21 | [Sap AI Core](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-ai-core.html) | 42 | 1 marketplaces | — |
-| 22 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 34 | 3 ★ | active |
+| 22 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 33 | 3 ★ | active |
 | 23 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 53 | 402 ★ | active |
 | 24 | [Local RAG](https://tashan.sh/capability/pkg-mcp-local-rag.html) | 69 | 2k/wk | active |
 | 25 | [Socraticode](https://tashan.sh/capability/pkg-socraticode.html) | 68 | 2k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 60 | 1k/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 2k/wk | active |
 
-Showing the top 40 of 112. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 111. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

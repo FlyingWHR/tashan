@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-02
+Measured: 2026-12-03
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **226** of the **12,973** capabilities tashan tracks mention **x402** in their own npm description, and **266** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **222** of the **12,991** capabilities tashan tracks mention **x402** in their own npm description, and **263** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -21,10 +21,10 @@ Source: tashan (https://tashan.sh)
 | @agent402-dev/pay-mcp | 918 | Pay x402 APIs (USDC, PREQ) and run Agent402 Bond deals from your own wallet. Refuses by de | measured |
 | nirium-mcp | 837 | Verifiable receipts for AI agent payments on Stellar: anchor, verify, x402 paid endpoints | measured |
 | @adrien1212balitrand/auros-mcp | 793 | AUROS Protocol — RWA storefronts + market-watch + unfused desk. Prepaid or x402. Indicativ | measured |
-| minia2a-x402 | 792 | x402 directory for AI agents: 1,700 pay-per-call APIs, USDC on Base, 5 free trials per wal | measured |
 | cbp-guard | 779 | Check an x402 payTo for scam/phishing and address-poisoning lookalikes before paying. $0.0 | measured |
 | minia2a-mcp | 759 | minia2a.uk — x402 pay-per-call APIs for AI agents, USDC on Base, 5 free trials per wallet. | measured |
 | ephemeral-cloud-mcp | 745 | Temporary webhooks, URL watches and delayed callbacks for AI agents. Pay per use in USDC ( | measured |
+| genesis402-mcp | 721 | Counterparty checks, sanctions screening, company lookup and 360 pay-per-call APIs over x4 | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

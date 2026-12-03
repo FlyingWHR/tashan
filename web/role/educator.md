@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 48 | 471 ★ | active |
 | 7 | [Learning Output Style](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-learning-output-style.html) | 46 | 2 marketplaces | — |
 | 8 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 65 | 649/wk | active |
-| 9 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 57 | 411 ★ | active |
+| 9 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 56 | 411 ★ | active |
 | 10 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 44 | 1 marketplaces | active |
 | 11 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
 | 12 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 44 | 330/wk | active |

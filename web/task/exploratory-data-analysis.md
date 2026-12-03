@@ -12,10 +12,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [DuckDB Skills](https://tashan.sh/capability/plugin-duckdb-duckdb-skills-duckdb-skills.html) | 56 | 523 ★ | stable |
-| 2 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 57 | 558 ★ | active |
+| 2 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 56 | 558 ★ | active |
 | 3 | [BigQuery Data Analytics](https://tashan.sh/capability/plugin-gemini-cli-extensions-bigquery-data-analytics-bigquery-data-analytics.html) | 50 | 47 ★ | active |
 | 4 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
-| 5 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 44 | 104/wk | active |
+| 5 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 43 | 104/wk | active |
 | 6 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 40 | 6 ★ | active |
 | 7 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 40 | 7 ★ | active |
 | 8 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 40 | 87/wk | active |
@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Samarth Gtm](https://tashan.sh/capability/pkg-samarth-gtm-mcp.html) | 68 | 2k/wk | active |
 | 15 | [Scopewalker](https://tashan.sh/capability/pkg-scopewalker-mcp.html) | 42 | 370/wk | active |
 | 16 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 40 | 248/wk | active |
-| 17 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 49 | 371/wk | active |
+| 17 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
 | 18 | [Appfigures](https://tashan.sh/capability/pkg-appfigures-cli.html) | 46 | 159/wk | active |
 | 19 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 42 | 210/wk | active |
 | 20 | [Ainative Gtm](https://tashan.sh/capability/pkg-ainative-gtm-mcp.html) | 41 | 124/wk | active |
@@ -45,14 +45,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Umami](https://tashan.sh/capability/pkg-asif2bd-umami-mcp.html) | 47 | 352/wk | active |
 | 33 | [Cryptoquant](https://tashan.sh/capability/pkg-cryptoquant-mcp.html) | 47 | 259/wk | active |
 | 34 | [X402 Ads](https://tashan.sh/capability/pkg-forgemeshlabs-x402-ads-mcp.html) | 47 | 256/wk | active |
-| 35 | [Claudestat](https://tashan.sh/capability/pkg-statforge-claudestat.html) | 47 | 121/wk | active |
-| 36 | [Umami · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-umami-mcp.html) | 47 | 97/wk | active |
-| 37 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
-| 38 | [Rybbit](https://tashan.sh/capability/pkg-rybbit-mcp.html) | 46 | 273/wk | active |
-| 39 | [College Scorecard](https://tashan.sh/capability/pkg-college-scorecard-mcp.html) | 46 | 262/wk | active |
-| 40 | [Cdc Data](https://tashan.sh/capability/pkg-cdc-data-mcp.html) | 46 | 259/wk | active |
+| 35 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
+| 36 | [Rybbit](https://tashan.sh/capability/pkg-rybbit-mcp.html) | 46 | 273/wk | active |
+| 37 | [College Scorecard](https://tashan.sh/capability/pkg-college-scorecard-mcp.html) | 46 | 262/wk | active |
+| 38 | [Cdc Data](https://tashan.sh/capability/pkg-cdc-data-mcp.html) | 46 | 259/wk | active |
+| 39 | [Claudestat](https://tashan.sh/capability/pkg-statforge-claudestat.html) | 46 | 121/wk | active |
+| 40 | [Umami · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-umami-mcp.html) | 46 | 97/wk | active |
 
-Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
+Showing the top 40 of 58. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
 
 ## What these numbers are not
 

@@ -18,41 +18,41 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 51 | 226/wk | active |
 | 6 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 48 | 471 ★ | active |
 | 7 | [Learning Output Style](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-learning-output-style.html) | 46 | 2 marketplaces | — |
-| 8 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 54 | 638/wk | active |
+| 8 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 53 | 638/wk | active |
 | 9 | [Cvx](https://tashan.sh/capability/pkg-hrtips-cvx.html) | 47 | 349/wk | active |
 | 10 | [Jobo Job Search](https://tashan.sh/capability/pkg-jobo-job-search-mcp.html) | 40 | 300/wk | active |
 | 11 | [JobYap Job Search](https://tashan.sh/capability/pkg-jobyap-mcp.html) | 37 | 167/wk | active |
 | 12 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 66 | 1k/wk | active |
 | 13 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 65 | 649/wk | active |
 | 14 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 64 | 888/wk | active |
-| 15 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 61 | 628/wk | active |
+| 15 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 60 | 628/wk | active |
 | 16 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 57 | 377/wk | active |
-| 17 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 57 | 411 ★ | active |
-| 18 | [Jd Intel](https://tashan.sh/capability/pkg-jd-intel-mcp.html) | 55 | 653/wk | active |
-| 19 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 54 | 155/wk | active |
-| 20 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 53 | 400/wk | active |
-| 21 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 50 | 109/wk | active |
-| 22 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 48 | 67/wk | active |
-| 23 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 47 | 158/wk | active |
-| 24 | [Aiapplyd](https://tashan.sh/capability/pkg-aiapplyd-mcp.html) | 46 | 275/wk | active |
-| 25 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 46 | 221/wk | active |
+| 17 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 56 | 200/wk | active |
+| 18 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 56 | 411 ★ | active |
+| 19 | [Jd Intel](https://tashan.sh/capability/pkg-jd-intel-mcp.html) | 55 | 653/wk | active |
+| 20 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 54 | 155/wk | active |
+| 21 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 53 | 400/wk | active |
+| 22 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 49 | 109/wk | active |
+| 23 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 48 | 67/wk | active |
+| 24 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 47 | 158/wk | active |
+| 25 | [Aiapplyd](https://tashan.sh/capability/pkg-aiapplyd-mcp.html) | 46 | 275/wk | active |
 | 26 | [Dreamworkhq](https://tashan.sh/capability/pkg-dreamworkhq-mcp.html) | 46 | 84/wk | active |
-| 27 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 45 | 1 marketplaces | active |
-| 28 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 45 | 352/wk | active |
-| 29 | [Ask Xverum](https://tashan.sh/capability/pkg-xverum-mcp.html) | 45 | 316/wk | active |
-| 30 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 45 | 301/wk | active |
-| 31 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 44 | 381/wk | active |
-| 32 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 44 | 1 marketplaces | active |
-| 33 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
-| 34 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 44 | 330/wk | active |
-| 35 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 44 | 212/wk | active |
-| 36 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 43 | 257/wk | active |
-| 37 | [FoundRole — AI Job Search & Application Tracker MCP for Claude & ChatGPT](https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp.html) | 43 | 94/wk | active |
-| 38 | [Delx](https://tashan.sh/capability/pkg-delx-mcp-server.html) | 43 | 73/wk | active |
+| 27 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 45 | 352/wk | active |
+| 28 | [Ask Xverum](https://tashan.sh/capability/pkg-xverum-mcp.html) | 45 | 316/wk | active |
+| 29 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 45 | 301/wk | active |
+| 30 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 45 | 221/wk | active |
+| 31 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 44 | 1 marketplaces | active |
+| 32 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 44 | 381/wk | active |
+| 33 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 44 | 1 marketplaces | active |
+| 34 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
+| 35 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 44 | 330/wk | active |
+| 36 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 44 | 212/wk | active |
+| 37 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 43 | 257/wk | active |
+| 38 | [FoundRole — AI Job Search & Application Tracker MCP for Claude & ChatGPT](https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp.html) | 43 | 94/wk | active |
 | 39 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 43 | 81/wk | active |
 | 40 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 60. The full ranked shelf is at https://tashan.sh/role/hr.html.
+Showing the top 40 of 62. The full ranked shelf is at https://tashan.sh/role/hr.html.
 
 ## What these numbers are not
 
