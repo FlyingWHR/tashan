@@ -67,19 +67,35 @@ results = []  # (ok, name, detail)
 # at `/foo` and 308-redirects `/foo.html`. Every canonical, og:url and sitemap entry we emitted ended
 # in `.html`, so all 5,874 indexed URLs named a redirect — a conflicting signal to exactly the
 # crawlers this project's distribution depends on. Caught only by deploying and curling the result.
+def _read_all_sitemaps():
+    sm = os.path.join(WEB, "sitemap.xml")
+    if not os.path.exists(sm):
+        return ""
+    raw = open(sm, encoding="utf-8").read()
+    if "<sitemapindex" not in raw:
+        return raw
+    parts = []
+    for loc in re.findall(r"<loc>https://tashan\.sh/([^<]+)</loc>", raw):
+        p = os.path.join(WEB, loc)
+        assert os.path.exists(p), f"sitemap index references missing file: {loc}"
+        parts.append(open(p, encoding="utf-8").read())
+    return "\n".join(parts)
+
+
 def _check_declared_urls():
     import glob as _g
     bad_canon, bad_loc = [], []
     for f in (_g.glob(os.path.join(WEB, "*.html")) + _g.glob(os.path.join(WEB, "category", "*.html"))
+              + _g.glob(os.path.join(WEB, "learn", "*.html"))
               + _g.glob(os.path.join(WEB, "capability", "*.html"))[:200]):
         src = open(f, encoding="utf-8").read()
         for m in re.finditer(r'(?:rel="canonical" href|property="og:url" content)="([^"]+)"', src):
             if m.group(1).endswith(".html"):
                 bad_canon.append(os.path.basename(f))
                 break
-    sm = os.path.join(WEB, "sitemap.xml")
-    if os.path.exists(sm):
-        bad_loc = [u for u in re.findall(r"<loc>([^<]+)</loc>", open(sm, encoding="utf-8").read())
+    sm_all = _read_all_sitemaps()
+    if sm_all:
+        bad_loc = [u for u in re.findall(r"<loc>([^<]+)</loc>", sm_all)
                    if u.endswith(".html")]
     results.append((not bad_canon,
                     "no canonical/og:url ends in .html (Pages 308s those to the clean URL)",
@@ -250,7 +266,7 @@ def static_checks():
           '"Organization"' in home and '"WebSite"' in home)
 
     print("\n# sitemap")
-    sm = open(os.path.join(WEB, "sitemap.xml"), encoding="utf-8").read()
+    sm = _read_all_sitemaps()
     locs = set(re.findall(r"<loc>https://tashan\.sh(/capability/[^<]+)</loc>", sm))
     # The sitemap now declares CLEAN urls (Pages 308s the .html form), so strip the extension only
     # if it is still there rather than blindly chopping five characters off every slug.

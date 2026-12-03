@@ -55,8 +55,29 @@ def changed_urls(con, days=1):
         if 'name="robots" content="noindex' in open(p, encoding="utf-8").read():
             continue
         urls.append(BASE + "/capability/" + slug)
-    urls += [BASE + "/", BASE + "/browse", BASE + "/llms.txt"]
+    urls += [
+        BASE + "/", BASE + "/browse", BASE + "/stats", BASE + "/changes",
+        BASE + "/learn/mcp-supply-chain-watch",
+        BASE + "/learn/official-mcp-servers-deprecated",
+        BASE + "/llms.txt",
+    ]
     return urls[:MAX_URLS]
+
+
+def core_urls():
+    """High-intent commercial, study and entry pages (for release / content deploys)."""
+    import glob
+    urls = [
+        BASE + "/", BASE + "/pricing", BASE + "/start", BASE + "/audit",
+        BASE + "/about", BASE + "/methodology", BASE + "/stats",
+        BASE + "/changes", BASE + "/paid", BASE + "/for-hosts",
+        BASE + "/browse", BASE + "/learn/", BASE + "/llms.txt",
+    ]
+    for f in sorted(glob.glob(os.path.join(ROOT, "web", "learn", "*.html"))):
+        name = os.path.basename(f)
+        if name != "index.html":
+            urls.append(BASE + "/learn/" + name[:-5])
+    return urls
 
 
 def seed_urls(con, n=9000):
@@ -66,9 +87,13 @@ def seed_urls(con, n=9000):
     excluded here for the same reason they are excluded from the sitemap — submitting a URL that
     answers noindex is a contradictory signal."""
     import build
+    urls = core_urls()
+    import glob
+    for sub in ("category", "task", "role", "compare"):
+        for f in sorted(glob.glob(os.path.join(ROOT, "web", sub, "*.html"))):
+            urls.append(BASE + "/" + sub + "/" + os.path.basename(f)[:-5])
     rows = con.execute("SELECT id FROM capabilities WHERE tashan_score IS NOT NULL "
                        "ORDER BY tashan_score DESC").fetchall()
-    urls = []
     for (cid,) in rows:
         slug = build.slugify(cid)
         p = os.path.join(ROOT, "web", "capability", slug + ".html")
@@ -79,11 +104,6 @@ def seed_urls(con, n=9000):
         urls.append(BASE + "/capability/" + slug)
         if len(urls) >= n:
             break
-    import glob
-    for sub in ("category", "task", "role", "compare"):
-        for f in sorted(glob.glob(os.path.join(ROOT, "web", sub, "*.html"))):
-            urls.append(BASE + "/" + sub + "/" + os.path.basename(f)[:-5])
-    urls += [BASE + "/", BASE + "/browse", BASE + "/pricing", BASE + "/methodology", BASE + "/llms.txt"]
     return urls[:MAX_URLS]
 
 
@@ -134,6 +154,8 @@ def _selftest():
 def main():
     if "--selftest" in sys.argv:
         return _selftest()
+    if "--core" in sys.argv:
+        return submit(core_urls(), dry="--dry-run" in sys.argv)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import build
     con = build.db()

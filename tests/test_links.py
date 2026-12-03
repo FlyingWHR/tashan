@@ -74,13 +74,29 @@ def _stats_page_is_citable():
     if "falls every time discovery succeeds" not in h:
         out.append("stats.html omits the honest coverage caveat — the aggregate ratio falls when "
                    "discovery succeeds, and quoting it flat would be the flattering lie")
-    sm = os.path.join(WEB, "sitemap.xml")
-    if os.path.exists(sm) and "/stats<" not in open(sm, encoding="utf-8").read():
+    sm = _sitemap_text()
+    if sm and "/stats<" not in sm:
         out.append("stats.html is not in sitemap.xml")
     idx = os.path.join(WEB, "index.html")
     if os.path.exists(idx) and "/stats" not in open(idx, encoding="utf-8").read():
         out.append("nothing on the homepage links to /stats — it is an orphan")
     return out
+
+
+def _sitemap_text():
+    import re as _re
+    sm = os.path.join(WEB, "sitemap.xml")
+    if not os.path.exists(sm):
+        return ""
+    raw = open(sm, encoding="utf-8").read()
+    if "<sitemapindex" not in raw:
+        return raw
+    parts = []
+    for loc in _re.findall(r"<loc>https://tashan\.sh/([^<]+)</loc>", raw):
+        p = os.path.join(WEB, loc)
+        if os.path.exists(p):
+            parts.append(open(p, encoding="utf-8").read())
+    return "\n".join(parts)
 
 
 def _changes_page_is_reachable_and_real():
@@ -103,8 +119,8 @@ def _changes_page_is_reachable_and_real():
         out.append("changes.html lists fewer than 5 events; it should carry the last 30 days")
     if not _re.search(r"\d{4}-\d{2}-\d{2}", h):
         out.append("changes.html shows no dates — 'dated' is the whole claim")
-    sm = os.path.join(WEB, "sitemap.xml")
-    if os.path.exists(sm) and "/changes<" not in open(sm, encoding="utf-8").read():
+    sm = _sitemap_text()
+    if sm and "/changes<" not in sm:
         out.append("changes.html is not in sitemap.xml — an unindexed page is not distribution")
     # Linked from somewhere a crawler already goes. The footer is baked into every generated page.
     idx = os.path.join(WEB, "index.html")

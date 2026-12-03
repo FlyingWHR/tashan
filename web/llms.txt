@@ -1,30 +1,33 @@
 # tashan
 
-> Token saving, security checks, and public evidence for AI agent tools. tashan cuts MCP JSON token overhead locally, audits installed servers and skills against OSV advisories, install-time scripts and CI provenance, and scores MCP servers and agent skills on public evidence. Nobody can pay to change a score, rank, or listing; payment buys compression, history, and assembly only.
+> Token saving, security checks, and public evidence for AI agent tools. tashan cuts MCP JSON token overhead locally (`npx tashan-cli guard --apply`), scrubs leaked API keys locally for free (`--redact`), audits installed servers and skills against OSV advisories, install-time scripts and CI provenance, and scores MCP servers and agent skills on public evidence. Nobody can pay to change a score, rank, or listing; payment buys compression, history, and assembly only.
 
-Measurement date: 2026-12-02. Published dossiers: 12973.
+Measurement date: 2026-12-02. Published dossiers: 12973. Published CLI: `tashan-cli@0.4.0`.
 
 ## Connect
 
 - [API contract](https://tashan.sh/openapi.json): request schemas, free routes and paid operations.
 - [x402 discovery](https://tashan.sh/.well-known/x402): live pay-per-call Base USDC resources.
 - [Lookup example](https://tashan.sh/v0.1/lookup?name=tavily-mcp): a dated result for one package.
-- [Local MCP, CLI & GitHub Action](https://tashan.sh/start): run `npx tashan-cli`, `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.
+- [Local steward, MCP server & GitHub Action](https://tashan.sh/start): run `npx tashan-cli doctor`, `npx tashan-cli guard --apply` (reversible via `--restore --apply`), `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.
 
-## Empirical studies (reproducible, dated)
+## Empirical studies & guides (reproducible, dated, `.md` twins available)
 
-- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).
-- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.
-- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.
+- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost) ([.md](https://tashan.sh/learn/reduce-mcp-tool-output-cost.md)): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).
+- [Cut MCP token usage in Claude Code and Cursor](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage) ([.md](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage.md)): schema vs response bloat, measured `o200k_base` pruning/table savings, and one-command `guard --apply` setup.
+- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch) ([.md](https://tashan.sh/learn/mcp-supply-chain-watch.md)): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.
+- [Stop MCP secret leaks and audit mcp.json in CI](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci) ([.md](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci.md)): always-free local `--redact` scrubbing and 5-line GitHub Actions PR auditing.
+- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated) ([.md](https://tashan.sh/learn/official-mcp-servers-deprecated.md)): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.
 - [Agent payment activity](https://tashan.sh/paid): Coinbase Bazaar, PayAI, MPP coverage and indexed Base USDC receipts (`/data/demand.json`).
 
-## Read any capability as plain markdown
+## Read any page as plain markdown
 
-Every capability page has a markdown twin at the same path plus `.md` — no JavaScript, no
-navigation, the same measurements. Fetch these instead of parsing HTML:
+Every capability dossier, ranked hub and `/learn/` study has a plain-markdown twin at the
+same path plus `.md` — no JavaScript, no navigation, the same measurements. Fetch these
+instead of parsing HTML:
 
-    https://tashan.sh/capability/<slug>.md
-    e.g. https://tashan.sh/capability/pkg-tavily-mcp.md
+    https://tashan.sh/capability/<slug>.md   e.g. /capability/pkg-tavily-mcp.md
+    https://tashan.sh/learn/<slug>.md        e.g. /learn/reduce-mcp-tool-output-cost.md
 
 ## What changed, as a feed
 
@@ -91,50 +94,51 @@ An absent value means UNMEASURED and never means zero, absent risk, or poor qual
 
 ## Top capabilities by tashan score
 
-- [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) — tashan score 98.0, active. Persistent memory for an assistant, stored as a knowledge graph of entities and relations
-- [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) — tashan score 98.0, active. MCP server for interacting with the Supabase platform
-- [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem.html) — tashan score 97.0, active. Read, write, search and edit files, with access limited to allowed directories or client Roots
-- [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) — tashan score 97.0, active. Up-to-date docs for AI agents
-- [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking.html) — tashan score 93.0, active. Step-by-step problem solving through a sequence of thoughts that can be revised and branched
-- [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) — tashan score 92.0, active. Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.
-- [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) — tashan score 91.0, active. MCP server for Hostinger API
-- [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) — tashan score 87.0, active. A Model Context Protocol server with Exa for web search and web crawling. Provides real-time web searches with configurable tool selection, allowing u
-- [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) — tashan score 86.0, active. A Model Context Protocol (MCP) server for Kubernetes and OpenShift
-- [Kubernetes · Flux159](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) — tashan score 86.0, active. MCP server for interacting with Kubernetes clusters via kubectl
-- [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) — tashan score 86.0, active. The most comprehensive MCP server for Figma — design tokens, variables, components, write tools, version history diff, accessibility audits, FigJam, S
-- [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) — tashan score 86.0, active. MCP server for interacting with Azure DevOps
-- [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) — tashan score 86.0, active. Official MongoDB MCP server: let AI agents search and manage databases and the Atlas data platform
-- [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) — tashan score 86.0, active. All Azure MCP tools to create a seamless connection between AI agents and Azure services.
-- [Linux X64](https://tashan.sh/capability/pkg-azure-mcp-linux-x64.html) — tashan score 86.0, active. Azure MCP Server - Model Context Protocol implementation for Azure, for linux on x64
-- [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) — tashan score 85.0, active. CloudBase MCP: DB, functions, storage, hosting via @cloudbase/cloudbase-mcp
-- [Playwright](https://tashan.sh/capability/pkg-playwright-mcp.html) — tashan score 85.0, active. Playwright Tools for MCP
-- [Eve](https://tashan.sh/capability/pkg-eve.html) — tashan score 85.0, active. Filesystem-first framework for durable backend AI agents that run anywhere.
-- [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) — tashan score 85.0, active. MCP server for terminal commands, file operations, and process management
-- [Js](https://tashan.sh/capability/pkg-lovable-dev-mcp-js.html) — tashan score 85.0, active. Author MCP servers for Lovable apps. Declare tools with defineTool, register them in defineMcp, and a framework adapter (TanStack or Supabase Edge Fun
-- [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) — tashan score 85.0, active. Host-side Model Context Protocol client for TanStack AI: discover and run MCP server tools, resources, and prompts in any adapter's chat() loop, with 
-- [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) — tashan score 85.0, active. Token-efficient database MCP server for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite
-- [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) — tashan score 85.0, active. A Model Context Protocol server implementation for Nx
-- [Fiori](https://tashan.sh/capability/pkg-sap-ux-fiori-mcp-server.html) — tashan score 85.0, active. SAP Fiori - Model Context Protocol (MCP) server
-- [Currents](https://tashan.sh/capability/pkg-currents-mcp.html) — tashan score 85.0, active. Currents MCP server
-- [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) — tashan score 85.0, active. MCP server for accessing Mastra.ai documentation, changelogs, and news.
-- [Cline](https://tashan.sh/capability/pkg-cline.html) — tashan score 85.0, active. Autonomous coding agent CLI - capable of creating/editing files, running commands, using the browser, and more
-- [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) — tashan score 84.0, active. Framework-agnostic HTTP adapter for Model Context Protocol servers
-- [Inspector](https://tashan.sh/capability/pkg-mcp-use-inspector.html) — tashan score 84.0, active. MCP Inspector - A tool for inspecting and debugging MCP servers
-- [Everything](https://tashan.sh/capability/pkg-modelcontextprotocol-server-everything.html) — tashan score 83.0, active. Reference server that exercises every MCP feature: tools, resources, prompts, sampling and more
-- [Notion](https://tashan.sh/capability/pkg-notionhq-notion-mcp-server.html) — tashan score 83.0, active. Official MCP server for Notion API
-- [Netlify](https://tashan.sh/capability/pkg-netlify-mcp.html) — tashan score 83.0, active. Netlify MCP Server follows the Model Context Protocol (MCP) to enable code agents to use the Netlify API and CLI—so they can create new projects, bui
-- [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) — tashan score 83.0, active. Local design engine for AI agents: create, edit and export real, editable designs.
-- [Dev](https://tashan.sh/capability/pkg-shopify-dev-mcp.html) — tashan score 83.0, active. A command line tool for setting up Shopify Dev MCP server
-- [Use](https://tashan.sh/capability/pkg-mcp-use.html) — tashan score 83.0, active. MCP framework and CLI built on the official v2 SDK
-- [Actors](https://tashan.sh/capability/pkg-apify-actors-mcp-server.html) — tashan score 83.0, active. Apify MCP Server
-- [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) — tashan score 82.0, active. MCP server for Chrome DevTools
-- [PDF](https://tashan.sh/capability/pkg-modelcontextprotocol-server-pdf.html) — tashan score 82.0, active. MCP server for loading and extracting text from PDF files with chunked pagination and interactive viewer
-- [E2e](https://tashan.sh/capability/pkg-e2e.html) — tashan score 82.0, active. Open live web and mobile app sessions from an e2e project to inspect the app and try locators.
-- [Aikidosec](https://tashan.sh/capability/pkg-aikidosec-mcp.html) — tashan score 82.0, active. Aikido MCP server
+- [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory) — tashan score 98.0, active. Persistent memory for an assistant, stored as a knowledge graph of entities and relations
+- [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase) — tashan score 98.0, active. MCP server for interacting with the Supabase platform
+- [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem) — tashan score 97.0, active. Read, write, search and edit files, with access limited to allowed directories or client Roots
+- [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp) — tashan score 97.0, active. Up-to-date docs for AI agents
+- [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking) — tashan score 93.0, active. Step-by-step problem solving through a sequence of thoughts that can be revised and branched
+- [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp) — tashan score 92.0, active. Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.
+- [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp) — tashan score 91.0, active. MCP server for Hostinger API
+- [Exa](https://tashan.sh/capability/pkg-exa-mcp-server) — tashan score 87.0, active. A Model Context Protocol server with Exa for web search and web crawling. Provides real-time web searches with configurable tool selection, allowing u
+- [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server) — tashan score 86.0, active. A Model Context Protocol (MCP) server for Kubernetes and OpenShift
+- [Kubernetes · Flux159](https://tashan.sh/capability/pkg-mcp-server-kubernetes) — tashan score 86.0, active. MCP server for interacting with Kubernetes clusters via kubectl
+- [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp) — tashan score 86.0, active. The most comprehensive MCP server for Figma — design tokens, variables, components, write tools, version history diff, accessibility audits, FigJam, S
+- [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp) — tashan score 86.0, active. MCP server for interacting with Azure DevOps
+- [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server) — tashan score 86.0, active. Official MongoDB MCP server: let AI agents search and manage databases and the Atlas data platform
+- [Azure](https://tashan.sh/capability/pkg-azure-mcp) — tashan score 86.0, active. All Azure MCP tools to create a seamless connection between AI agents and Azure services.
+- [Linux X64](https://tashan.sh/capability/pkg-azure-mcp-linux-x64) — tashan score 86.0, active. Azure MCP Server - Model Context Protocol implementation for Azure, for linux on x64
+- [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp) — tashan score 85.0, active. CloudBase MCP: DB, functions, storage, hosting via @cloudbase/cloudbase-mcp
+- [Playwright](https://tashan.sh/capability/pkg-playwright-mcp) — tashan score 85.0, active. Playwright Tools for MCP
+- [Eve](https://tashan.sh/capability/pkg-eve) — tashan score 85.0, active. Filesystem-first framework for durable backend AI agents that run anywhere.
+- [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander) — tashan score 85.0, active. MCP server for terminal commands, file operations, and process management
+- [Js](https://tashan.sh/capability/pkg-lovable-dev-mcp-js) — tashan score 85.0, active. Author MCP servers for Lovable apps. Declare tools with defineTool, register them in defineMcp, and a framework adapter (TanStack or Supabase Edge Fun
+- [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp) — tashan score 85.0, active. Host-side Model Context Protocol client for TanStack AI: discover and run MCP server tools, resources, and prompts in any adapter's chat() loop, with 
+- [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub) — tashan score 85.0, active. Token-efficient database MCP server for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite
+- [Nx](https://tashan.sh/capability/pkg-nx-mcp) — tashan score 85.0, active. A Model Context Protocol server implementation for Nx
+- [Fiori](https://tashan.sh/capability/pkg-sap-ux-fiori-mcp-server) — tashan score 85.0, active. SAP Fiori - Model Context Protocol (MCP) server
+- [Currents](https://tashan.sh/capability/pkg-currents-mcp) — tashan score 85.0, active. Currents MCP server
+- [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server) — tashan score 85.0, active. MCP server for accessing Mastra.ai documentation, changelogs, and news.
+- [Cline](https://tashan.sh/capability/pkg-cline) — tashan score 85.0, active. Autonomous coding agent CLI - capable of creating/editing files, running commands, using the browser, and more
+- [Handler](https://tashan.sh/capability/pkg-mcp-handler) — tashan score 84.0, active. Framework-agnostic HTTP adapter for Model Context Protocol servers
+- [Inspector](https://tashan.sh/capability/pkg-mcp-use-inspector) — tashan score 84.0, active. MCP Inspector - A tool for inspecting and debugging MCP servers
+- [Everything](https://tashan.sh/capability/pkg-modelcontextprotocol-server-everything) — tashan score 83.0, active. Reference server that exercises every MCP feature: tools, resources, prompts, sampling and more
+- [Notion](https://tashan.sh/capability/pkg-notionhq-notion-mcp-server) — tashan score 83.0, active. Official MCP server for Notion API
+- [Netlify](https://tashan.sh/capability/pkg-netlify-mcp) — tashan score 83.0, active. Netlify MCP Server follows the Model Context Protocol (MCP) to enable code agents to use the Netlify API and CLI—so they can create new projects, bui
+- [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp) — tashan score 83.0, active. Local design engine for AI agents: create, edit and export real, editable designs.
+- [Dev](https://tashan.sh/capability/pkg-shopify-dev-mcp) — tashan score 83.0, active. A command line tool for setting up Shopify Dev MCP server
+- [Use](https://tashan.sh/capability/pkg-mcp-use) — tashan score 83.0, active. MCP framework and CLI built on the official v2 SDK
+- [Actors](https://tashan.sh/capability/pkg-apify-actors-mcp-server) — tashan score 83.0, active. Apify MCP Server
+- [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp) — tashan score 82.0, active. MCP server for Chrome DevTools
+- [PDF](https://tashan.sh/capability/pkg-modelcontextprotocol-server-pdf) — tashan score 82.0, active. MCP server for loading and extracting text from PDF files with chunked pagination and interactive viewer
+- [E2e](https://tashan.sh/capability/pkg-e2e) — tashan score 82.0, active. Open live web and mobile app sessions from an e2e project to inspect the app and try locators.
+- [Aikidosec](https://tashan.sh/capability/pkg-aikidosec-mcp) — tashan score 82.0, active. Aikido MCP server
 
 ## For agents
 
 - **Install tashan as an MCP server** — `claude mcp add tashan -- npx -y tashan-cli mcp`, or point any host at `npx -y tashan-cli mcp` over stdio. Three tools, all free, no account: `find_capability` (what should I install for X), `check_capability` (is this one safe and maintained), `audit_config` (what is already in this config, and what is wrong with it). The MCP server uses Node built-ins. `audit_config` reads local files and sends nothing.
+- **Guard local stdio MCP servers (`tashan-cli@0.4.0`)** — `npx tashan-cli guard --apply` wraps local stdio MCP servers across Claude Code, Cursor, VS Code and Windsurf with `--prune --redact` and automatic `*.tashan.bak` backups (`--restore --apply` undoes it). Secret redaction (`--redact`) and token measurement are always free; Pro emits compacted payloads live.
 - [/v0.1/scores](https://tashan.sh/v0.1/scores) — compact lookup, `name -> [score, vitality, evidence, slug]`. This is the BULK feed — to check ONE package use /v0.1/lookup instead. An absent name is UNMEASURED, not bad.
 - [/v0.1/servers](https://tashan.sh/v0.1/servers) — full records, byte-compatible with the MCP registry shape; measurement under the `sh.tashan/measurement` key in `_meta`.
 - [/skill/SKILL.md](https://tashan.sh/skill/SKILL.md) — install tashan as a capability and call it when choosing what to install.
@@ -144,13 +148,13 @@ An absent value means UNMEASURED and never means zero, absent risk, or poor qual
 
 ## What costs money
 
-Everything measured is free and needs no account: every tashan score and its inputs, every security finding's EXISTENCE and severity, advisory ids, the version that fixes them, and the install command. Quote any of it.
+Everything measured is free and needs no account: every tashan score and its inputs, every security finding's EXISTENCE and severity, advisory ids, the version that fixes them, local secret redaction (`--redact`), and the install command. Quote any of it.
 
-**tashan Pro — $6/month or $50/year, 7 days free.** Automatically compact JSON text from connected local MCP tools and track removed tokens with `tashan daily`, view score history, and request checked tool setups.
+**tashan Pro — $6/month or $50/year, 7 days free.** Automatically compact JSON text from connected local MCP tools (`--prune`, `--table`, `--spill`), track removed tokens with `npx tashan-cli daily`, view score history, and request checked tool setups.
 Use `find_capability` for a free quote. An authorized MCP wallet can call `get_tool_kit` to buy the setup and receive a settlement receipt.
 
 - Buy: https://tashan.sh/api/buy?plan=monthly  (annual: /api/buy?plan=annual)
-- Terms and the full split: https://tashan.sh/pricing.html
+- Terms and the full split: https://tashan.sh/pricing
 - Paid endpoints answer an unauthenticated caller with **HTTP 402** and a JSON body carrying the price, the checkout URL and the free endpoints that answer the same question — so an agent never has to guess.
 - **Paying as software, not as a subscriber:** those same 402s speak [x402](https://github.com/coinbase/x402) v2 on Base USDC (`eip155:8453`) — a `PAYMENT-REQUIRED` header, an `accepts` array with Coinbase Bazaar metadata, and on-chain settlement receipts in `PAYMENT-RESPONSE`. `POST /v0.1/kit` costs $0.05 a call, `POST /v0.1/audit` $0.01, and `GET /api/history` $0.01. Machine-readable discovery list: https://tashan.sh/.well-known/x402.
 
@@ -160,57 +164,57 @@ Nobody can pay to change a score, a rank, or a listing, and no listing is paid. 
 
 One ranked page per job title. These answer "what should I install for a <job>" with measured rows rather than an opinion.
 
-- [Agent operator](https://tashan.sh/role/agent-operator.html) — 128 measured. Top: Aiterm, Claude Hud, Nah.
-- [AI engineer](https://tashan.sh/role/ai-engineer.html) — 809 measured. Top: Context7, Loki Mode, Agent Afk.
-- [Creator / video](https://tashan.sh/role/creator.html) — 188 measured. Top: Comfyui, Claude Video Vision, Watch.
-- [Data analyst](https://tashan.sh/role/data-analyst.html) — 186 measured. Top: MongoDB, DuckDB Skills, Growthbook · growthbook.
-- [Data engineer](https://tashan.sh/role/data-engineer.html) — 67 measured. Top: DuckDB Skills, Ckan, Oe.
-- [Designer](https://tashan.sh/role/designer.html) — 200 measured. Top: Comfyui, Obsidian Visual Skills, Excalidraw Skill.
-- [DevOps / SRE](https://tashan.sh/role/devops.html) — 277 measured. Top: Argocd, Auth0, Vercel.
-- [Educator](https://tashan.sh/role/educator.html) — 15 measured. Top: Anki, Guide · OriNachum, Campus CLI.
-- [Software engineer](https://tashan.sh/role/engineer.html) — 1030 measured. Top: Context7, Exa, MongoDB.
-- [Finance / accounting](https://tashan.sh/role/finance.html) — 156 measured. Top: Australian Tax, Vulcan, Revolut X.
-- [Hardware / electronics](https://tashan.sh/role/hardware.html) — 21 measured. Top: Kicad Happy, Cad, Architecture Studio.
-- [HR / recruiting](https://tashan.sh/role/hr.html) — 60 measured. Top: Anki, Guide · OriNachum, Campus CLI.
-- [Legal / compliance](https://tashan.sh/role/legal.html) — 99 measured. Top: Korean Law, Australian Tax, Openstates.
-- [Marketer / growth](https://tashan.sh/role/marketer.html) — 161 measured. Top: Humanize Korean, Save To Spotify, Spotify Ads API.
-- [Operations](https://tashan.sh/role/ops.html) — 930 measured. Top: Exa, Chrome DevTools, Backlog.
-- [Product manager](https://tashan.sh/role/pm.html) — 219 measured. Top: Backlog, Atlassian, Huly.
-- [Researcher](https://tashan.sh/role/researcher.html) — 457 measured. Top: Exa, Notion · awkoy, Atlassian.
-- [Sales](https://tashan.sh/role/sales.html) — 43 measured. Top: Gooseworks, Apollo · adelaidasofia, Ghl Command.
-- [Scientist](https://tashan.sh/role/scientist.html) — 29 measured. Top: Growthbook · growthbook, Statsclaw, Agent Loops.
-- [Security engineer](https://tashan.sh/role/security.html) — 172 measured. Top: Korean Law, Zscaler, Australian Tax.
-- [Customer support](https://tashan.sh/role/support.html) — 14 measured. Top: Voicenter, Help Scout, Freescout.
-- [Web / frontend developer](https://tashan.sh/role/web-dev.html) — 108 measured. Top: Vuetify, Tray API, Filestack Claude Plugin.
-- [Writer / content](https://tashan.sh/role/writer.html) — 209 measured. Top: Context7, Humanize Korean, Save To Spotify.
+- [Agent operator](https://tashan.sh/role/agent-operator) — 128 measured. Top: Aiterm, Claude Hud, Nah.
+- [AI engineer](https://tashan.sh/role/ai-engineer) — 809 measured. Top: Context7, Loki Mode, Agent Afk.
+- [Creator / video](https://tashan.sh/role/creator) — 188 measured. Top: Comfyui, Claude Video Vision, Watch.
+- [Data analyst](https://tashan.sh/role/data-analyst) — 186 measured. Top: MongoDB, DuckDB Skills, Growthbook · growthbook.
+- [Data engineer](https://tashan.sh/role/data-engineer) — 67 measured. Top: DuckDB Skills, Ckan, Oe.
+- [Designer](https://tashan.sh/role/designer) — 200 measured. Top: Comfyui, Obsidian Visual Skills, Excalidraw Skill.
+- [DevOps / SRE](https://tashan.sh/role/devops) — 277 measured. Top: Argocd, Auth0, Vercel.
+- [Educator](https://tashan.sh/role/educator) — 15 measured. Top: Anki, Guide · OriNachum, Campus CLI.
+- [Software engineer](https://tashan.sh/role/engineer) — 1030 measured. Top: Context7, Exa, MongoDB.
+- [Finance / accounting](https://tashan.sh/role/finance) — 156 measured. Top: Australian Tax, Vulcan, Revolut X.
+- [Hardware / electronics](https://tashan.sh/role/hardware) — 21 measured. Top: Kicad Happy, Cad, Architecture Studio.
+- [HR / recruiting](https://tashan.sh/role/hr) — 60 measured. Top: Anki, Guide · OriNachum, Campus CLI.
+- [Legal / compliance](https://tashan.sh/role/legal) — 99 measured. Top: Korean Law, Australian Tax, Openstates.
+- [Marketer / growth](https://tashan.sh/role/marketer) — 161 measured. Top: Humanize Korean, Save To Spotify, Spotify Ads API.
+- [Operations](https://tashan.sh/role/ops) — 930 measured. Top: Exa, Chrome DevTools, Backlog.
+- [Product manager](https://tashan.sh/role/pm) — 219 measured. Top: Backlog, Atlassian, Huly.
+- [Researcher](https://tashan.sh/role/researcher) — 457 measured. Top: Exa, Notion · awkoy, Atlassian.
+- [Sales](https://tashan.sh/role/sales) — 43 measured. Top: Gooseworks, Apollo · adelaidasofia, Ghl Command.
+- [Scientist](https://tashan.sh/role/scientist) — 29 measured. Top: Growthbook · growthbook, Statsclaw, Agent Loops.
+- [Security engineer](https://tashan.sh/role/security) — 172 measured. Top: Korean Law, Zscaler, Australian Tax.
+- [Customer support](https://tashan.sh/role/support) — 14 measured. Top: Voicenter, Help Scout, Freescout.
+- [Web / frontend developer](https://tashan.sh/role/web-dev) — 108 measured. Top: Vuetify, Tray API, Filestack Claude Plugin.
+- [Writer / content](https://tashan.sh/role/writer) — 209 measured. Top: Context7, Humanize Korean, Save To Spotify.
 
 ## Categories
 
-- [Browser & Web](https://tashan.sh/category/browser.html) — 122 measured. Headless browsers, scraping, page automation, fetch. Top: Firecrawl, Playwright, Chrome DevTools.
-- [Search](https://tashan.sh/category/search.html) — 308 measured. Web search, retrieval, and answer engines. Top: Exa, Brave Search, Perplexity API Platform.
-- [Database](https://tashan.sh/category/database.html) — 335 measured. SQL, NoSQL, vector stores, query & schema tools. Top: Supabase, MongoDB, Dbhub.
-- [Dev Tools & CI](https://tashan.sh/category/devtools.html) — 1862 measured. Git, GitHub, code, testing, build & CI. Top: Nx, Fiori, Currents.
-- [Cloud & Infra](https://tashan.sh/category/cloud.html) — 349 measured. Kubernetes, AWS, Docker, serverless, deploy. Top: Hostinger API, Kubernetes, Kubernetes · Flux159.
-- [Files & Memory](https://tashan.sh/category/files.html) — 59 measured. Filesystem access, memory, knowledge graphs. Top: Memory, Filesystem, Desktop Commander.
-- [Data & Analytics](https://tashan.sh/category/data.html) — 577 measured. Pipelines, analytics, spreadsheets, BI. Top: Sentry, Inventory, Mapbox.
-- [Docs & Knowledge](https://tashan.sh/category/docs.html) — 364 measured. Docs lookup, notes, wikis, context retrieval. Top: Context7, Docs, Notion.
-- [Communication](https://tashan.sh/category/comms.html) — 327 measured. Slack, email, chat, calendars, meetings. Top: Meegle, Hermoso, Mailgun.
-- [Design](https://tashan.sh/category/design.html) — 1089 measured. Figma, UI, images, creative & design tooling. Top: Figma Console, Codesign, Magic.
-- [AI & Agents](https://tashan.sh/category/ai.html) — 613 measured. Reasoning, agents, model & LLM orchestration. Top: Sequential Thinking, Eve, Cline.
-- [Finance & Crypto](https://tashan.sh/category/finance.html) — 617 measured. Payments, markets, blockchain, wallets. Top: Freee, Phantom, Ccxt.
-- [Productivity](https://tashan.sh/category/productivity.html) — 607 measured. Tasks, automation, workflows, personal tools. Top: Backlog, N8n, Toggl.
-- [Security](https://tashan.sh/category/security.html) — 1030 measured. Auth, secrets, scanning, identity. Top: Consent, Assessment, PayStage Preflight.
-- [Other](https://tashan.sh/category/other.html) — 4714 measured. Everything not yet categorized. Top: Js, AI, Inspector.
+- [Browser & Web](https://tashan.sh/category/browser) — 122 measured. Headless browsers, scraping, page automation, fetch. Top: Firecrawl, Playwright, Chrome DevTools.
+- [Search](https://tashan.sh/category/search) — 308 measured. Web search, retrieval, and answer engines. Top: Exa, Brave Search, Perplexity API Platform.
+- [Database](https://tashan.sh/category/database) — 335 measured. SQL, NoSQL, vector stores, query & schema tools. Top: Supabase, MongoDB, Dbhub.
+- [Dev Tools & CI](https://tashan.sh/category/devtools) — 1862 measured. Git, GitHub, code, testing, build & CI. Top: Nx, Fiori, Currents.
+- [Cloud & Infra](https://tashan.sh/category/cloud) — 349 measured. Kubernetes, AWS, Docker, serverless, deploy. Top: Hostinger API, Kubernetes, Kubernetes · Flux159.
+- [Files & Memory](https://tashan.sh/category/files) — 59 measured. Filesystem access, memory, knowledge graphs. Top: Memory, Filesystem, Desktop Commander.
+- [Data & Analytics](https://tashan.sh/category/data) — 577 measured. Pipelines, analytics, spreadsheets, BI. Top: Sentry, Inventory, Mapbox.
+- [Docs & Knowledge](https://tashan.sh/category/docs) — 364 measured. Docs lookup, notes, wikis, context retrieval. Top: Context7, Docs, Notion.
+- [Communication](https://tashan.sh/category/comms) — 327 measured. Slack, email, chat, calendars, meetings. Top: Meegle, Hermoso, Mailgun.
+- [Design](https://tashan.sh/category/design) — 1089 measured. Figma, UI, images, creative & design tooling. Top: Figma Console, Codesign, Magic.
+- [AI & Agents](https://tashan.sh/category/ai) — 613 measured. Reasoning, agents, model & LLM orchestration. Top: Sequential Thinking, Eve, Cline.
+- [Finance & Crypto](https://tashan.sh/category/finance) — 617 measured. Payments, markets, blockchain, wallets. Top: Freee, Phantom, Ccxt.
+- [Productivity](https://tashan.sh/category/productivity) — 607 measured. Tasks, automation, workflows, personal tools. Top: Backlog, N8n, Toggl.
+- [Security](https://tashan.sh/category/security) — 1030 measured. Auth, secrets, scanning, identity. Top: Consent, Assessment, PayStage Preflight.
+- [Other](https://tashan.sh/category/other) — 4714 measured. Everything not yet categorized. Top: Js, AI, Inspector.
 
 ## Reference
 
-- [The ecosystem in numbers](https://tashan.sh/stats.html) — how many capabilities exist, how many are scanned, how many are dying, how many ship with no build provenance. Every figure is a count of rows, recomputed nightly, CC BY 4.0 with a citation line. If you are writing about which MCP server to use, these are the numbers behind the rankings.
-- [What changed](https://tashan.sh/changes.html) — a dated record of what moved: deprecations, abandonments, install scripts appearing, advisories landing, ownership changing. Built from a series that cannot be backfilled, so no other source can produce it. Also an Atom feed at https://tashan.sh/changes.xml.
+- [The ecosystem in numbers](https://tashan.sh/stats) — how many capabilities exist, how many are scanned, how many are dying, how many ship with no build provenance. Every figure is a count of rows, recomputed nightly, CC BY 4.0 with a citation line. If you are writing about which MCP server to use, these are the numbers behind the rankings.
+- [What changed](https://tashan.sh/changes) — a dated record of what moved: deprecations, abandonments, install scripts appearing, advisories landing, ownership changing. Built from a series that cannot be backfilled, so no other source can produce it. Also an Atom feed at https://tashan.sh/changes.xml.
 - [Agent payment activity](https://tashan.sh/paid) — Coinbase Bazaar, PayAI and MPP directory coverage, plus cumulative Base USDC receipts at sampled addresses. Coverage, denominators and the source are published in [the data](https://tashan.sh/data/demand.json).
-- [Methodology](https://tashan.sh/methodology.html) — every input, weight and known limitation.
+- [Methodology](https://tashan.sh/methodology) — every input, weight and known limitation.
 - [Does compressing MCP tool results save money?](https://tashan.sh/learn/reduce-mcp-tool-output-cost) — measured API costs and break-even volume.
-- [Learn](https://tashan.sh/learn/) — install guides and comparisons, backed by the live ranking.
-- [About](https://tashan.sh/about.html) — who builds this and the payment firewall.
+- [Learn](https://tashan.sh/learn/) — token-saving, security, and install guides backed by live measurements.
+- [About](https://tashan.sh/about) — who builds this and the payment firewall.
 
 ## Citing tashan
 
