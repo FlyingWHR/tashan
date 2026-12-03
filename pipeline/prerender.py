@@ -1608,32 +1608,41 @@ def lastmod(c):
     return "<lastmod>" + d + "</lastmod>" if d and re.fullmatch(r"\d{4}-\d\d-\d\d", d) else ""
 
 
-def sitemap(caps):
+SITEMAP_SHARD = 5000
+
+
+def sitemap(caps, gen=None):
     # Every hand-written page that is linked and indexable. terms/privacy/refunds/support were added
     # to the footer of all ~5,800 pages and never to this list, so the four pages a buyer looks for
     # before paying were the only ones a crawler could not find. welcome.html stays OUT deliberately —
     # it is the post-checkout page and carries noindex.
-    urls = ["/", "/start.html", "/methodology.html", "/about.html", "/pricing.html", "/requests.html",
-            "/terms.html", "/privacy.html", "/refunds.html", "/support.html", "/for-hosts.html",
-            "/browse.html", "/compare.html", "/audit.html",
+    #
+    # SPLIT INTO A SITEMAP INDEX: putting 12,700+ tail capability dossiers in the same 1.9 MB file as
+    # the 18 core pages and /learn/ guides dilutes crawl priority. sitemap-core.xml carries the
+    # high-intent pages, guides and hubs first; sitemap-capabilities-1..N.xml shard the dossiers in
+    # descending tashan_score order so crawlers see the strongest pages first.
+    gen_day = (gen or "")[:10]
+    has_gen_day = bool(re.fullmatch(r"\d{4}-\d\d-\d\d", gen_day))
+    gen_mod = f"<lastmod>{gen_day}</lastmod>" if has_gen_day else ""
+
+    urls = ["/", "/start.html", "/pricing.html", "/audit.html", "/methodology.html", "/about.html",
             # The freshest page on the site, and the only one competitors cannot reproduce — it is
             # built from a series that cannot be backfilled. `changefreq` says daily below.
             "/changes.html", "/stats.html",
             # The only ranking on this site that is not a proxy for demand.
-            "/paid.html"]
+            "/paid.html", "/for-hosts.html", "/browse.html", "/compare.html", "/requests.html",
+            "/terms.html", "/privacy.html", "/refunds.html", "/support.html"]
+    nightly_core = {"/", "/changes.html", "/stats.html", "/paid.html", "/browse.html"}
+
     def _static_url(u):
         # /changes.html is rewritten every night from change_events; saying so is the whole point of
-        # having it in here. Everything else changes when the site is rebuilt, which is not daily.
+        # having it in here. Nightly-baked pages get the export's measurement date; static legal/docs
+        # omit lastmod rather than over-claiming daily edits.
+        lm = gen_mod if u in nightly_core else ""
         freq = "<changefreq>daily</changefreq>" if u == "/changes.html" else ""
-        return "  <url><loc>" + BASE + chrome.canon(u) + "</loc>" + freq + "</url>\n"
+        return "  <url><loc>" + BASE + chrome.canon(u) + "</loc>" + lm + freq + "</url>\n"
 
     static = "".join(_static_url(u) for u in urls)
-    # A SITEMAP IS A REQUEST TO INDEX, so it must agree with the robots tag on the page. Submitting
-    # a URL that answers `noindex` wastes crawl budget and sends a contradictory signal about a site
-    # whose entire distribution strategy is being readable by crawlers and answer engines.
-    caps_x = "".join('  <url><loc>' + BASE + chrome.canon("/capability/" + c["slug"] + ".html")
-                     + '</loc>' + lastmod(c) + '<changefreq>weekly</changefreq></url>\n'
-                     for c in caps if not thin(c))
     # generated hubs + learn/agents pages if present. These are real indexable pages; leaving them out
     # of the sitemap is how a whole content tier stays invisible to crawlers.
     extra = ""
@@ -1642,10 +1651,49 @@ def sitemap(caps):
         if os.path.isdir(d):
             for f in sorted(os.listdir(d)):
                 if f.endswith(".html"):
-                    extra += "  <url><loc>" + BASE + chrome.canon("/" + sub + "/" + f) + "</loc></url>\n"
-    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + static + caps_x + extra + "</urlset>\n")
-    open(os.path.join(ROOT, "web", "sitemap.xml"), "w").write(xml)
+                    # learn guides and hubs are rebuilt from the measurement export each run
+                    lm = gen_mod if sub in ("learn", "category", "task", "role") else ""
+                    extra += "  <url><loc>" + BASE + chrome.canon("/" + sub + "/" + f) + "</loc>" + lm + "</url>\n"
+
+    def _write_urlset(fname, body):
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+        open(os.path.join(ROOT, "web", fname), "w").write(xml)
+
+    _write_urlset("sitemap-core.xml", static + extra)
+
+    # A SITEMAP IS A REQUEST TO INDEX, so it must agree with the robots tag on the page. Submitting
+    # a URL that answers `noindex` wastes crawl budget and sends a contradictory signal about a site
+    # whose entire distribution strategy is being readable by crawlers and answer engines.
+    indexable_caps = sorted(
+        (c for c in caps if not thin(c)),
+        key=lambda c: (-(c.get("tashan_score") if c.get("tashan_score") is not None else -1),
+                       -(c.get("npm_downloads") or 0),
+                       c["slug"]),
+    )
+    shards = []
+    for idx in range(0, len(indexable_caps), SITEMAP_SHARD):
+        part = indexable_caps[idx:idx + SITEMAP_SHARD]
+        fname = f"sitemap-capabilities-{idx // SITEMAP_SHARD + 1}.xml"
+        caps_x = "".join('  <url><loc>' + BASE + chrome.canon("/capability/" + c["slug"] + ".html")
+                         + '</loc>' + lastmod(c) + '<changefreq>weekly</changefreq></url>\n'
+                         for c in part)
+        _write_urlset(fname, caps_x)
+        shards.append(fname)
+
+    # Remove any old shard files if the corpus shrank.
+    for old in glob.glob(os.path.join(ROOT, "web", "sitemap-capabilities-*.xml")):
+        if os.path.basename(old) not in shards:
+            os.remove(old)
+
+    entries = "".join(
+        f"  <sitemap><loc>{BASE}/{fn}</loc>{gen_mod}</sitemap>\n"
+        for fn in (["sitemap-core.xml"] + shards)
+    )
+    idx_xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + entries + "</sitemapindex>\n")
+    open(os.path.join(ROOT, "web", "sitemap.xml"), "w").write(idx_xml)
 
 MD_SHARDS = 64
 MD_DIR = os.path.join(ROOT, "web", "data", "md")
@@ -1848,7 +1896,7 @@ def main():
         os.remove(os.path.join(OUT, f))
     if stale:
         print("removed %d orphaned/superseded page file(s)" % len(stale))
-    sitemap(caps)
+    sitemap(caps, gen)
     bake_hero(caps, d.get("total_capabilities") or len(caps), gen)
     bake_methodology(gen)
     bake_pricing()
@@ -1861,5 +1909,12 @@ if __name__ == "__main__":
     # check that never runs is not a check. tests/run.sh invokes this.
     if "--selftest" in sys.argv:
         _selfcheck(); _selfcheck_markdown(); _selfcheck_co_used()
+    elif "--sitemap-only" in sys.argv:
+        d = json.load(open(DATA))
+        caps = d["capabilities"]
+        for c in caps:
+            c.setdefault("slug", slugify(c["id"]))
+        sitemap(caps, d.get("generated_at", ""))
+        print("sitemap index updated for %d capabilities" % len(caps))
     else:
         main()

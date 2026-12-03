@@ -268,9 +268,9 @@ ok("llms.txt says what is FREE before what is paid", "free" in _llms.lower())
 # to be quoted by answer engines — that is their entire reason for existing, since our distribution
 # deficit is inbound citation and not page count. Publishing them and leaving them out of llms.txt
 # is building a shop and not putting it on the map.
-ok("llms.txt points at the ecosystem numbers", "/stats.html" in _llms,
+ok("llms.txt points at the ecosystem numbers", "/stats)" in _llms or "/stats.html" in _llms,
    "the page built to be cited is absent from the file crawlers are told to read")
-ok("llms.txt points at the dated record of what changed", "/changes.html" in _llms)
+ok("llms.txt points at the dated record of what changed", "/changes)" in _llms or "/changes.html" in _llms)
 ok("...and names the Atom feed beside it", "/changes.xml" in _llms)
 
 ok("llms.txt restates the firewall for machines",

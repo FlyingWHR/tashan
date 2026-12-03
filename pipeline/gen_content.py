@@ -39,25 +39,42 @@ except (OSError, ValueError):
     GEN_DATE = ""
 
 def head(a):
-    url = BASE + "/learn/" + a["slug"] + ".html"
-    if a.get("source"):
-        url = chrome.canon(url)
-    lds = [
-        # dateModified, because these articles are NOT static prose: each one is rebuilt from the
-        # export every run, and the ranked tables inside them change when the measurements change.
-        # An Article with no date is one an answer engine has to treat as undated, which is the
-        # opposite of the claim — that the list is current — that makes it worth citing at all.
-        # datePublished carries the same value deliberately: the article as published today IS
-        # today's data, and inventing an original authoring date would be a fact we do not have.
-        {"@context":"https://schema.org","@type":"Article","headline": a["title"],
-         "description": a["desc"], "inLanguage": a.get("lang","en"), "author":{"@type":"Organization","name":"tashan"},
-         "publisher":{"@type":"Organization","name":"tashan"}, "mainEntityOfPage": url,
-         "datePublished": a.get("date", GEN_DATE), "dateModified": a.get("date", GEN_DATE),
-         "isBasedOn": a.get("source", BASE + "/methodology.html")},
-        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-            {"@type":"ListItem","position":1,"name":"Learn","item": BASE + "/learn/"},
-            {"@type":"ListItem","position":2,"name": a["title"], "item": url}]},
-    ]
+    is_index = a["slug"] == "index"
+    url = BASE + chrome.canon("/learn/" + a["slug"] + ".html")
+    if is_index:
+        lds = [
+            {"@context":"https://schema.org","@type":"CollectionPage","name": a["title"],
+             "description": a["desc"], "inLanguage": a.get("lang","en"), "url": url,
+             "publisher":{"@type":"Organization","name":"tashan","url": BASE + "/"},
+             "dateModified": GEN_DATE},
+            {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+                {"@type":"ListItem","position":1,"name":"Home","item": BASE + "/"},
+                {"@type":"ListItem","position":2,"name":"Learn","item": url}]},
+        ]
+        if a.get("guides"):
+            lds.append({"@context":"https://schema.org","@type":"ItemList",
+                        "numberOfItems": len(a["guides"]),
+                        "itemListElement":[
+                            {"@type":"ListItem","position": i+1,
+                             "url": BASE + "/learn/" + g["slug"], "name": g["title"]}
+                            for i, g in enumerate(a["guides"])]})
+    else:
+        lds = [
+            # dateModified, because these articles are NOT static prose: each one is rebuilt from the
+            # export every run, and the ranked tables inside them change when the measurements change.
+            # An Article with no date is one an answer engine has to treat as undated, which is the
+            # opposite of the claim — that the list is current — that makes it worth citing at all.
+            # datePublished carries the same value deliberately: the article as published today IS
+            # today's data, and inventing an original authoring date would be a fact we do not have.
+            {"@context":"https://schema.org","@type":"Article","headline": a["title"],
+             "description": a["desc"], "inLanguage": a.get("lang","en"), "author":{"@type":"Organization","name":"tashan"},
+             "publisher":{"@type":"Organization","name":"tashan"}, "mainEntityOfPage": url,
+             "datePublished": a.get("date", GEN_DATE), "dateModified": a.get("date", GEN_DATE),
+             "isBasedOn": a.get("source", BASE + "/methodology")},
+            {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+                {"@type":"ListItem","position":1,"name":"Learn","item": BASE + "/learn/"},
+                {"@type":"ListItem","position":2,"name": a["title"], "item": url}]},
+        ]
     if a.get("faq"):
         lds.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
             {"@type":"Question","name": q, "acceptedAnswer":{"@type":"Answer","text": ans}} for q, ans in a["faq"]]})
@@ -82,12 +99,16 @@ def head(a):
                        "datePublished": GEN_DATE}}}
             for i, it in enumerate(a["itemlist"])]})
     ld = "\n".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + "</script>" for x in lds)
+    alt_md = ("" if is_index else
+              '<link rel="alternate" type="text/markdown" href="/learn/' + esc(a["slug"]) + '.md" title="Plain-markdown version">\n')
+    og_type = "website" if is_index else "article"
     return ("<!doctype html>\n<html lang=\"" + a.get("lang","en") + "\">\n<head>\n"
         '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         "<title>" + esc(a["title"]) + " · tashan</title>\n"
         '<meta name="description" content="' + esc(a["desc"]) + '">\n'
-        '<meta name="theme-color" content="#0b0b0a">\n<link rel="canonical" href="' + chrome.canon(url) + '">\n'
-        '<meta property="og:type" content="article">\n<meta property="og:title" content="' + esc(a["title"]) + '">\n'
+        '<meta name="theme-color" content="#0b0b0a">\n<link rel="canonical" href="' + url + '">\n'
+        + alt_md +
+        '<meta property="og:type" content="' + og_type + '">\n<meta property="og:title" content="' + esc(a["title"]) + '">\n'
         '<meta property="og:description" content="' + esc(a["desc"]) + '">\n<meta property="og:url" content="' + url + '">\n'
         '<meta property="og:image" content="https://tashan.sh/assets/og.png">\n'
         '<meta property="og:image:width" content="1200">\n'
@@ -411,7 +432,7 @@ def supply_chain_article(caps):
     return {
         "slug": "mcp-supply-chain-watch",
         "lang": "en",
-        "title": "MCP supply-chain watch: provenance & install scripts",
+        "title": "MCP supply-chain watch: provenance & scripts",
         "desc": (f"Nightly scan of {n_scan:,} MCP packages: {pct_no_prov:.1f}% lack CI provenance, "
                  f"{n_install:,} run install scripts, and {n_remote:,} fetch remote content."),
         "quick": (f"Across <b>{n_scan:,}</b> security-scanned MCP packages in tashan&rsquo;s nightly index, "
@@ -545,11 +566,215 @@ def tool_cost_article():
     }
 
 
+def claude_token_article():
+    """High-intent token-saving guide backed by the repo's reproducible JSON studies."""
+    with open(os.path.join(ROOT, "web/assets/mcp-prune-study.json")) as f:
+        prune = json.load(f)
+    with open(os.path.join(ROOT, "web/assets/mcp-agent-cost-study.json")) as f:
+        agent = json.load(f)
+    cases = {c["name"]: c for c in prune["cases"]}
+    ind20 = cases["tool-results-20-indented"]
+    min20 = cases["tool-results-20-minified"]
+    cap20 = cases["capabilities-20-indented"]
+    cap60 = cases["capabilities-60-minified"]
+    rows = "".join([
+        f'<tr><td>20 search results (indented)</td><td class="num">{ind20["original_tokens"]:,}</td>'
+        f'<td class="num">{ind20["prune_table"]["tokens"]:,}</td><td class="num">-{ind20["prune_table"]["reduction_pct"]:.1f}%</td></tr>',
+        f'<tr><td>20 search results (minified)</td><td class="num">{min20["original_tokens"]:,}</td>'
+        f'<td class="num">{min20["prune_table"]["tokens"]:,}</td><td class="num">-{min20["prune_table"]["reduction_pct"]:.1f}%</td></tr>',
+        f'<tr><td>20 full dossiers (indented, nulls)</td><td class="num">{cap20["original_tokens"]:,}</td>'
+        f'<td class="num">{cap20["prune"]["tokens"]:,}</td><td class="num">-{cap20["prune"]["reduction_pct"]:.1f}%</td></tr>',
+        f'<tr><td>60 full dossiers (minified, nulls)</td><td class="num">{cap60["original_tokens"]:,}</td>'
+        f'<td class="num">{cap60["prune"]["tokens"]:,}</td><td class="num">-{cap60["prune"]["reduction_pct"]:.1f}%</td></tr>',
+    ])
+    return {
+        "slug": "reduce-claude-code-mcp-token-usage",
+        "lang": "en",
+        "date": prune["observed_at"][:10],
+        "source": [BASE + "/assets/mcp-prune-study.json", BASE + "/assets/mcp-agent-cost-study.json"],
+        "title": "Cut MCP token usage in Claude Code and Cursor",
+        "desc": ("Cut MCP token bloat in Claude Code, Cursor and Codex: disable idle servers, "
+                 "compact JSON outputs locally with tashan guard, and track daily savings."),
+        "quick": ("MCP token waste comes from two places: <b>tool schemas</b> loaded upfront and <b>verbose JSON tool results</b> "
+                  "returned on every call. Defer or disable unused servers in your host, then wrap local stdio MCP servers with "
+                  "<code>npx tashan-cli guard --apply</code> to shrink JSON responses locally before they enter model context."),
+        "sections": [
+            {"q": "Where do MCP tokens actually go in a coding session?",
+             "body": "<p>Every connected MCP server adds tool definitions to your prompt, and every tool call writes its raw "
+                     "JSON payload back into conversation history where later turns re-read it.</p>"
+                     "<p>Host features like deferred tool search reduce schema overhead, but they do not shrink the megabytes of "
+                     "pretty-printed JSON, null fields and repeated keys returned by search, git, database or issue tools.</p>"},
+            {"q": "How much can local JSON compaction and pruning remove?",
+             "body": "<p>Measured locally in <code>o200k_base</code> across public repository JSON payloads "
+                     '(<a class="link" href="/assets/mcp-prune-study.json">raw JSON</a>):</p>'
+                     '<div class="board"><div class="board__scroll"><table class="board__t"><thead><tr>'
+                     '<th scope="col">Payload</th><th class="num" scope="col">Original</th>'
+                     '<th class="num" scope="col">Compacted</th><th class="num" scope="col">Saved</th>'
+                     '</tr></thead><tbody>' + rows + '</tbody></table></div></div>'
+                     '<p>In a metered 3-turn GPT-4.1 mini Git task, table compaction cut end-to-end API spend by '
+                     '23.6% with identical answers. See the <a class="link" href="/learn/reduce-mcp-tool-output-cost.html">full cost study</a>.</p>'},
+            {"q": "How do I wrap my local MCP servers in one command?",
+             "body": "<p>Preview which configs across Claude Code, Cursor, VS Code and Windsurf will be wrapped:</p>"
+                     '<pre class="snip"><code>npx tashan-cli guard</code></pre>'
+                     "<p>Apply the wrapper (saves automatic <code>*.tashan.bak</code> backups, reversible anytime):</p>"
+                     '<pre class="snip"><code>npx tashan-cli guard --apply\n'
+                     'npx tashan-cli daily</code></pre>'
+                     '<p>Undo everything with <code>npx tashan-cli guard --restore --apply</code>. '
+                     'Or test one JSON file locally first with <code>npx tashan-cli tokens results.json --prune --table</code>.</p>'},
+            {"q": "When does response compaction NOT help?",
+             "body": "<p>Single-record objects and already-minified non-tabular JSON without null fields save zero tokens. "
+                     "Free mode measures removable tokens on your real traffic first so you can verify break-even before subscribing.</p>"
+                     "<p>For oversized dumps that still flood context, add <code>--spill</code> to write large responses to a local "
+                     "temp file and pass a compact preview back to the agent.</p>"},
+        ],
+        "howto": [
+            "Disable MCP servers you rarely call in your host settings so their schemas stay out of context.",
+            "Run npx tashan-cli guard to preview which local stdio MCP servers can be wrapped.",
+            "Run npx tashan-cli guard --apply to enable local token measurement, pruning and free secret redaction.",
+            "Run npx tashan-cli daily after a work session to inspect o200k_base tokens removed per server.",
+        ],
+        "faq": [
+            ("Does tashan upload my tool outputs or prompts?",
+             "No. Wrapping, token counting, pruning, table encoding, spilling and secret redaction all run locally on your machine."),
+            ("Can I test savings before paying for Pro?",
+             "Yes. Free mode counts removable tokens in o200k_base and scrubs leaked secrets locally; Pro emits the compacted payload live."),
+            ("Is guard --apply reversible?",
+             "Yes. Every modified config file gets a *.tashan.bak backup, and npx tashan-cli guard --restore --apply reverts it."),
+        ],
+    }
+
+
+def secret_redaction_ci_article(caps):
+    """High-intent MCP security & hygiene guide backed by live scan counts and shipped 0.4.0 commands."""
+    m = supply_chain_watch(caps)
+    n_scan = len(m["scanned"])
+    n_install = len(m["install"])
+    pct_no_prov = (100.0 * len(m["no_prov"]) / n_scan) if n_scan else 0.0
+    return {
+        "slug": "stop-mcp-secret-leaks-and-audit-ci",
+        "lang": "en",
+        "title": "Stop MCP secret leaks and audit mcp.json in CI",
+        "desc": ("Scrub leaked API keys from MCP tool outputs locally for free (--redact) and audit "
+                 ".mcp.json, Cursor configs and Claude skills on every GitHub pull request."),
+        "quick": ("Guard local MCP traffic against accidental secret leaks and supply-chain risks in two free steps: "
+                  "run <code>npx tashan-cli guard --apply</code> to scrub high-confidence API keys and private keys locally "
+                  "(<code>--redact</code> is always free), and add <code>SerotoLabs/tashan@main</code> to GitHub Actions to audit "
+                  "<code>.mcp.json</code> and skills on every pull request."),
+        "sections": [
+            {"q": "Why do MCP servers leak secrets or pull in supply-chain risk?",
+             "body": "<p>Local MCP servers read files, environment dumps, logs and shell output, then return raw text straight "
+                     "into your LLM context window — where API tokens and private keys become part of provider logs.</p>"
+                     f"<p>On the install side, across {n_scan:,} scanned npm MCP packages in tashan&rsquo;s nightly index, "
+                     f"{pct_no_prov:.1f}% publish without CI provenance and {n_install:,} execute install-time scripts. "
+                     'See the <a class="link" href="/learn/mcp-supply-chain-watch.html">nightly census</a>.</p>'},
+            {"q": "How do I scrub secrets from MCP tool output locally?",
+             "body": "<p>Wrap your local stdio MCP servers with tashan&rsquo;s local proxy:</p>"
+                     '<pre class="snip"><code>npx tashan-cli guard --apply</code></pre>'
+                     "<p><code>guard</code> turns on <code>--redact</code> by default. Before tool output reaches your agent, "
+                     "high-confidence credentials (OpenAI, Anthropic, AWS, GitHub, Stripe, Slack keys and PEM private keys) are "
+                     "replaced locally with redacted placeholders. Secret redaction is always free.</p>"},
+            {"q": "How do I audit local configs and block risky PRs in GitHub Actions?",
+             "body": "<p>Audit Claude Code, Cursor, VS Code, Windsurf and Claude skills locally without uploading configs:</p>"
+                     '<pre class="snip"><code>npx tashan-cli doctor</code></pre>'
+                     "<p>Add five lines to a workflow to post a pull-request audit summary and optionally fail on alerts:</p>"
+                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@main\n'
+                     '  with:\n'
+                     '    fail-on: alert\n'
+                     '    comment: true</code></pre>'
+                     '<p>You can also <a class="link" href="/audit.html">paste a config in the browser</a> or read '
+                     '<a class="link" href="/start.html#ci">full CI setup options</a>.</p>'},
+            {"q": "What are the honest limits of these checks?",
+             "body": "<p>Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or "
+                     "PII. Always scope MCP file permissions tightly in addition to redacting output.</p>"
+                     "<p>OSV advisory checks match the server&rsquo;s own npm package at its current version, not transitive "
+                     "dependencies, and tashan does not execute servers or perform manual source audits.</p>"},
+        ],
+        "howto": [
+            "Run npx tashan-cli doctor locally to flag OSV advisories, deprecated servers and install scripts.",
+            "Run npx tashan-cli guard --apply to enable always-free local --redact secret scrubbing on stdio MCP servers.",
+            "Add SerotoLabs/tashan@main to GitHub Actions to audit .mcp.json, .cursor/mcp.json and .claude/skills in PRs.",
+            "Set fail-on: alert in CI if you want pull requests adding risky packages to block merge.",
+        ],
+        "faq": [
+            ("Is secret redaction (--redact) free?",
+             "Yes. Local secret redaction and all security checks (doctor, /audit, GitHub Action, OSV findings) are always free."),
+            ("Does tashan doctor or the GitHub Action upload my secrets?",
+             "No. Only package identifiers (such as npm package names) are looked up against the public index; env vars and secrets stay local."),
+            ("Which clients does guard --apply support?",
+             "Claude Code, Cursor, VS Code and Windsurf stdio MCP configurations, with automatic *.tashan.bak backups."),
+        ],
+    }
+
+
+def _html_to_md(fragment):
+    """Convert our small deterministic article HTML subset into clean plain markdown."""
+    s = fragment
+    # Fenced code blocks first
+    s = re.sub(
+        r'<pre[^>]*>\s*<code[^>]*>(.*?)</code>\s*</pre>',
+        lambda m: "\n\n```\n" + html.unescape(m.group(1)).strip("\n") + "\n```\n\n",
+        s, flags=re.S,
+    )
+    # Tables -> pipe markdown tables
+    def _tbl(m):
+        body = m.group(0)
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', body, flags=re.S)
+        out = []
+        for idx, r in enumerate(rows):
+            cells = re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, flags=re.S)
+            clean = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', c))).strip().replace('|', '\\|')
+                     for c in cells]
+            if not clean:
+                continue
+            out.append("| " + " | ".join(clean) + " |")
+            if idx == 0:
+                out.append("| " + " | ".join("---" for _ in clean) + " |")
+        return "\n\n" + "\n".join(out) + "\n\n" if out else ""
+    s = re.sub(r'<table[^>]*>.*?</table>', _tbl, s, flags=re.S)
+    # Inline links, code, bold, italic
+    s = re.sub(
+        r'<a\s+[^>]*href="([^"]+)"[^>]*>(.*?)</a>',
+        lambda m: f"[{re.sub(r'<[^>]+>', '', m.group(2))}]({BASE + chrome.canon(m.group(1)) if m.group(1).startswith('/') else m.group(1)})",
+        s, flags=re.S,
+    )
+    s = re.sub(r'<code>(.*?)</code>', lambda m: "`" + html.unescape(m.group(1)) + "`", s, flags=re.S)
+    s = re.sub(r'<b[^>]*>(.*?)</b>', r'**\1**', s, flags=re.S)
+    s = re.sub(r'<i[^>]*>(.*?)</i>', r'*\1*', s, flags=re.S)
+    s = re.sub(r'</p>\s*<p[^>]*>', '\n\n', s, flags=re.S)
+    s = re.sub(r'<p[^>]*>|</p>|<div[^>]*>|</div>', '\n\n', s, flags=re.S)
+    s = re.sub(r'<[^>]+>', '', s)
+    s = html.unescape(s)
+    s = re.sub(r'\n{3,}', '\n\n', s)
+    return s.strip()
+
+
+def article_md(a):
+    url = BASE + chrome.canon("/learn/" + a["slug"] + ".html")
+    lines = [
+        "# " + a["title"],
+        "",
+        "Canonical: " + url,
+        "Measured: " + a.get("date", GEN_DATE),
+        "Source: tashan (https://tashan.sh)",
+        "",
+        "> **Quick answer.** " + _html_to_md(a["quick"]),
+        "",
+    ]
+    for sec in a["sections"]:
+        lines += ["## " + sec["q"], "", _html_to_md(sec["body"]), ""]
+    if a.get("faq"):
+        lines += ["## FAQ", ""]
+        for q, ans in a["faq"]:
+            lines += ["### " + q, "", ans, ""]
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def build_articles(caps):
-    A = [tool_cost_article()]
+    A = [tool_cost_article(), claude_token_article()]
     scw = supply_chain_article(caps)
     if scw:
         A.append(scw)
+    A.append(secret_redaction_ci_article(caps))
     dep = deprecated_article(caps)
     if dep:
         A.append(dep)
@@ -596,7 +821,7 @@ def build_articles(caps):
         ],
         "faq": [("How do I install one of these?", "Open its page and copy the per-client snippet — Claude Code, Cursor, Claude Desktop, or Codex. Most are `claude mcp add <name> -- npx -y <pkg>`."),
                 ("Is this list sponsored?", "No. The order is computed from public signal — downloads, release cadence and repository health — and there is no paid placement in it.")],
-        "itemlist": [{"name": pretty(c["name"]), "url": BASE + "/capability/" + c["slug"] + ".html", "tashan_score": c["tashan_score"]}
+        "itemlist": [{"name": pretty(c["name"]), "url": BASE + "/capability/" + c["slug"], "tashan_score": c["tashan_score"]}
                      for c in [x for x in caps if x.get("tashan_score") is not None and x.get("kind") in ("npm", "pkg")][:12]],
     })
     # Keep the established URL for existing bookmarks.
@@ -671,18 +896,19 @@ def index_page(A):
                   '<h3 class="card__h">' + esc(a["title"]) + '</h3>'
                   '<p class="card__desc">' + esc(a["desc"][:120]) + '…</p></a>')
     body = ('<main class="wrap" id="main"><article class="prose"><h1>Learn</h1>'
-            '<p class="lede">Practical, evidence-backed guides to MCP servers and agent skills — where they live, '
-            'how to install them in every client, and which ones are actually worth it.</p>'
+            '<p class="lede">Evidence-backed guides to cutting MCP token waste, guarding configs against supply-chain '
+            'and secret-leak risks, and choosing maintained MCP servers and agent skills.</p>'
             '<div class="tashan_score mt-8">' + cards + '</div>'
             # The /learn/ index was the only one of the eight with no offer at all.
             + chrome.pro_panel(
                 "Every guide here, and every score they link to, is free and needs no "
-                "account. Pro is for after you have chosen: the whole series behind each "
-                "capability, and a named replacement when one you depend on is dying.",
+                "account. Pro is for after you have chosen: live JSON token compaction, "
+                "score history, and named replacements when a server is dying.",
                 "pro-learn-index")
             + '</article></main>')
-    a0 = {"slug": "index", "lang": "en", "title": "Learn — MCP & agent-skill guides",
-          "desc": "Evidence-backed guides to MCP servers and agent skills — where they're stored, how to install them, and which are worth it."}
+    a0 = {"slug": "index", "lang": "en", "title": "Learn — MCP token saving, security & guides",
+          "desc": "Evidence-backed guides to reducing MCP token usage, scrubbing leaked secrets, auditing mcp.json in CI, and choosing maintained MCP servers.",
+          "guides": A}
     return head(a0) + body + FOOT + '<script src="/js/terminal.js?v=' + AV + '" defer></script>\n<script src="/js/site.js?v=' + AV + '" defer></script>\n</body>\n</html>\n'
 
 def main():
@@ -691,8 +917,9 @@ def main():
     A = build_articles(caps)
     for a in A:
         open(os.path.join(OUT, a["slug"] + ".html"), "w").write(article_html(a))
+        open(os.path.join(OUT, a["slug"] + ".md"), "w").write(article_md(a))
     open(os.path.join(OUT, "index.html"), "w").write(index_page(A))
-    print("generated %d articles + index -> %s" % (len(A), OUT))
+    print("generated %d articles (+ .md twins) + index -> %s" % (len(A), OUT))
     for a in A: print("  /learn/%s.html  (%s)" % (a["slug"], a.get("lang")))
 
 if __name__ == "__main__":

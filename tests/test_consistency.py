@@ -217,7 +217,7 @@ if os.path.exists(llms):
     bad, ex = collections.Counter(), {}
     n = 0
     for label, slug, score in re.findall(
-            r"- \[([^\]]+)\]\([^)]*?/capability/([a-z0-9-]+)\.html\)\s*—\s*tashan score ([0-9.]+)", src):
+            r"- \[([^\]]+)\]\([^)]*?/capability/([a-z0-9-]+)(?:\.html)?\)\s*—\s*tashan score ([0-9.]+)", src):
         cid = slug_to_id.get(slug)
         if not cid:
             bad["dead link"] += 1

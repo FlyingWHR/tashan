@@ -123,8 +123,12 @@ if os.path.exists(os.path.join(WEB, "llms.txt")):
 
 print()
 print("# sitemap covers the generated tier")
-sm = read("sitemap.xml")
-for sub in ("category", "skills", "task"):
+_sm_raw = read("sitemap.xml")
+if "<sitemapindex" in _sm_raw:
+    sm = "\n".join(read(loc) for loc in re.findall(r"<loc>https://tashan\.sh/([^<]+)</loc>", _sm_raw))
+else:
+    sm = _sm_raw
+for sub in ("learn", "category", "skills", "task"):
     d = os.path.join(WEB, sub)
     if os.path.isdir(d):
         files = [f for f in os.listdir(d) if f.endswith(".html")]

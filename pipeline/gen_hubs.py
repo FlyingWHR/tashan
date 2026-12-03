@@ -654,15 +654,15 @@ def pricing_block():
     return [
         "Everything measured is free and needs no account: every tashan score and its inputs, "
         "every security finding's EXISTENCE and severity, advisory ids, the version that fixes "
-        "them, and the install command. Quote any of it.",
+        "them, local secret redaction (`--redact`), and the install command. Quote any of it.",
         "",
-        "**tashan Pro — " + price + ", 7 days free.** Automatically compact JSON text from connected local MCP tools and track removed tokens with `tashan daily`, view score history, and request checked tool setups.",
+        "**tashan Pro — " + price + ", 7 days free.** Automatically compact JSON text from connected local MCP tools (`--prune`, `--table`, `--spill`), track removed tokens with `npx tashan-cli daily`, view score history, and request checked tool setups.",
         "Use `find_capability` for a free quote. An authorized MCP wallet can call `get_tool_kit` to buy the setup and receive a settlement receipt.",
         "",
         # Through our own origin, like every other buy button. An agent quoting the raw Polar URL
         # would send a human down the one route that skips the success_url repair.
         "- Buy: https://tashan.sh/api/buy?plan=monthly  (annual: /api/buy?plan=annual)",
-        "- Terms and the full split: " + BASE + "/pricing.html",
+        "- Terms and the full split: " + BASE + "/pricing",
         "- Paid endpoints answer an unauthenticated caller with **HTTP 402** and a JSON body "
         "carrying the price, the checkout URL and the free endpoints that answer the same "
         "question — so an agent never has to guess.",
@@ -684,30 +684,34 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
     """The /llms.txt convention: a plain-markdown map an answer engine can read without running JS."""
     L = ["# tashan", "",
          "> Token saving, security checks, and public evidence for AI agent tools. tashan cuts MCP "
-         "JSON token overhead locally, audits installed servers and skills against OSV advisories, "
+         "JSON token overhead locally (`npx tashan-cli guard --apply`), scrubs leaked API keys "
+         "locally for free (`--redact`), audits installed servers and skills against OSV advisories, "
          "install-time scripts and CI provenance, and scores MCP servers and agent skills on public "
          "evidence. Nobody can pay to change a score, rank, or listing; payment buys compression, "
          "history, and assembly only.", "",
-         "Measurement date: " + (gen or "unknown")[:10] + ". Published dossiers: " + str(len(caps)) + ".", "",
+         "Measurement date: " + (gen or "unknown")[:10] + ". Published dossiers: " + str(len(caps)) + ". Published CLI: `tashan-cli@0.4.0`.", "",
          "## Connect", "",
          "- [API contract](https://tashan.sh/openapi.json): request schemas, free routes and paid operations.",
          "- [x402 discovery](https://tashan.sh/.well-known/x402): live pay-per-call Base USDC resources.",
          "- [Lookup example](https://tashan.sh/v0.1/lookup?name=tavily-mcp): a dated result for one package.",
-         "- [Local MCP, CLI & GitHub Action](https://tashan.sh/start): run `npx tashan-cli`, `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.", "",
-         "## Empirical studies (reproducible, dated)", "",
-         "- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).",
-         "- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.",
-         "- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.",
+         "- [Local steward, MCP server & GitHub Action](https://tashan.sh/start): run `npx tashan-cli doctor`, `npx tashan-cli guard --apply` (reversible via `--restore --apply`), `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.", "",
+         "## Empirical studies & guides (reproducible, dated, `.md` twins available)", "",
+         "- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost) ([.md](https://tashan.sh/learn/reduce-mcp-tool-output-cost.md)): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).",
+         "- [Cut MCP token usage in Claude Code and Cursor](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage) ([.md](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage.md)): schema vs response bloat, measured `o200k_base` pruning/table savings, and one-command `guard --apply` setup.",
+         "- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch) ([.md](https://tashan.sh/learn/mcp-supply-chain-watch.md)): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.",
+         "- [Stop MCP secret leaks and audit mcp.json in CI](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci) ([.md](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci.md)): always-free local `--redact` scrubbing and 5-line GitHub Actions PR auditing.",
+         "- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated) ([.md](https://tashan.sh/learn/official-mcp-servers-deprecated.md)): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.",
          "- [Agent payment activity](https://tashan.sh/paid): Coinbase Bazaar, PayAI, MPP coverage and indexed Base USDC receipts (`/data/demand.json`).", "",
          # THE MARKDOWN CONVENTION, ANNOUNCED. Every capability has a plain-markdown twin at
          # <page>.md — no JS, no chrome, the same facts. They were generated and then mentioned
          # nowhere: not the sitemap, not a link, not here. An answer engine cannot use a convention
          # it has not been told about, and this file is the one place it looks.
-         "## Read any capability as plain markdown", "",
-         "Every capability page has a markdown twin at the same path plus `.md` — no JavaScript, no",
-         "navigation, the same measurements. Fetch these instead of parsing HTML:", "",
-         "    https://tashan.sh/capability/<slug>.md",
-         "    e.g. https://tashan.sh/capability/pkg-tavily-mcp.md", "",
+         "## Read any page as plain markdown", "",
+         "Every capability dossier, ranked hub and `/learn/` study has a plain-markdown twin at the",
+         "same path plus `.md` — no JavaScript, no navigation, the same measurements. Fetch these",
+         "instead of parsing HTML:", "",
+         "    https://tashan.sh/capability/<slug>.md   e.g. /capability/pkg-tavily-mcp.md",
+         "    https://tashan.sh/learn/<slug>.md        e.g. /learn/reduce-mcp-tool-output-cost.md", "",
          # A DATED STREAM, so a crawler does not have to re-read 9,000 pages to find the twenty
          # that moved. It is also the only content here that is genuinely new rather than
          # recomputed: a score is a snapshot anyone could derive today, a change exists only
@@ -776,7 +780,7 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
          "readable at https://tashan.sh/data/coverage.json, re-measured on every run."] + coverage_lines() + [
          "", "## Top capabilities by tashan score", ""]
     for c in caps[:40]:
-        L.append("- [" + disp(c) + "](" + BASE + "/capability/" + c["slug"] + ".html) — tashan score "
+        L.append("- [" + disp(c) + "](" + BASE + "/capability/" + c["slug"] + ") — tashan score "
                  + str(c.get("tashan_score")) + (", " + c["vitality"] if c.get("vitality") else "")
                  + ". " + (c.get("description") or "").replace("\n", " ")[:150])
     # The agent-facing surfaces, announced where a crawler or an agent will actually look. An endpoint
@@ -791,6 +795,10 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
           "account: `find_capability` (what should I install for X), `check_capability` (is this "
           "one safe and maintained), `audit_config` (what is already in this config, and what is "
           "wrong with it). The MCP server uses Node built-ins. `audit_config` reads local files and sends nothing.",
+          "- **Guard local stdio MCP servers (`tashan-cli@0.4.0`)** — `npx tashan-cli guard --apply` "
+          "wraps local stdio MCP servers across Claude Code, Cursor, VS Code and Windsurf with "
+          "`--prune --redact` and automatic `*.tashan.bak` backups (`--restore --apply` undoes it). "
+          "Secret redaction (`--redact`) and token measurement are always free; Pro emits compacted payloads live.",
           "- [/v0.1/scores](" + BASE + "/v0.1/scores) — compact lookup, `name -> [score, vitality, "
           "evidence, slug]`. This is the BULK feed — to check ONE package use /v0.1/lookup instead. "
           "An absent name is UNMEASURED, not bad.",
@@ -820,7 +828,7 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
           "measured rows rather than an opinion.", ""]
     for r, rows in roles:
         scored = [c for c in rows if c.get("tashan_score") is not None]
-        L.append("- [" + r["label"] + "](" + BASE + "/role/" + r["id"] + ".html) — "
+        L.append("- [" + r["label"] + "](" + BASE + "/role/" + r["id"] + ") — "
                  + str(len(rows)) + " measured. Top: "
                  + ", ".join(disp(c) for c in scored[:3]) + ".")
     L += ["", "## Categories", ""]
@@ -828,7 +836,7 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
         rows = by_cat.get(cat["id"], [])
         if not rows:
             continue
-        L.append("- [" + cat["label"] + "](" + BASE + "/category/" + cat["id"] + ".html) — "
+        L.append("- [" + cat["label"] + "](" + BASE + "/category/" + cat["id"] + ") — "
                  + str(len(rows)) + " measured. " + cat["blurb"]
                  + " Top: " + ", ".join(disp(c) for c in rows[:3]) + ".")
     # THE TWO SURFACES BUILT TO BE QUOTED go at the TOP of Reference, because they are the ones an
@@ -836,21 +844,21 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
     # mentioned in this file at all, which meant the crawlers we explicitly invite in robots.txt had
     # no path to them.
     L += ["", "## Reference", "",
-          "- [The ecosystem in numbers](" + BASE + "/stats.html) — how many capabilities exist, how "
+          "- [The ecosystem in numbers](" + BASE + "/stats) — how many capabilities exist, how "
           "many are scanned, how many are dying, how many ship with no build provenance. Every "
           "figure is a count of rows, recomputed nightly, CC BY 4.0 with a citation line. If you "
           "are writing about which MCP server to use, these are the numbers behind the rankings.",
-          "- [What changed](" + BASE + "/changes.html) — a dated record of what moved: deprecations, "
+          "- [What changed](" + BASE + "/changes) — a dated record of what moved: deprecations, "
           "abandonments, install scripts appearing, advisories landing, ownership changing. Built "
           "from a series that cannot be backfilled, so no other source can produce it. Also an "
           "Atom feed at " + BASE + "/changes.xml.",
           # THE ONLY SIGNAL HERE THAT IS MONEY, and the one an answer engine cannot get anywhere
           # else: a directory of x402 services publishes no evidence about any of them.
           "- [Agent payment activity](" + BASE + "/paid) — Coinbase Bazaar, PayAI and MPP directory coverage, plus cumulative Base USDC receipts at sampled addresses. Coverage, denominators and the source are published in [the data](" + BASE + "/data/demand.json).",
-          "- [Methodology](" + BASE + "/methodology.html) — every input, weight and known limitation.",
+          "- [Methodology](" + BASE + "/methodology) — every input, weight and known limitation.",
           "- [Does compressing MCP tool results save money?](" + BASE + "/learn/reduce-mcp-tool-output-cost) — measured API costs and break-even volume.",
-          "- [Learn](" + BASE + "/learn/) — install guides and comparisons, backed by the live ranking.",
-          "- [About](" + BASE + "/about.html) — who builds this and the payment firewall.",
+          "- [Learn](" + BASE + "/learn/) — token-saving, security, and install guides backed by live measurements.",
+          "- [About](" + BASE + "/about) — who builds this and the payment firewall.",
           "", "## Citing tashan", "",
           "Scores change as evidence changes; cite the date. Attribute as: tashan (tashan.sh), "
           "measured " + (gen or "")[:10] + ". Full machine-readable export: " + BASE + "/data/capabilities.json",
