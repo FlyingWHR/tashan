@@ -23,18 +23,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 39 | 5 ★ | active |
 | 6 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 28 | 6 ★ | active |
 | 7 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 60 | 2k/wk | active |
-| 8 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 52 | 137 ★ | active |
+| 8 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
 | 9 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 43 | 660 ★ | active |
 | 10 | [Peepshow](https://tashan.sh/capability/plugin-t0mtaylor-peepshow-peepshow.html) | 39 | 65 ★ | stable |
-| 11 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 38 | 20 ★ | abandoned |
-| 12 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 38 | 58 ★ | active |
-| 13 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 37 | 9 ★ | active |
+| 11 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 38 | 58 ★ | active |
+| 12 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 37 | 9 ★ | active |
+| 13 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 37 | 20 ★ | abandoned |
 | 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
 | 15 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 73 | 7k/wk | active |
-| 16 | [Next AI Drawio](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 69 | 34k ★ | active |
+| 16 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 69 | 34k ★ | active |
 | 17 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 57 | 150 ★ | active |
 | 18 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
-| 19 | [Hyperframes · heygen-com](https://tashan.sh/capability/plugin-heygen-com-hyperframes-hyperframes.html) | 38 | 3 marketplaces | active |
+| 19 | [Hyperframes · heygen-com](https://tashan.sh/capability/plugin-heygen-com-hyperframes-hyperframes.html) | 37 | 3 marketplaces | active |
 | 20 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 31 | 11 ★ | active |
 | 21 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 61 | 464/wk | active |
 | 22 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 56 | 184/wk | active |
@@ -42,7 +42,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 44 | 197/wk | active |
 | 25 | [Chamade](https://tashan.sh/capability/pkg-chamade-mcp-server.html) | 41 | 116/wk | active |
 | 26 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 40 | 248/wk | active |
-| 27 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 40 | 165/wk | active |
+| 27 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 39 | 165/wk | active |
 | 28 | [Furlen](https://tashan.sh/capability/pkg-furlen-mcp.html) | 37 | 97/wk | active |
 | 29 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 65 | 1k/wk | active |
 | 30 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 54 | 305/wk | active |
@@ -52,12 +52,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 53 | 197/wk | active |
 | 35 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 51 | 555/wk | active |
 | 36 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 49 | 253/wk | active |
-| 37 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 45 | 307/wk | active |
+| 37 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 44 | 307/wk | active |
 | 38 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 44 | 164/wk | active |
 | 39 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
-| 40 | [Media Gen](https://tashan.sh/capability/pkg-media-gen-mcp-server.html) | 43 | 141/wk | active |
+| 40 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 42 | 221/wk | active |
 
-Showing the top 40 of 187. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 190. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

@@ -14,30 +14,30 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
 | 2 | [Excalidraw Skill](https://tashan.sh/capability/plugin-edwingao28-excalidraw-toolkit-excalidraw-skill.html) | 42 | 182 ★ | stable |
 | 3 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 78 | 10k/wk | active |
-| 4 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 71 | 51k ★ | active |
-| 5 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 64 | 2k ★ | active |
-| 6 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 55 | 914/wk | active |
-| 7 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 49 | 53 ★ | active |
+| 4 | [Drawio](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 72 | 5k/wk | active |
+| 5 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 71 | 51k ★ | active |
+| 6 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 64 | 2k ★ | active |
+| 7 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 48 | 53 ★ | active |
 | 8 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 47 | 315/wk | active |
-| 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 46 | 28 ★ | active |
+| 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
 | 10 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
 | 11 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
 | 12 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
 | 13 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 40 | 15 ★ | active |
 | 14 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
-| 15 | [Perception First Design](https://tashan.sh/capability/plugin-skovalik-perception-first-design-perception-first-design.html) | 34 | 80 ★ | active |
-| 16 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 34 | 4 ★ | active |
+| 15 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 34 | 4 ★ | active |
+| 16 | [Perception First Design](https://tashan.sh/capability/plugin-skovalik-perception-first-design-perception-first-design.html) | 33 | 80 ★ | active |
 | 17 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 33 | 52 ★ | active |
 | 18 | [Paper Desktop](https://tashan.sh/capability/plugin-paper-design-agent-plugins-paper-desktop.html) | 33 | 11 ★ | active |
 | 19 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 32 | 10 ★ | active |
 | 20 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
-| 21 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
+| 21 | [Frontend Design · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 22 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
-| 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 40 | 9 ★ | active |
+| 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 24 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 39 | 43/wk | active |
 | 25 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 38 | 1 ★ | active |
 | 26 | [Pluginos Figma Operations Platform](https://tashan.sh/capability/plugin-lsdimi-pluginos-pluginos-figma-operations-platform.html) | 36 | 2 ★ | active |
-| 27 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 7 repos | active |
+| 27 | [Frontend Design](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 10 repos | active |
 | 28 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 48 | 84 ★ | active |
 | 29 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 89 | 77k/wk | active |
 | 30 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Figma Edit](https://tashan.sh/capability/pkg-figma-edit-mcp.html) | 42 | 197/wk | active |
 | 35 | [Agentic Design System](https://tashan.sh/capability/pkg-ads-mcp.html) | 41 | 277/wk | active |
 | 36 | [UI Design To Code](https://tashan.sh/capability/pkg-ui-design-to-code-mcp.html) | 37 | 93/wk | active |
-| 37 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 61 | 829/wk | active |
+| 37 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 61 | 779/wk | active |
 | 38 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 53 | 362/wk | active |
 | 39 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 43 | 391/wk | stable |
 | 40 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 43 | 113/wk | active |
 
-Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
+Showing the top 40 of 101. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
 
 ## What these numbers are not
 

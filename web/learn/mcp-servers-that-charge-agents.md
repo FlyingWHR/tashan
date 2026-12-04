@@ -1,30 +1,30 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-03
+Measured: 2026-12-04
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **222** of the **12,991** capabilities tashan tracks mention **x402** in their own npm description, and **263** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **228** of the **12,990** capabilities tashan tracks mention **x402** in their own npm description, and **267** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
 | package | weekly | what it says | evidence |
 | --- | --- | --- | --- |
+| shinjuku-shield | 10,217 | Private x402 payments on Solana: shield, pay, and unshield USDC with optional spending lim | measured |
 | shinjuku-shielded | 3,433 | Private x402 payments on Solana: shield, pay, and unshield USDC under caps you set. | measured |
 | run402-mcp | 3,068 | x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, funct | measured |
-| @paystage/preflight | 2,868 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
-| agentcash | 1,864 | Generic MCP server for calling x402-protected APIs with automatic payment handling | measured |
+| @paystage/preflight | 2,923 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
+| @paywithtender/mcp | 2,088 | Let AI agents pay x402 APIs with any token on Robinhood Chain. Merchants get exact USDG. | measured |
+| agentcash | 1,922 | Generic MCP server for calling x402-protected APIs with automatic payment handling | measured |
 | asrai-mcp | 1,230 | Crypto signals, screeners, TA, sentiment & AI insights for 5,000 coins. Pay per call via x | measured |
 | x402-domain-trust-mcp | 1,135 | Verify domain trust, DNS posture, and HTTP redirect chains with x402 USDC micropayments. | measured |
-| presign-guard-wallet-mcp | 1,117 | Agent wallet with limits: pays x402/MPP on Base, Tempo, XRP Ledger and Algorand; phone app | measured |
+| presign-guard-wallet-mcp | 1,117 | Agent wallet with limits: pays x402/MPP on Base, Solana, Tempo, XRPL and Algorand; phone a | measured |
+| @grindfree/agent-security-mcp | 983 | Agent security + crypto wallet screening, pay-per-call x402: injection, shell/SQL, OFAC, w | measured |
 | onchain-signals-mcp | 982 | Pay-per-call Polymarket intelligence for AI agents: MCP server + x402 (USDC) API | measured |
-| @agent402-dev/pay-mcp | 918 | Pay x402 APIs (USDC, PREQ) and run Agent402 Bond deals from your own wallet. Refuses by de | measured |
+| @agent402-dev/pay-mcp | 918 | Pay x402 APIs in USDC from your own wallet on Solana or Base, within limits you set. | measured |
 | nirium-mcp | 837 | Verifiable receipts for AI agent payments on Stellar: anchor, verify, x402 paid endpoints | measured |
-| @adrien1212balitrand/auros-mcp | 793 | AUROS Protocol — RWA storefronts + market-watch + unfused desk. Prepaid or x402. Indicativ | measured |
 | cbp-guard | 779 | Check an x402 payTo for scam/phishing and address-poisoning lookalikes before paying. $0.0 | measured |
 | minia2a-mcp | 759 | minia2a.uk — x402 pay-per-call APIs for AI agents, USDC on Base, 5 free trials per wallet. | measured |
-| ephemeral-cloud-mcp | 745 | Temporary webhooks, URL watches and delayed callbacks for AI agents. Pay per use in USDC ( | measured |
-| genesis402-mcp | 721 | Counterparty checks, sanctions screening, company lookup and 360 pay-per-call APIs over x4 | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

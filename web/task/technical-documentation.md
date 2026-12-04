@@ -28,18 +28,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Html Skills](https://tashan.sh/capability/plugin-f-labs-io-agent-html-skills-html-skills.html) | 33 | 40 ★ | active |
 | 16 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 32 | 3 ★ | active |
 | 17 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
-| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 87 | 97k/wk | active |
-| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 79 | 2.7m/wk | active |
+| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 86 | 97k/wk | active |
+| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 80 | 2.9m/wk | active |
 | 20 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 77 | 164k/wk | active |
 | 21 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
 | 22 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 71 | 11k/wk | active |
-| 23 | [Integration Guide](https://tashan.sh/capability/pkg-tosspayments-integration-guide-mcp.html) | 59 | 437/wk | active |
+| 23 | [Integration Guide](https://tashan.sh/capability/pkg-tosspayments-integration-guide-mcp.html) | 58 | 437/wk | active |
 | 24 | [Sap API Style](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-api-style.html) | 42 | 1 marketplaces | — |
 | 25 | [Docs Index Keeper](https://tashan.sh/capability/plugin-oleg-koval-docs-index-keeper-docs-index-keeper.html) | 38 | 3 ★ | active |
-| 26 | [Living Manual](https://tashan.sh/capability/plugin-dougstanford-living-manual-living-manual.html) | 37 | 2 ★ | active |
+| 26 | [Living Manual](https://tashan.sh/capability/plugin-dougstanford-living-manual-living-manual.html) | 36 | 2 ★ | active |
 | 27 | [Mintlify · mintlify](https://tashan.sh/capability/plugin-mintlify-mintlify-claude-plugin-mintlify.html) | 38 | 5 ★ | active |
 | 28 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 31 | 11 ★ | active |
-| 29 | [Doccupine](https://tashan.sh/capability/pkg-doccupine.html) | 49 | 323/wk | active |
+| 29 | [Doccupine](https://tashan.sh/capability/pkg-doccupine.html) | 48 | 323/wk | active |
 | 30 | [Wso2 Docs](https://tashan.sh/capability/pkg-wso2-docs-mcp-server.html) | 44 | 362/wk | active |
 | 31 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
 | 32 | [Sourcey](https://tashan.sh/capability/pkg-sourcey.html) | 69 | 2k/wk | active |

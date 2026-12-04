@@ -12,11 +12,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 44 | 92/wk | active |
-| 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 42 | 13 ★ | active |
-| 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 40 | 6 ★ | active |
+| 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
+| 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
 | 4 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 37 | 3 ★ | active |
 | 5 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 69 | 54k ★ | active |
-| 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 2k/wk | active |
+| 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 7 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 63 | 868/wk | active |
 | 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 49 | 18 ★ | active |
 | 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 47 | 256/wk | active |

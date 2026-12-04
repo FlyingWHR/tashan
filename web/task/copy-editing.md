@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 63 | 4k ★ | active |
 | 2 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
 | 3 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 41 | 169 ★ | active |
-| 4 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 38 | 123 ★ | active |
+| 4 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 37 | 123 ★ | active |
 | 5 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 41 | 4 ★ | active |
 | 6 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 36 | 26 ★ | abandoned |
 | 7 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 31 | 8 ★ | active |
@@ -30,9 +30,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Langapi](https://tashan.sh/capability/pkg-langapi-mcp-server.html) | 40 | 39/wk | active |
 | 18 | [Getlinnk](https://tashan.sh/capability/pkg-getlinnk-mcp-server.html) | 40 | 30/wk | active |
 | 19 | [L10n.dev - AI Localization Agent](https://tashan.sh/capability/pkg-ai-l10n-mcp.html) | 38 | 70/wk | active |
-| 20 | [I18n Codelens](https://tashan.sh/capability/pkg-i18n-codelens-mcp.html) | 38 | 43/wk | active |
-| 21 | [Claude Translate](https://tashan.sh/capability/pkg-claude-translate.html) | 37 | 45/wk | active |
-| 22 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 47 | 190/wk | active |
+| 20 | [Claude Translate](https://tashan.sh/capability/pkg-claude-translate.html) | 37 | 45/wk | active |
+| 21 | [I18n Codelens](https://tashan.sh/capability/pkg-i18n-codelens-mcp.html) | 37 | 43/wk | active |
+| 22 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 46 | 190/wk | active |
 
 ## What these numbers are not
 

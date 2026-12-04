@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 41 | 9 ★ | active |
 | 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 60 | 498 ★ | active |
 | 5 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 57 | 228 ★ | active |
-| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 56 | 151 ★ | active |
+| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 55 | 151 ★ | active |
 | 7 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 52 | 212 ★ | active |
 | 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 50 | 23 ★ | active |
 | 9 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 50 | 34 ★ | active |
 | 10 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 49 | 32 ★ | active |
 | 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 47 | 100 ★ | active |
-| 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 39 | 1 ★ | active |
+| 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |
 | 13 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 37 | 4 ★ | active |
 | 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 65 | 6k ★ | active |
 | 15 | [AWS Data Analytics](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-data-analytics.html) | 48 | 3 marketplaces | — |
@@ -37,14 +37,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Atlan](https://tashan.sh/capability/plugin-atlanhq-agent-toolkit-atlan.html) | 48 | 32 ★ | active |
 | 25 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 48 | 25 ★ | active |
 | 26 | [Bigtable](https://tashan.sh/capability/plugin-googlecloudplatform-cloud-bigtable-ecosystem-bigtable.html) | 44 | 20 ★ | active |
-| 27 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 42 | 12 ★ | active |
+| 27 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 41 | 12 ★ | active |
 | 28 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 39 | 6 ★ | active |
 | 29 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 35 | 3 ★ | active |
-| 30 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 70 | 2k/wk | active |
-| 31 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 55 | 436/wk | active |
-| 32 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 54 | 138/wk | active |
-| 33 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 52 | 36 ★ | active |
-| 34 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
+| 30 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 78 | 4k/wk | active |
+| 31 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 2k/wk | active |
+| 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 55 | 436/wk | active |
+| 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 54 | 138/wk | active |
+| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 52 | 36 ★ | active |
+| 35 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
 
 ## What these numbers are not
 

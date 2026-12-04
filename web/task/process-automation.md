@@ -15,8 +15,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 50 | 80 ★ | active |
 | 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
 | 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
-| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 996k/wk | active |
-| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 78 | 54k/wk | active |
+| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 87 | 1.2m/wk | active |
+| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 54k/wk | active |
 | 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
 | 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 71 | 5k/wk | active |
 | 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 67 | 3k ★ | active |
@@ -25,9 +25,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 49 | 49 ★ | active |
 | 13 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 44 | 20 ★ | active |
 | 14 | [Android Remote Control](https://tashan.sh/capability/plugin-danielealbano-android-remote-control-mcp-android-remote-control.html) | 44 | 171 ★ | active |
-| 15 | [Join Meeting](https://tashan.sh/capability/plugin-pattern-ai-labs-agentcall-join-meeting.html) | 43 | 127 ★ | active |
-| 16 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 41 | 7 ★ | active |
-| 17 | [Open Compute](https://tashan.sh/capability/pkg-open-compute-mcp.html) | 41 | 111/wk | active |
+| 15 | [Join Meeting](https://tashan.sh/capability/plugin-pattern-ai-labs-agentcall-join-meeting.html) | 42 | 127 ★ | active |
+| 16 | [Open Compute](https://tashan.sh/capability/pkg-open-compute-mcp.html) | 41 | 111/wk | active |
+| 17 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 40 | 7 ★ | active |
 | 18 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 40 | 12 ★ | active |
 | 19 | [Conductor](https://tashan.sh/capability/plugin-conductor-oss-conductor-skills-conductor.html) | 39 | 14 ★ | active |
 | 20 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | active |
@@ -36,8 +36,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 34 | 5 ★ | active |
 | 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 85 | 249k/wk | active |
-| 26 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 7k/wk | active |
-| 27 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 68 | 5k/wk | active |
+| 26 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 75 | 17k/wk | active |
+| 27 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 7k/wk | active |
 | 28 | [Openowl](https://tashan.sh/capability/pkg-openowl.html) | 51 | 2k/wk | active |
 | 29 | [Sap Btp Cias](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cias.html) | 42 | 1 marketplaces | — |
 | 30 | [Sap Btp Integration Suite](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-integration-suite.html) | 42 | 1 marketplaces | — |

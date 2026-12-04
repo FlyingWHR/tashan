@@ -11,10 +11,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 36 | 143 ★ | active |
+| 1 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 35 | 143 ★ | active |
 | 2 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 57 | 916/wk | active |
 | 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 53 | 284 ★ | active |
-| 4 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 51 | 78 ★ | active |
+| 4 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 50 | 78 ★ | active |
 | 5 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 45 | 197/wk | active |
 | 7 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 43 | 4 ★ | active |
@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 44 | 243/wk | active |
 | 17 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 42 | 127/wk | active |
 | 18 | [Plos](https://tashan.sh/capability/pkg-plos-mcp.html) | 41 | 104/wk | active |
-| 19 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 41 | 99/wk | active |
+| 19 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 40 | 99/wk | active |
 
 ## What these numbers are not
 

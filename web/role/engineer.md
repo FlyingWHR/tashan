@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Code review** — [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) · tashan score 68
 - **Test automation** — [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) · tashan score 80
 - **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 87
-- **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 86
+- **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 85
 
 ## Ranked
 
@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 895k/wk | active |
 | 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 87 | 46k/wk | active |
-| 3 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 86 | 168k/wk | active |
+| 3 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 85 | 168k/wk | active |
 | 4 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 82 | 1.7m/wk | active |
 | 5 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 80 | 11k/wk | active |
 | 6 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
@@ -40,9 +40,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 49 | 143 ★ | active |
 | 19 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 48 | 18 ★ | active |
 | 20 | [Weavatrix](https://tashan.sh/capability/pkg-weavatrix.html) | 48 | 358/wk | active |
-| 21 | [Roundtable](https://tashan.sh/capability/plugin-wan-huiyan-agent-review-panel-roundtable.html) | 47 | 30 ★ | active |
-| 22 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 47 | 18 ★ | active |
-| 23 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 46 | 18 ★ | active |
+| 21 | [Roundtable](https://tashan.sh/capability/plugin-wan-huiyan-agent-review-panel-roundtable.html) | 46 | 30 ★ | active |
+| 22 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 46 | 18 ★ | active |
+| 23 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 46 | 18 ★ | active |
 | 24 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 45 | 23 ★ | active |
 | 25 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
 | 26 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 44 | 177/wk | active |
@@ -52,16 +52,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
 | 31 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 42 | 12 ★ | active |
 | 32 | [Excalidraw Skill](https://tashan.sh/capability/plugin-edwingao28-excalidraw-toolkit-excalidraw-skill.html) | 42 | 182 ★ | stable |
-| 33 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 42 | 13 ★ | active |
-| 34 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 41 | 9 ★ | active |
-| 35 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 41 | 13 ★ | active |
-| 36 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 41 | 10 ★ | active |
+| 33 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 41 | 9 ★ | active |
+| 34 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 41 | 13 ★ | active |
+| 35 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 41 | 10 ★ | active |
+| 36 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
 | 37 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 40 | 32 ★ | active |
 | 38 | [Archy](https://tashan.sh/capability/plugin-hslee16-archy-archy.html) | 40 | 6 ★ | active |
-| 39 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 40 | 6 ★ | active |
-| 40 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
+| 39 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
+| 40 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 39 | 5 ★ | active |
 
-Showing the top 40 of 1,033. The full ranked shelf is at https://tashan.sh/role/engineer.html.
+Showing the top 40 of 1,039. The full ranked shelf is at https://tashan.sh/role/engineer.html.
 
 ## What these numbers are not
 

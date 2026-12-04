@@ -20,11 +20,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 8 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 52 | 68 ★ | active |
 | 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 49 | 104 ★ | active |
-| 10 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 758/wk | abandoned |
+| 10 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 47 | 758/wk | abandoned |
 | 11 | [Pixeltable](https://tashan.sh/capability/plugin-pixeltable-pixeltable-skill-pixeltable.html) | 42 | 5 ★ | active |
 | 12 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 38 | 20 ★ | active |
-| 13 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 38 | 20 ★ | abandoned |
-| 14 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 37 | 3 ★ | abandoned |
+| 13 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 37 | 3 ★ | abandoned |
+| 14 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 37 | 20 ★ | abandoned |
 | 15 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 36 | 51 ★ | active |
 | 16 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 34 | 25 ★ | abandoned |
 | 17 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 77 | 11k/wk | active |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Scrivener](https://tashan.sh/capability/pkg-scrivener-mcp.html) | 41 | 141/wk | active |
 | 36 | [Memory Graph](https://tashan.sh/capability/pkg-mcp-memory-graph.html) | 40 | 141/wk | active |
 | 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 77 | 97k/wk | active |
-| 38 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 69 | 1k/wk | active |
+| 38 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 68 | 991/wk | active |
 | 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 60 | 1k/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 2k/wk | active |
 
-Showing the top 40 of 111. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 113. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

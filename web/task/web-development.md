@@ -35,14 +35,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Agentic Commerce](https://tashan.sh/capability/plugin-orcaqubits-agentic-commerce-claude-plugins-agentic-commerce.html) | 33 | 35 ★ | abandoned |
 | 23 | [Brilliant Directories · brilliantdirectories](https://tashan.sh/capability/plugin-brilliantdirectories-brilliant-directories-mcp-brilliant-directories.html) | 33 | 17 ★ | active |
 | 24 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 32 | 10 ★ | active |
-| 25 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 74 | 4k/wk | active |
+| 25 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 73 | 4k/wk | active |
 | 26 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 72 | 5k/wk | active |
-| 27 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 60 | 476 ★ | active |
-| 28 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 58 | 476 ★ | active |
-| 29 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 56 | 153 ★ | active |
-| 30 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 54 | 725/wk | active |
-| 31 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 52 | 396/wk | active |
-| 32 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
+| 27 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 64 | 3k/wk | active |
+| 28 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 60 | 476 ★ | active |
+| 29 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 58 | 476 ★ | active |
+| 30 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 55 | 153 ★ | active |
+| 31 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 51 | 396/wk | active |
+| 32 | [Frontend Design · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 33 | [Laravel Boost](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-laravel-boost.html) | 46 | 2 marketplaces | — |
 | 34 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
 | 35 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5 CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5-cli.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 111. The full ranked shelf is at https://tashan.sh/task/web-development.html.
+Showing the top 40 of 114. The full ranked shelf is at https://tashan.sh/task/web-development.html.
 
 ## What these numbers are not
 

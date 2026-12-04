@@ -16,8 +16,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Nah](https://tashan.sh/capability/plugin-manuelschipper-nah-nah.html) | 55 | 457 ★ | active |
 | 4 | [Claude Pulse](https://tashan.sh/capability/plugin-noobygains-claude-pulse-claude-pulse.html) | 51 | 388 ★ | stable |
 | 5 | [Claudish](https://tashan.sh/capability/pkg-claudish.html) | 50 | 267/wk | active |
-| 6 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 46 | 191 ★ | active |
-| 7 | [Pith](https://tashan.sh/capability/plugin-abhisekjha-pith-pith.html) | 46 | 97 ★ | stable |
+| 6 | [Pith](https://tashan.sh/capability/plugin-abhisekjha-pith-pith.html) | 46 | 97 ★ | stable |
+| 7 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 45 | 191 ★ | active |
 | 8 | [Cursor Delegate](https://tashan.sh/capability/pkg-cursor-delegate-mcp.html) | 45 | 157/wk | active |
 | 9 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 44 | 19 ★ | active |
 | 10 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
@@ -25,21 +25,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Budgetclaw](https://tashan.sh/capability/plugin-roninforge-budgetclaw-budgetclaw.html) | 40 | 8 ★ | active |
 | 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 38 | 163 ★ | active |
 | 14 | [Agented](https://tashan.sh/capability/plugin-frane-agented-agented.html) | 37 | 5 ★ | active |
-| 15 | [Mr Meeseeks](https://tashan.sh/capability/plugin-thephw-claude-meseeks-mr-meeseeks.html) | 36 | 79 ★ | active |
+| 15 | [Mr Meeseeks](https://tashan.sh/capability/plugin-thephw-claude-meseeks-mr-meeseeks.html) | 35 | 79 ★ | active |
 | 16 | [Cc Suite](https://tashan.sh/capability/plugin-xiaolai-cc-suite-cc-suite.html) | 34 | 29 ★ | active |
 | 17 | [Proxy](https://tashan.sh/capability/pkg-mcp-proxy.html) | 79 | 898k/wk | active |
-| 18 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 79 | 138k/wk | active |
+| 18 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 78 | 138k/wk | active |
 | 19 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 76 | 488k/wk | active |
 | 20 | [Pi MCP Adapter](https://tashan.sh/capability/pkg-pi-mcp-adapter.html) | 73 | 483k/wk | active |
-| 21 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 73 | 5k/wk | active |
-| 22 | [Remote](https://tashan.sh/capability/pkg-mcp-remote.html) | 72 | 720k/wk | active |
+| 21 | [Remote](https://tashan.sh/capability/pkg-mcp-remote.html) | 72 | 720k/wk | active |
+| 22 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 72 | 5k/wk | active |
 | 23 | [Codeam CLI](https://tashan.sh/capability/pkg-codeam-cli.html) | 68 | 2k/wk | active |
-| 24 | [Token Optimizer](https://tashan.sh/capability/plugin-alexgreensh-token-optimizer-token-optimizer.html) | 62 | 2k ★ | active |
-| 25 | [Privateer Agent](https://tashan.sh/capability/pkg-privateer-agent.html) | 62 | 325/wk | active |
+| 24 | [Privateer Agent](https://tashan.sh/capability/pkg-privateer-agent.html) | 62 | 325/wk | active |
+| 25 | [Token Optimizer](https://tashan.sh/capability/plugin-alexgreensh-token-optimizer-token-optimizer.html) | 61 | 2k ★ | active |
 | 26 | [Skillfish](https://tashan.sh/capability/pkg-skillfish.html) | 58 | 7k/wk | active |
 | 27 | [Agentsmesh](https://tashan.sh/capability/pkg-agentsmesh.html) | 54 | 731/wk | active |
-| 28 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 52 | 68 ★ | active |
-| 29 | [Wozcode](https://tashan.sh/capability/plugin-withwoz-wozcode-plugin-wozcode.html) | 52 | 196 ★ | active |
+| 28 | [Wozcode](https://tashan.sh/capability/plugin-withwoz-wozcode-plugin-wozcode.html) | 52 | 196 ★ | active |
+| 29 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 51 | 68 ★ | active |
 | 30 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 50 | 44 ★ | active |
 | 31 | [Nlpm](https://tashan.sh/capability/plugin-xiaolai-nlpm-for-claude-nlpm.html) | 50 | 95 ★ | active |
 | 32 | [Agent Session Resume](https://tashan.sh/capability/plugin-hacktivist123-agent-session-resume-agent-session-resume.html) | 50 | 235 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Superpowers Optimized](https://tashan.sh/capability/plugin-repozy-superpowers-optimized-superpowers-optimized.html) | 47 | 128 ★ | stable |
 | 40 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 46 | 117 ★ | active |
 
-Showing the top 40 of 126. The full ranked shelf is at https://tashan.sh/task/agent-configuration.html.
+Showing the top 40 of 127. The full ranked shelf is at https://tashan.sh/task/agent-configuration.html.
 
 ## What these numbers are not
 

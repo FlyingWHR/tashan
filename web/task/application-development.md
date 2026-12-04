@@ -32,19 +32,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 71 | 90k ★ | active |
 | 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 67 | 2k ★ | active |
 | 21 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 65 | 3k ★ | active |
-| 22 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 65 | 87k/wk | active |
+| 22 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 64 | 87k/wk | active |
 | 23 | [Yaver](https://tashan.sh/capability/pkg-yaver-cli.html) | 64 | 2k/wk | active |
 | 24 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 62 | 3k ★ | active |
 | 25 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 59 | 1k ★ | active |
 | 26 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 56 | 157 ★ | active |
-| 27 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 56 | 485 ★ | active |
+| 27 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 55 | 485 ★ | active |
 | 28 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 54 | 100 ★ | active |
 | 29 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 52 | 40 ★ | active |
-| 30 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 52 | 45 ★ | active |
-| 31 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
-| 32 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 52 | 442/wk | active |
-| 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 51 | 26 ★ | active |
-| 34 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 51 | 43 ★ | active |
+| 30 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
+| 31 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 52 | 442/wk | active |
+| 32 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 51 | 45 ★ | active |
+| 33 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 51 | 43 ★ | active |
+| 34 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 50 | 26 ★ | active |
 | 35 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 50 | 34 ★ | active |
 | 36 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 49 | 22 ★ | active |
 | 37 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 49 | 24 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 48 | 33 ★ | active |
 | 40 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 
-Showing the top 40 of 272. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 273. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

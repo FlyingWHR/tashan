@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 28 | 7 ★ | active |
 | 3 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 69 | 5k ★ | active |
 | 4 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 57 | 916/wk | active |
-| 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 51 | 78 ★ | active |
+| 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 50 | 78 ★ | active |
 | 6 | [Phd Deepread](https://tashan.sh/capability/plugin-heleninsights-dot-phd-deepread-workflow-phd-deepread.html) | 35 | 56 ★ | active |
 | 7 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 35 | 5 ★ | active |
 | 8 | [Research · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-research.html) | not scored | 12 repos | active |
@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 42 | 334/wk | active |
 | 13 | [Openalex Research](https://tashan.sh/capability/pkg-openalex-research-mcp.html) | 38 | 224/wk | active |
 | 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
-| 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 46 | 251/wk | active |
+| 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 45 | 251/wk | active |
 | 16 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 44 | 1 marketplaces | active |
 | 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 44 | 146/wk | active |
 

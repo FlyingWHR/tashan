@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) | 68 | 8k/wk | active |
 | 2 | [Weavatrix](https://tashan.sh/capability/pkg-weavatrix.html) | 48 | 358/wk | active |
-| 3 | [Roundtable](https://tashan.sh/capability/plugin-wan-huiyan-agent-review-panel-roundtable.html) | 47 | 30 ★ | active |
+| 3 | [Roundtable](https://tashan.sh/capability/plugin-wan-huiyan-agent-review-panel-roundtable.html) | 46 | 30 ★ | active |
 | 4 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 45 | 23 ★ | active |
 | 5 | [Archy](https://tashan.sh/capability/plugin-hslee16-archy-archy.html) | 40 | 6 ★ | active |
 | 6 | [Temper](https://tashan.sh/capability/plugin-galando-temper-temper.html) | 37 | 13 ★ | active |
@@ -24,35 +24,35 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 60 | 2k ★ | active |
 | 12 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 59 | 1k ★ | active |
 | 13 | [Coderabbit](https://tashan.sh/capability/plugin-coderabbitai-skills-coderabbit.html) | 55 | 142 ★ | active |
-| 14 | [Symforge](https://tashan.sh/capability/pkg-symforge.html) | 54 | 420/wk | active |
-| 15 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 53 | 44 ★ | active |
-| 16 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
+| 14 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
+| 15 | [Symforge](https://tashan.sh/capability/pkg-symforge.html) | 53 | 420/wk | active |
+| 16 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
 | 17 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 50 | 28 ★ | active |
 | 18 | [Tilth](https://tashan.sh/capability/pkg-tilth.html) | 49 | 280/wk | active |
 | 19 | [Codescene Codehealth](https://tashan.sh/capability/plugin-codescene-oss-codescene-mcp-server-codescene-codehealth.html) | 48 | 58 ★ | active |
 | 20 | [Delphi Dev](https://tashan.sh/capability/plugin-adrianosantostreina-delphi-dev-delphi-dev.html) | 46 | 71 ★ | active |
 | 21 | [Fixmap](https://tashan.sh/capability/pkg-aryam-fixmap.html) | 45 | 177/wk | active |
 | 22 | [Monocle](https://tashan.sh/capability/plugin-josephschmitt-monocle-monocle.html) | 44 | 70 ★ | active |
-| 23 | [Devflow](https://tashan.sh/capability/plugin-the01geek-devflow-autopilot-devflow.html) | 44 | 17 ★ | active |
-| 24 | [Consensus Rnd](https://tashan.sh/capability/plugin-chronoaiproject-consensus-rnd-consensus-rnd.html) | 43 | 23 ★ | active |
+| 23 | [Devflow](https://tashan.sh/capability/plugin-the01geek-devflow-autopilot-devflow.html) | 43 | 17 ★ | active |
+| 24 | [Consensus Rnd](https://tashan.sh/capability/plugin-chronoaiproject-consensus-rnd-consensus-rnd.html) | 42 | 23 ★ | active |
 | 25 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 40 | 22 ★ | active |
 | 26 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 40 | 35 ★ | active |
 | 27 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
 | 28 | [Argot](https://tashan.sh/capability/pkg-tmonier-argot.html) | 39 | 34/wk | active |
 | 29 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 34 | 9 ★ | active |
 | 30 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 34 | 6 ★ | active |
-| 31 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 34 | 5 ★ | active |
+| 31 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 33 | 5 ★ | active |
 | 32 | [Audit Project](https://tashan.sh/capability/plugin-agent-sh-audit-project-audit-project.html) | 33 | 3 ★ | active |
 | 33 | [Deslop · agent-sh](https://tashan.sh/capability/plugin-agent-sh-deslop-deslop.html) | 33 | 3 ★ | active |
-| 34 | [Githits](https://tashan.sh/capability/pkg-githits.html) | 74 | 2k/wk | active |
+| 34 | [Githits](https://tashan.sh/capability/pkg-githits.html) | 77 | 2k/wk | active |
 | 35 | [Monomind](https://tashan.sh/capability/pkg-monomind.html) | 70 | 2k/wk | active |
 | 36 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 57 | 159/wk | active |
 | 37 | [Praxis Engineering](https://tashan.sh/capability/plugin-borghei-claude-skills-praxis-engineering.html) | 54 | 413 ★ | active |
-| 38 | [Memtrace Skills](https://tashan.sh/capability/pkg-memtrace-skills.html) | 53 | 307/wk | active |
+| 38 | [Memtrace Skills](https://tashan.sh/capability/pkg-memtrace-skills.html) | 52 | 307/wk | active |
 | 39 | [Code Review · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-review.html) | 46 | 2 marketplaces | — |
 | 40 | [Code Simplifier](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-simplifier.html) | 46 | 2 marketplaces | — |
 
-Showing the top 40 of 139. The full ranked shelf is at https://tashan.sh/task/code-review.html.
+Showing the top 40 of 142. The full ranked shelf is at https://tashan.sh/task/code-review.html.
 
 ## What these numbers are not
 

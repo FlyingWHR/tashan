@@ -21,14 +21,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 87 | 46k/wk | active |
 | 2 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 73 | 7k/wk | active |
 | 3 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 69 | 5k/wk | active |
-| 4 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 68 | 1k/wk | active |
-| 5 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
-| 6 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 60 | 1k ★ | active |
+| 4 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
+| 5 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 67 | 1k/wk | active |
+| 6 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 59 | 1k ★ | active |
 | 7 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
 | 8 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 55 | 143 ★ | active |
 | 9 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 55 | 616/wk | active |
 | 10 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 49 | 367/wk | active |
-| 11 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 47 | 18 ★ | active |
+| 11 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 46 | 18 ★ | active |
 | 12 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 45 | 228/wk | active |
 | 13 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 43 | 11 ★ | active |
 | 14 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
@@ -36,18 +36,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
 | 17 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 41 | 4k/wk | abandoned |
 | 18 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
-| 19 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 40 | 6 ★ | active |
-| 20 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 40 | 121/wk | active |
-| 21 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 39 | 51 ★ | active |
-| 22 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 39 | 24 ★ | active |
+| 19 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 40 | 121/wk | active |
+| 20 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 39 | 51 ★ | active |
+| 21 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
+| 22 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
 | 23 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 38 | 4 ★ | active |
 | 24 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 37 | 12 ★ | active |
 | 25 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 36 | 76 ★ | active |
-| 26 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 36 | 143 ★ | active |
-| 27 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
+| 26 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
+| 27 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 35 | 143 ★ | active |
 | 28 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 | 29 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 28 | 7 ★ | active |
-| 30 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 79 | 87k/wk | active |
+| 30 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 78 | 87k/wk | active |
 | 31 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 70 | 9k ★ | active |
 | 32 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
 | 33 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 70 | 2k/wk | active |
@@ -56,10 +56,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 65 | 2k/wk | active |
 | 37 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 60 | 582/wk | active |
 | 38 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 57 | 916/wk | active |
-| 39 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 55 | 452/wk | active |
-| 40 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 54 | 154 ★ | active |
+| 39 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
+| 40 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 55 | 452/wk | active |
 
-Showing the top 40 of 457. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 461. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

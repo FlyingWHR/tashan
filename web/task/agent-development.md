@@ -30,12 +30,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 68 | 9k ★ | active |
 | 18 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 65 | 2k/wk | active |
 | 19 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
-| 20 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 56 | 132/wk | active |
-| 21 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 55 | 93 ★ | active |
+| 20 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 58 | 2k/wk | active |
+| 21 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 56 | 132/wk | active |
 | 22 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
-| 23 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
-| 24 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 54 | 702/wk | active |
-| 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 52 | 68 ★ | active |
+| 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
+| 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
+| 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 51 | 68 ★ | active |
 | 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 48 | 61 ★ | active |
 | 27 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 48 | 70 ★ | active |
 | 28 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 47 | 67 ★ | active |
@@ -43,16 +43,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 46 | 101 ★ | active |
 | 31 | [Forge](https://tashan.sh/capability/plugin-jdforsythe-forge-forge.html) | 42 | 149 ★ | active |
 | 32 | [Atelier Pipeline](https://tashan.sh/capability/plugin-robertsfeir-atelier-pipeline-atelier-pipeline.html) | 41 | 23 ★ | active |
-| 33 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 41 | 7 ★ | active |
-| 34 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 41 | 10 ★ | active |
-| 35 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 41 | 14 ★ | active |
+| 33 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 41 | 10 ★ | active |
+| 34 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 41 | 14 ★ | active |
+| 35 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 40 | 7 ★ | active |
 | 36 | [Concordia Protocol](https://tashan.sh/capability/plugin-eriknewton-concordia-protocol-concordia-protocol.html) | 38 | 3 ★ | active |
 | 37 | [Jetty](https://tashan.sh/capability/plugin-jettyio-jettyio-skills-jetty.html) | 38 | 3 ★ | active |
 | 38 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 38 | 4 ★ | active |
 | 39 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
 | 40 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 36 | 9 ★ | active |
 
-Showing the top 40 of 558. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 563. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

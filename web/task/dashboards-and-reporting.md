@@ -11,11 +11,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 74 | 10k/wk | active |
+| 1 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 73 | 10k/wk | active |
 | 2 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 52 | 64 ★ | active |
 | 3 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 47 | 100 ★ | active |
 | 4 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 47 | 315/wk | active |
-| 5 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 41 | 12 ★ | active |
+| 5 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 40 | 12 ★ | active |
 | 6 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 40 | 7 ★ | active |
 | 7 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 63 | 4k ★ | active |
 | 8 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 59 | 417 ★ | active |
@@ -41,13 +41,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Garphield](https://tashan.sh/capability/pkg-garphield-mcp.html) | 65 | 1k/wk | active |
 | 29 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 65 | 641/wk | active |
 | 30 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 59 | 385/wk | active |
-| 31 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 59 | 183/wk | active |
+| 31 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 58 | 183/wk | active |
 | 32 | [Xenon Widgets](https://tashan.sh/capability/pkg-xenon-mcp.html) | 57 | 252/wk | active |
-| 33 | [PIO Agent](https://tashan.sh/capability/pkg-platformio-mcp.html) | 53 | 724/wk | active |
+| 33 | [PIO Agent](https://tashan.sh/capability/pkg-platformio-mcp.html) | 52 | 724/wk | active |
 | 34 | [Grafana](https://tashan.sh/capability/pkg-dockndevai-mcp-grafana.html) | 50 | 670/wk | active |
 | 35 | [Graph It Live](https://tashan.sh/capability/pkg-magic5644-graph-it-live.html) | 50 | 238/wk | active |
 | 36 | [Claude Memory Layer](https://tashan.sh/capability/pkg-claude-memory-layer.html) | 48 | 289/wk | active |
-| 37 | [Tableaugen](https://tashan.sh/capability/pkg-tableaugen-mcp.html) | 46 | 286/wk | active |
+| 37 | [Tableaugen](https://tashan.sh/capability/pkg-tableaugen-mcp.html) | 45 | 286/wk | active |
 | 38 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
 | 39 | [Cloudarch](https://tashan.sh/capability/pkg-cloud-arch-mcp-server.html) | 44 | 344/wk | active |
 | 40 | [Agentic Mermaid](https://tashan.sh/capability/pkg-agentic-mermaid.html) | 43 | 313/wk | active |

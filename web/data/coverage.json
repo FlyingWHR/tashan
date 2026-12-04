@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1124,
+  "full": 1125,
   "grade": 3817,
-  "n": 133571,
-  "scan": 10208,
-  "score": 84644,
-  "task": 5641
+  "n": 135270,
+  "scan": 10338,
+  "score": 85387,
+  "task": 5691
  },
  "axes": [
   {
@@ -48,7 +48,7 @@
    "name": "agent-install"
   },
   {
-   "downloads": 2720995,
+   "downloads": 2858911,
    "id": "pkg:fallow",
    "kind": "npm",
    "missing": [
@@ -123,6 +123,25 @@
    "name": "mcporter"
   },
   {
+   "downloads": 328553,
+   "id": "pkg:@modelcontextprotocol/server-everything",
+   "kind": "npm",
+   "missing": [
+    "task"
+   ],
+   "name": "@modelcontextprotocol/server-everything"
+  },
+  {
+   "downloads": 287514,
+   "id": "pkg:@azure-devops/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@azure-devops/mcp"
+  },
+  {
    "downloads": 277666,
    "id": "pkg:agent-device",
    "kind": "npm",
@@ -139,15 +158,6 @@
     "task"
    ],
    "name": "@modelcontextprotocol/server-sequential-thinking"
-  },
-  {
-   "downloads": 265684,
-   "id": "pkg:@modelcontextprotocol/server-everything",
-   "kind": "npm",
-   "missing": [
-    "task"
-   ],
-   "name": "@modelcontextprotocol/server-everything"
   },
   {
    "downloads": 265500,
@@ -177,16 +187,6 @@
     "grade"
    ],
    "name": "@tanstack/ai-mcp"
-  },
-  {
-   "downloads": 213335,
-   "id": "pkg:@azure-devops/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@azure-devops/mcp"
   },
   {
    "downloads": 208965,
@@ -265,6 +265,16 @@
    "name": "@oh-my-pi/pi-mnemopi"
   },
   {
+   "downloads": 139846,
+   "id": "pkg:@modelcontextprotocol/server-postgres",
+   "kind": "npm",
+   "missing": [
+    "score",
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/server-postgres"
+  },
+  {
    "downloads": 137431,
    "id": "pkg:figma-developer-mcp",
    "kind": "npm",
@@ -291,16 +301,6 @@
     "task"
    ],
    "name": "agentation-mcp"
-  },
-  {
-   "downloads": 122354,
-   "id": "pkg:@modelcontextprotocol/server-postgres",
-   "kind": "npm",
-   "missing": [
-    "score",
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/server-postgres"
   },
   {
    "downloads": 120167,
@@ -419,20 +419,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 41,
-   "grade": 46,
+   "full": 40,
+   "grade": 45,
    "n": 100,
    "scan": 100,
    "score": 96,
    "task": 71
   },
   "top1000": {
-   "full": 190,
-   "grade": 231,
+   "full": 187,
+   "grade": 228,
    "n": 1000,
    "scan": 1000,
-   "score": 968,
-   "task": 490
+   "score": 966,
+   "task": 493
   }
  }
 }
