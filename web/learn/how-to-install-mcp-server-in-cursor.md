@@ -1,7 +1,7 @@
 # How to install an MCP server in Cursor
 
 Canonical: https://tashan.sh/learn/how-to-install-mcp-server-in-cursor
-Measured: 2026-12-04
+Measured: 2026-12-05
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** In Cursor, add the server to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (project root), using an `mcpServers` block with the server's `command` and `args`. Open **Settings → MCP**, toggle it on, and confirm its tools load. Use absolute paths — Cursor does not inherit your shell's working directory.

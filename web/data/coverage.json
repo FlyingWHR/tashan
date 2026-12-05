@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1125,
-  "grade": 3817,
-  "n": 135270,
-  "scan": 10338,
-  "score": 85387,
-  "task": 5691
+  "full": 1126,
+  "grade": 3816,
+  "n": 136969,
+  "scan": 10558,
+  "score": 86052,
+  "task": 5725
  },
  "axes": [
   {
@@ -31,10 +31,10 @@
   }
  ],
  "headline": {
-  "graded_pct": 23,
+  "graded_pct": 22,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 49,
+  "tasked_pct": 50,
   "tier": "top1000"
  },
  "queue": [
@@ -397,16 +397,6 @@
    "name": "@tacticlaunch/mcp-linear"
   },
   {
-   "downloads": 90274,
-   "id": "pkg:@zencoderai/slack-mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@zencoderai/slack-mcp-server"
-  },
-  {
    "downloads": 88194,
    "id": "pkg:@currents/mcp",
    "kind": "npm",
@@ -415,24 +405,33 @@
     "task"
    ],
    "name": "@currents/mcp"
+  },
+  {
+   "downloads": 87383,
+   "id": "pkg:@tobilu/qmd",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@tobilu/qmd"
   }
  ],
  "tiers": {
   "top100": {
-   "full": 40,
-   "grade": 45,
+   "full": 41,
+   "grade": 46,
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 71
+   "task": 72
   },
   "top1000": {
-   "full": 187,
-   "grade": 228,
+   "full": 185,
+   "grade": 225,
    "n": 1000,
    "scan": 1000,
-   "score": 966,
-   "task": 493
+   "score": 968,
+   "task": 499
   }
  }
 }

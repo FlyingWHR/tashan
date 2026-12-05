@@ -15,15 +15,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
 | 3 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 41 | 169 ★ | active |
 | 4 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 37 | 123 ★ | active |
-| 5 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 41 | 4 ★ | active |
-| 6 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 36 | 26 ★ | abandoned |
-| 7 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 31 | 8 ★ | active |
+| 5 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
+| 6 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 35 | 26 ★ | abandoned |
+| 7 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 30 | 8 ★ | active |
 | 8 | [Source Library](https://tashan.sh/capability/pkg-source-library-mcp-server.html) | 38 | 113/wk | active |
 | 9 | [Deepl](https://tashan.sh/capability/pkg-deepl-mcp-server.html) | 50 | 338/wk | active |
 | 10 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 49 | 253/wk | active |
-| 11 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 42 | 130/wk | active |
+| 11 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 41 | 130/wk | active |
 | 12 | [The I18n](https://tashan.sh/capability/pkg-the-i18n-mcp.html) | 50 | 263/wk | active |
-| 13 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 46 | 348/wk | active |
+| 13 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 45 | 348/wk | active |
 | 14 | [Translation](https://tashan.sh/capability/pkg-translation-mcp.html) | 42 | 140/wk | active |
 | 15 | [Equalang](https://tashan.sh/capability/pkg-equalang-mcp.html) | 42 | 61/wk | active |
 | 16 | [Xcomet](https://tashan.sh/capability/pkg-xcomet-mcp-server.html) | 41 | 148/wk | active |

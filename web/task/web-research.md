@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 87 | 46k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
 | 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 68 | 2k/wk | active |
 | 3 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 45 | 228/wk | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Brave Search · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-brave-search.html) | not scored | 27k/wk | abandoned |
 | 26 | [Brave Search Skills](https://tashan.sh/capability/plugin-brave-brave-search-skills-brave-search-skills.html) | 49 | 161 ★ | active |
 | 27 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 45 | 14 ★ | active |
-| 28 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 71 | 3k/wk | active |
+| 28 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 3k/wk | active |
 | 29 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 47 | 347/wk | active |
 | 30 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 43 | 189/wk | active |
 | 31 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 43 | 133/wk | active |

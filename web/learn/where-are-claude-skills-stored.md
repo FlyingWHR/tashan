@@ -1,7 +1,7 @@
 # Where are Claude skills stored?
 
 Canonical: https://tashan.sh/learn/where-are-claude-skills-stored
-Measured: 2026-12-04
+Measured: 2026-12-05
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Claude Code reads agent **skills** from `~/.claude/skills/` (user scope) and `.claude/skills/` in the project root (project scope). Each skill is a folder containing a `SKILL.md`. Drop the folder in, restart the session, and the skill is auto-discovered.

@@ -9,15 +9,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Infrastructure and deployment** — [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) · tashan score 70
+- **Infrastructure and deployment** — [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) · tashan score 70
 - **Observability** — [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) · tashan score 80
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 70 | 14k/wk | active |
-| 2 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
+| 1 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
+| 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 14k/wk | active |
 | 3 | [Vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 59 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
 | 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 47 | 15 ★ | active |
@@ -43,15 +43,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 48 | 33 ★ | active |
 | 26 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 47 | 85 ★ | active |
 | 27 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
-| 28 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 45 | 8 ★ | active |
-| 29 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 45 | 27 ★ | active |
-| 30 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 44 | 20 ★ | active |
-| 31 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 44 | 21 ★ | active |
+| 28 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 45 | 27 ★ | active |
+| 29 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 44 | 20 ★ | active |
+| 30 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 44 | 21 ★ | active |
+| 31 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 44 | 8 ★ | active |
 | 32 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 43 | 7 ★ | active |
 | 33 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 43 | 17 ★ | active |
 | 34 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 42 | 12 ★ | active |
-| 35 | [Parseable](https://tashan.sh/capability/pkg-parseable-parseable-mcp-server.html) | 41 | 91/wk | active |
-| 36 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 40 | 12 ★ | active |
+| 35 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 40 | 12 ★ | active |
+| 36 | [Parseable](https://tashan.sh/capability/pkg-parseable-parseable-mcp-server.html) | 40 | 91/wk | active |
 | 37 | [Teamcity](https://tashan.sh/capability/pkg-daghis-teamcity-mcp.html) | 39 | 493/wk | abandoned |
 | 38 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 39 | 97/wk | active |
 | 39 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |

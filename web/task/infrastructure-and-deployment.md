@@ -11,8 +11,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 70 | 14k/wk | active |
-| 2 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
+| 1 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
+| 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 14k/wk | active |
 | 3 | [Vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 59 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
 | 5 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
@@ -46,9 +46,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
 | 34 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 34 | 5 ★ | active |
 | 35 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 34 | 4 ★ | active |
-| 36 | [Cpln](https://tashan.sh/capability/plugin-controlplane-com-ai-plugin-cpln.html) | 31 | 10 ★ | active |
-| 37 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 86 | 167k/wk | active |
-| 38 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 85 | 22k/wk | active |
+| 36 | [Cpln](https://tashan.sh/capability/plugin-controlplane-com-ai-plugin-cpln.html) | 30 | 10 ★ | active |
+| 37 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 86 | 18k/wk | active |
+| 38 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 86 | 167k/wk | active |
 | 39 | [Ohmyhost](https://tashan.sh/capability/pkg-amerged-ohmyhost-mcp.html) | 71 | 3k/wk | active |
 | 40 | [Otakit](https://tashan.sh/capability/pkg-otakit-cli.html) | 69 | 5k/wk | active |
 

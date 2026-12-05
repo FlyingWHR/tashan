@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 80 | 11k/wk | active |
+| 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 79 | 11k/wk | active |
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 70 | 6k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 46 | 18 ★ | active |
 | 4 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | active |
@@ -32,7 +32,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Pdca Framework](https://tashan.sh/capability/plugin-kenjudy-pdca-framework-pdca-framework.html) | 46 | 41 ★ | active |
 | 20 | [Evanflow](https://tashan.sh/capability/plugin-evanklem-evanflow-evanflow.html) | 44 | 417 ★ | stable |
 | 21 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 42 | 6 ★ | active |
-| 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 42 | 12 ★ | active |
+| 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 41 | 12 ★ | active |
 | 23 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 40 | 35 ★ | active |
 | 24 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 40 | 41 ★ | active |
 | 25 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 34 | 9 ★ | active |
@@ -44,13 +44,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Aldc Spec Tdd Development Framework For Al](https://tashan.sh/capability/plugin-javiarmesto-aldc-al-development-collection-aldc-spec-tdd-development-framework-for-al.html) | 47 | 96 ★ | active |
 | 32 | [Scenario Testing](https://tashan.sh/capability/plugin-2389-research-claude-plugins-scenario-testing.html) | 42 | 1 marketplaces | — |
 | 33 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
-| 34 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 41 | 46 ★ | active |
+| 34 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 40 | 46 ★ | active |
 | 35 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 38 | 1 ★ | active |
 | 36 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 35 | 12 ★ | active |
 | 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 34 | 10 ★ | abandoned |
-| 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 30 | 10 ★ | active |
-| 39 | [Verification Before Completion](https://tashan.sh/capability/skill-obra-verification-before-completion.html) | not scored | 5 repos | active |
-| 40 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 70 | 1k/wk | active |
+| 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 29 | 10 ★ | active |
+| 39 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
+| 40 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 69 | 1k/wk | active |
 
 Showing the top 40 of 128. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 

@@ -11,23 +11,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 73 | 7k/wk | active |
-| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 69 | 5k/wk | active |
+| 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 72 | 6k/wk | active |
+| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
 | 3 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 67 | 1k/wk | active |
 | 4 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 59 | 1k ★ | active |
-| 5 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 55 | 143 ★ | active |
+| 5 | [Remember · Digital-Process-Tools](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 55 | 143 ★ | active |
 | 6 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 55 | 616/wk | active |
-| 7 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 49 | 367/wk | active |
+| 7 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 48 | 367/wk | active |
 | 8 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 46 | 18 ★ | active |
-| 9 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 43 | 11 ★ | active |
-| 10 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
+| 9 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | active |
+| 10 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 42 | 11 ★ | active |
 | 11 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 41 | 4k/wk | abandoned |
 | 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
 | 13 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 39 | 51 ★ | active |
 | 14 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
 | 15 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 38 | 4 ★ | active |
-| 16 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 37 | 12 ★ | active |
-| 17 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 36 | 76 ★ | active |
+| 16 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 36 | 76 ★ | active |
+| 17 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 36 | 12 ★ | active |
 | 18 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
 | 19 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 | 20 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 70 | 9k ★ | active |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 44 | 54 ★ | active |
 | 36 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 44 | 416 ★ | active |
 | 37 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 43 | 119/wk | active |
-| 38 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 41 | 10 ★ | active |
-| 39 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 41 | 47 ★ | active |
-| 40 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 40 | 27 ★ | active |
+| 38 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
+| 39 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 41 | 10 ★ | active |
+| 40 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 41 | 47 ★ | active |
 
-Showing the top 40 of 310. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 305. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

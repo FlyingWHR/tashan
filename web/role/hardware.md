@@ -21,18 +21,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 69 | 299/wk | active |
 | 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 68 | 2k/wk | active |
 | 10 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 65 | 964/wk | active |
-| 11 | [Awesome Aeco](https://tashan.sh/capability/pkg-awesome-aeco-mcp.html) | 59 | 369/wk | active |
-| 12 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 58 | 308/wk | active |
-| 13 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 54 | 144/wk | active |
-| 14 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-opencad-opencad.html) | 49 | 65 ★ | active |
-| 15 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 48 | 425/wk | active |
-| 16 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 47 | 355/wk | active |
-| 17 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 44 | 99/wk | active |
-| 18 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 42 | 307/wk | active |
-| 19 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 41 | 138/wk | active |
-| 20 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
-| 21 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 38 | 151/wk | active |
-| 22 | [Cadlens](https://tashan.sh/capability/pkg-cadlens-mcp-server.html) | 37 | 66/wk | active |
+| 11 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 58 | 308/wk | active |
+| 12 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 54 | 144/wk | active |
+| 13 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-open-cad-opencad.html) | 49 | 65 ★ | active |
+| 14 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 48 | 425/wk | active |
+| 15 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 47 | 355/wk | active |
+| 16 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 44 | 99/wk | active |
+| 17 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 42 | 307/wk | active |
+| 18 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 41 | 138/wk | active |
+| 19 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
+| 20 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 38 | 151/wk | active |
 
 ## What these numbers are not
 

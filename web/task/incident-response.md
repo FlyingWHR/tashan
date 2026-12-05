@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Resolve AI](https://tashan.sh/capability/plugin-resolve-ai-oss-resolve-ai-plugins-resolve-ai.html) | 36 | 3 ★ | active |
 | 5 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 49 | 90 ★ | active |
 | 6 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
-| 7 | [Firehydrant](https://tashan.sh/capability/pkg-firehydrant-mcp.html) | 38 | 783/wk | abandoned |
+| 7 | [Firehydrant](https://tashan.sh/capability/pkg-firehydrant-mcp.html) | 37 | 783/wk | abandoned |
 | 8 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 49 | 18 ★ | active |
 | 9 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 42 | 190/wk | active |
 

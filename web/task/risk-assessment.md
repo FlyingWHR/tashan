@@ -22,12 +22,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 60 | 432/wk | active |
 | 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 51 | 239/wk | active |
 | 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 50 | 508/wk | active |
-| 12 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 46 | 196/wk | active |
+| 12 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 45 | 196/wk | active |
 | 13 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 44 | 353/wk | active |
 | 14 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 43 | 186/wk | active |
 | 15 | [Walletbureau](https://tashan.sh/capability/pkg-walletbureau-mcp.html) | 39 | 152/wk | active |
 | 16 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 38 | 139/wk | active |
-| 17 | [Reputa](https://tashan.sh/capability/pkg-reputa-mcp.html) | 37 | 73/wk | active |
 
 ## What these numbers are not
 

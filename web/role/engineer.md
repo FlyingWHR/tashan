@@ -12,8 +12,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Application development** — [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) · tashan score 71
 - **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 82
 - **Code review** — [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) · tashan score 68
-- **Test automation** — [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) · tashan score 80
-- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 87
+- **Test automation** — [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) · tashan score 79
+- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 86
 - **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 85
 
 ## Ranked
@@ -21,10 +21,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 895k/wk | active |
-| 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 87 | 46k/wk | active |
+| 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
 | 3 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 85 | 168k/wk | active |
 | 4 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 82 | 1.7m/wk | active |
-| 5 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 80 | 11k/wk | active |
+| 5 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 79 | 11k/wk | active |
 | 6 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 7 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 71 | 4k/wk | active |
 | 8 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 70 | 6k/wk | active |
@@ -45,8 +45,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 46 | 18 ★ | active |
 | 24 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 45 | 23 ★ | active |
 | 25 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
-| 26 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 44 | 177/wk | active |
-| 27 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 43 | 15 ★ | active |
+| 26 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 43 | 15 ★ | active |
+| 27 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 43 | 177/wk | active |
 | 28 | [Openweb](https://tashan.sh/capability/plugin-openweb-org-openweb-openweb.html) | 43 | 35 ★ | active |
 | 29 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
 | 30 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 40 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 39 | 5 ★ | active |
 
-Showing the top 40 of 1,039. The full ranked shelf is at https://tashan.sh/role/engineer.html.
+Showing the top 40 of 1,041. The full ranked shelf is at https://tashan.sh/role/engineer.html.
 
 ## What these numbers are not
 

@@ -38,8 +38,8 @@ Derived columns come from disk on every run. **Purpose** is hand-written in
 
 | Route pattern | Pages | Generator |
 |---|---|---|
-| `/capability/*.html` | 12,990 | `pipeline/prerender.py` |
-| `/category/*.html` | 115 | `pipeline/gen_hubs.py` |
+| `/capability/*.html` | 12,993 | `pipeline/prerender.py` |
+| `/category/*.html` | 116 | `pipeline/gen_hubs.py` |
 | `/task/*.html` | 65 | `pipeline/gen_hubs.py` |
 | `/role/*.html` | 23 | `pipeline/gen_hubs.py` |
 | `/compare/*.html` | 402 | `pipeline/gen_compare.py` |

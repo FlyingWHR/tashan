@@ -17,13 +17,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 46 | 238 ★ | active |
 | 5 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 31 | 19 ★ | active |
 | 6 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 63 | 5k ★ | active |
-| 7 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 54 | 970/wk | active |
+| 7 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | 53 | 970/wk | active |
 | 8 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 45 | 208/wk | active |
-| 9 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 44 | 209/wk | active |
-| 10 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 43 | 67/wk | active |
-| 11 | [Humanize · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-humanize.html) | 42 | 1 marketplaces | — |
+| 9 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 43 | 209/wk | active |
+| 10 | [Humanize · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-humanize.html) | 42 | 1 marketplaces | — |
+| 11 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 42 | 67/wk | active |
 | 12 | [Overgrow](https://tashan.sh/capability/plugin-zhizdev-overgrow-overgrow.html) | 29 | 7 ★ | abandoned |
-| 13 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 49 | 161/wk | active |
+| 13 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 48 | 161/wk | active |
 
 ## What these numbers are not
 

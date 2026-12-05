@@ -37,7 +37,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 33 | 20 ★ | active |
 | 25 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 33 | 3 ★ | active |
 | 26 | [Mindpowers](https://tashan.sh/capability/plugin-rohitgehe05-mindpowers-mindpowers.html) | 30 | 3 ★ | active |
-| 27 | [Brainstorming · obra](https://tashan.sh/capability/skill-obra-brainstorming.html) | not scored | 7 repos | active |
+| 27 | [Brainstorming · obra](https://tashan.sh/capability/skill-obra-brainstorming.html) | not scored | 4 repos | active |
 | 28 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 58 | 504 ★ | active |
 | 29 | [Spec Driven Development](https://tashan.sh/capability/plugin-gamefixxer-spec-driven-development-spec-driven-development.html) | 38 | 3 ★ | active |
 | 30 | [Spec First · bitcraft-apps](https://tashan.sh/capability/plugin-bitcraft-apps-spec-first-spec-first.html) | 32 | 4 ★ | active |
@@ -45,7 +45,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Lanhu](https://tashan.sh/capability/pkg-mcp-lanhu.html) | 41 | 243/wk | active |
 | 33 | [Ainative Prd](https://tashan.sh/capability/pkg-ainative-prd-mcp.html) | 40 | 229/wk | active |
 | 34 | [Studio](https://tashan.sh/capability/pkg-aioproductoscom-mcp-studio.html) | 38 | 170/wk | active |
-| 35 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 63 | 626/wk | active |
+| 35 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 66 | 702/wk | active |
 | 36 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 56 | 322/wk | active |
 | 37 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 52 | 369/wk | active |
 | 38 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 50 | 293/wk | active |

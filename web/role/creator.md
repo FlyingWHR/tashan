@@ -17,8 +17,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 70 | 13k/wk | active |
-| 2 | [Claude Video Vision](https://tashan.sh/capability/plugin-jordanrendric-claude-video-vision-claude-video-vision.html) | 55 | 1k ★ | active |
-| 3 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 47 | 11k ★ | active |
+| 2 | [Claude Video Vision](https://tashan.sh/capability/plugin-jordanrendric-claude-video-vision-claude-video-vision.html) | 54 | 1k ★ | active |
+| 3 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 46 | 11k ★ | active |
 | 4 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 40 | 21 ★ | active |
 | 5 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 39 | 5 ★ | active |
 | 6 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 28 | 6 ★ | active |
@@ -35,13 +35,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 57 | 150 ★ | active |
 | 18 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 19 | [Hyperframes · heygen-com](https://tashan.sh/capability/plugin-heygen-com-hyperframes-hyperframes.html) | 37 | 3 marketplaces | active |
-| 20 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 31 | 11 ★ | active |
+| 20 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 30 | 11 ★ | active |
 | 21 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 61 | 464/wk | active |
 | 22 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 56 | 184/wk | active |
 | 23 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 45 | 276/wk | active |
 | 24 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 44 | 197/wk | active |
 | 25 | [Chamade](https://tashan.sh/capability/pkg-chamade-mcp-server.html) | 41 | 116/wk | active |
-| 26 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 40 | 248/wk | active |
+| 26 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 39 | 248/wk | active |
 | 27 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 39 | 165/wk | active |
 | 28 | [Furlen](https://tashan.sh/capability/pkg-furlen-mcp.html) | 37 | 97/wk | active |
 | 29 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 65 | 1k/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
 | 40 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 42 | 221/wk | active |
 
-Showing the top 40 of 190. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 187. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

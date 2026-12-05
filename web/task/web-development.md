@@ -14,10 +14,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Vuetify](https://tashan.sh/capability/pkg-vuetify-mcp.html) | 72 | 3k/wk | active |
 | 2 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 41 | 13 ★ | active |
 | 3 | [Filestack Claude Plugin](https://tashan.sh/capability/plugin-filestack-filestack-claude-plugin-filestack-claude-plugin.html) | 33 | 3 ★ | active |
-| 4 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 78 | 10k/wk | active |
+| 4 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 77 | 10k/wk | active |
 | 5 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 71 | 51k ★ | active |
-| 6 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 65 | 2k ★ | active |
-| 7 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 64 | 2k ★ | active |
+| 6 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 64 | 2k ★ | active |
+| 7 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 64 | 2k ★ | active |
 | 8 | [Next DevTools](https://tashan.sh/capability/pkg-next-devtools-mcp.html) | 61 | 180k/wk | active |
 | 9 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 57 | 86 ★ | active |
 | 10 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 52 | 40 ★ | active |
@@ -42,7 +42,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 58 | 476 ★ | active |
 | 30 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 55 | 153 ★ | active |
 | 31 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 51 | 396/wk | active |
-| 32 | [Frontend Design · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
+| 32 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 33 | [Laravel Boost](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-laravel-boost.html) | 46 | 2 marketplaces | — |
 | 34 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
 | 35 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |

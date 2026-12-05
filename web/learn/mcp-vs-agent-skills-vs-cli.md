@@ -1,7 +1,7 @@
 # MCP vs agent skills vs CLI: which should you use?
 
 Canonical: https://tashan.sh/learn/mcp-vs-agent-skills-vs-cli
-Measured: 2026-12-04
+Measured: 2026-12-05
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Use an **MCP server** when the agent needs live, structured tools (a database, a browser, an API). Use an **agent skill** when you're adding know-how/instructions the agent loads on demand (a SKILL.md folder) — lighter on the context window. Use a **CLI** when a plain command does the job and you want zero protocol overhead. tashan tracks and scores MCP servers and skills in one place.

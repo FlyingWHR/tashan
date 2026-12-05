@@ -25,9 +25,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [SEO Skill](https://tashan.sh/capability/pkg-seo.html) | 52 | 594/wk | active |
 | 13 | [Search Console · saurabhsharma2u](https://tashan.sh/capability/pkg-search-console-mcp.html) | 52 | 506/wk | active |
 | 14 | [True402 Dev](https://tashan.sh/capability/pkg-true402-dev-mcp-server.html) | 47 | 351/wk | active |
-| 15 | [Suganthan Gsc](https://tashan.sh/capability/pkg-suganthan-gsc-mcp.html) | 45 | 407/wk | active |
-| 16 | [Saglitzdesign](https://tashan.sh/capability/pkg-saglitzdesign-mcp.html) | 45 | 338/wk | active |
-| 17 | [Bisibility](https://tashan.sh/capability/pkg-bisibility-mcp.html) | 45 | 289/wk | active |
+| 15 | [Saglitzdesign](https://tashan.sh/capability/pkg-saglitzdesign-mcp.html) | 45 | 338/wk | active |
+| 16 | [Bisibility](https://tashan.sh/capability/pkg-bisibility-mcp.html) | 45 | 289/wk | active |
+| 17 | [Suganthan Gsc](https://tashan.sh/capability/pkg-suganthan-gsc-mcp.html) | 44 | 407/wk | active |
 | 18 | [SEO Tools: Google Search Console](https://tashan.sh/capability/pkg-seo-tools-mcp-gsc.html) | 42 | 272/wk | active |
 | 19 | [SEO Tools: Yandex.Webmaster](https://tashan.sh/capability/pkg-seo-tools-mcp-ywm.html) | 42 | 271/wk | active |
 | 20 | [SEO Tools: Yandex Wordstat](https://tashan.sh/capability/pkg-seo-tools-mcp-wordstat.html) | 42 | 256/wk | active |
@@ -37,22 +37,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Web Validator by DigestSEO](https://tashan.sh/capability/pkg-mcp-web-validator.html) | 68 | 999/wk | active |
 | 25 | [Rankcli](https://tashan.sh/capability/pkg-rankcli-mcp-server.html) | 67 | 644/wk | active |
 | 26 | [YouTube Keyword Suggestions](https://tashan.sh/capability/pkg-mambalabsdev-mcp-youtube-keyword-suggestions.html) | 65 | 1k/wk | active |
-| 27 | [Design Lounge](https://tashan.sh/capability/pkg-design-lounge-mcp.html) | 65 | 616/wk | active |
-| 28 | [Damdit CLI](https://tashan.sh/capability/pkg-damdit-cli.html) | 62 | 723/wk | active |
-| 29 | [GA4 + Google Search Console + Bing](https://tashan.sh/capability/pkg-ga4-gsc-mcp.html) | 59 | 510/wk | active |
-| 30 | [seo plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-seo-plan-guide-mcp.html) | 58 | 433/wk | active |
-| 31 | [Theseoagent](https://tashan.sh/capability/pkg-theseoagent-mcp.html) | 57 | 345/wk | active |
-| 32 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 56 | 3k ★ | active |
-| 33 | [Postbing](https://tashan.sh/capability/pkg-postbing.html) | 56 | 338/wk | active |
-| 34 | [Gscdump](https://tashan.sh/capability/pkg-gscdump-cli.html) | 55 | 637/wk | active |
-| 35 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 54 | 2k/wk | active |
+| 27 | [Design Lounge](https://tashan.sh/capability/pkg-design-lounge-mcp.html) | 64 | 616/wk | active |
+| 28 | [AI Readiness Audit](https://tashan.sh/capability/pkg-innflows-ai-readiness-audit.html) | 62 | 600/wk | active |
+| 29 | [Damdit CLI](https://tashan.sh/capability/pkg-damdit-cli.html) | 61 | 723/wk | active |
+| 30 | [GA4 + Google Search Console + Bing](https://tashan.sh/capability/pkg-ga4-gsc-mcp.html) | 59 | 510/wk | active |
+| 31 | [seo plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-seo-plan-guide-mcp.html) | 58 | 433/wk | active |
+| 32 | [Theseoagent](https://tashan.sh/capability/pkg-theseoagent-mcp.html) | 57 | 345/wk | active |
+| 33 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 56 | 3k ★ | active |
+| 34 | [Postbing](https://tashan.sh/capability/pkg-postbing.html) | 56 | 338/wk | active |
+| 35 | [Gscdump](https://tashan.sh/capability/pkg-gscdump-cli.html) | 55 | 637/wk | active |
 | 36 | [SEO Console](https://tashan.sh/capability/pkg-seo-console-mcp.html) | 54 | 404/wk | active |
-| 37 | [Seocode](https://tashan.sh/capability/pkg-qobi-seocode.html) | 53 | 572/wk | active |
-| 38 | [SEO Webmaster](https://tashan.sh/capability/pkg-seo-webmaster-mcp.html) | 50 | 513/wk | active |
-| 39 | [Pagerender](https://tashan.sh/capability/pkg-pagerender-mcp.html) | 50 | 368/wk | active |
-| 40 | [Searchlink Lite](https://tashan.sh/capability/pkg-searchlink-lite.html) | 49 | 533/wk | active |
+| 37 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 53 | 2k/wk | active |
+| 38 | [Seocode](https://tashan.sh/capability/pkg-qobi-seocode.html) | 53 | 572/wk | active |
+| 39 | [SEO Webmaster](https://tashan.sh/capability/pkg-seo-webmaster-mcp.html) | 50 | 513/wk | active |
+| 40 | [Pagerender](https://tashan.sh/capability/pkg-pagerender-mcp.html) | 50 | 368/wk | active |
 
-Showing the top 40 of 75. The full ranked shelf is at https://tashan.sh/task/seo.html.
+Showing the top 40 of 76. The full ranked shelf is at https://tashan.sh/task/seo.html.
 
 ## What these numbers are not
 

@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 45 | 241/wk | active |
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 42 | 234/wk | active |
 | 6 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 68 | 1k/wk | active |
-| 7 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 67 | 1k ★ | active |
+| 7 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 66 | 1k ★ | active |
 | 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 58 | 449 ★ | active |
 | 9 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 53 | 597/wk | active |
 | 10 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 51 | 107/wk | active |

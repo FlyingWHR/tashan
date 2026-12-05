@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
 | 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 38 | 163 ★ | active |
 | 4 | [Qmd Ja](https://tashan.sh/capability/plugin-joycodetech-qmd-ja-qmd-ja.html) | 38 | 3 ★ | active |
-| 5 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 37 | 12 ★ | active |
+| 5 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 36 | 12 ★ | active |
 | 6 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 34 | 28 ★ | active |
 | 7 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 8 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 52 | 68 ★ | active |
@@ -42,9 +42,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 46 | 104/wk | active |
 | 30 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 45 | 144/wk | active |
 | 31 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 42 | 258/wk | active |
-| 32 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 42 | 154/wk | active |
-| 33 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 42 | 42/wk | active |
-| 34 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 41 | 180/wk | active |
+| 32 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 42 | 42/wk | active |
+| 33 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 41 | 180/wk | active |
+| 34 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 41 | 154/wk | active |
 | 35 | [Scrivener](https://tashan.sh/capability/pkg-scrivener-mcp.html) | 41 | 141/wk | active |
 | 36 | [Memory Graph](https://tashan.sh/capability/pkg-mcp-memory-graph.html) | 40 | 141/wk | active |
 | 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 77 | 97k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 60 | 1k/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 2k/wk | active |
 
-Showing the top 40 of 113. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 110. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

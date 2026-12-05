@@ -15,12 +15,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Swift Patterns](https://tashan.sh/capability/plugin-efremidze-swift-patterns-skill-swift-patterns.html) | 26 | 8 ★ | abandoned |
 | 3 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 67 | 2k/wk | active |
 | 4 | [Webperf Snippets](https://tashan.sh/capability/pkg-webperf-snippets.html) | 67 | 719/wk | active |
-| 5 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 54 | 2k/wk | active |
+| 5 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 53 | 2k/wk | active |
 | 6 | [Javaperf](https://tashan.sh/capability/pkg-javaperf.html) | 53 | 522/wk | active |
 | 7 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 50 | 234/wk | active |
-| 8 | [Prodcheck](https://tashan.sh/capability/pkg-prodcheck.html) | 49 | 282/wk | active |
-| 9 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 49 | 275/wk | active |
-| 10 | [Perfonext Build](https://tashan.sh/capability/pkg-perfonext-build-mcp.html) | 49 | 257/wk | active |
+| 8 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 49 | 275/wk | active |
+| 9 | [Perfonext Build](https://tashan.sh/capability/pkg-perfonext-build-mcp.html) | 49 | 257/wk | active |
+| 10 | [Prodcheck](https://tashan.sh/capability/pkg-prodcheck.html) | 48 | 282/wk | active |
 | 11 | [Bundlephobia](https://tashan.sh/capability/pkg-mrfentmen-bundlephobia-mcp.html) | 45 | 274/wk | active |
 | 12 | [Artifact Gauge](https://tashan.sh/capability/pkg-artifact-gauge-mcp.html) | 45 | 256/wk | active |
 | 13 | [Callstack Skills](https://tashan.sh/capability/plugin-kingstinct-github-callstack-skills.html) | 42 | 1 marketplaces | — |

@@ -18,8 +18,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 70 | 8k/wk | active |
 | 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 68 | 16k ★ | active |
 | 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 48 | 64 ★ | active |
-| 8 | [Tap](https://tashan.sh/capability/pkg-taprun-cli.html) | 46 | 282/wk | active |
-| 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 39 | 7 ★ | active |
+| 8 | [Tap](https://tashan.sh/capability/pkg-taprun-cli.html) | 45 | 282/wk | active |
+| 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 38 | 7 ★ | active |
 | 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 35 | 38 ★ | active |
 | 11 | [Realbrowser](https://tashan.sh/capability/plugin-darkamenosa-realbrowser-realbrowser.html) | 33 | 57 ★ | active |
 | 12 | [Vibesurfer](https://tashan.sh/capability/plugin-frane-vibesurfer-vibesurfer.html) | 33 | 15 ★ | active |
@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 45 | 14 ★ | active |
 | 24 | [Cypress · cypress-io](https://tashan.sh/capability/plugin-cypress-io-ai-toolkit-cypress.html) | 44 | 37 ★ | active |
 | 25 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 37 | 21 ★ | active |
-| 26 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
+| 26 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 70 | 4k/wk | active |
 | 27 | [Safari](https://tashan.sh/capability/pkg-safari-mcp.html) | 70 | 3k/wk | active |
 | 28 | [Desktop Touch](https://tashan.sh/capability/pkg-harusame64-desktop-touch-mcp.html) | 49 | 286/wk | active |
 | 29 | [Machine Bridge](https://tashan.sh/capability/pkg-machine-bridge-mcp.html) | 47 | 588/wk | active |

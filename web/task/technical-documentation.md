@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 32 | 3 ★ | active |
 | 17 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 | 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 86 | 97k/wk | active |
-| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 80 | 2.9m/wk | active |
+| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 79 | 2.9m/wk | active |
 | 20 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 77 | 164k/wk | active |
 | 21 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
 | 22 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 71 | 11k/wk | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Docs Index Keeper](https://tashan.sh/capability/plugin-oleg-koval-docs-index-keeper-docs-index-keeper.html) | 38 | 3 ★ | active |
 | 26 | [Living Manual](https://tashan.sh/capability/plugin-dougstanford-living-manual-living-manual.html) | 36 | 2 ★ | active |
 | 27 | [Mintlify · mintlify](https://tashan.sh/capability/plugin-mintlify-mintlify-claude-plugin-mintlify.html) | 38 | 5 ★ | active |
-| 28 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 31 | 11 ★ | active |
+| 28 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 30 | 11 ★ | active |
 | 29 | [Doccupine](https://tashan.sh/capability/pkg-doccupine.html) | 48 | 323/wk | active |
 | 30 | [Wso2 Docs](https://tashan.sh/capability/pkg-wso2-docs-mcp-server.html) | 44 | 362/wk | active |
 | 31 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
@@ -46,11 +46,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
 | 34 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 73 | 12k/wk | active |
 | 35 | [Casama](https://tashan.sh/capability/pkg-casama-mcp.html) | 60 | 550/wk | active |
-| 36 | [Lockdocs](https://tashan.sh/capability/pkg-sylphx-lockdocs.html) | 57 | 678/wk | active |
-| 37 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 56 | 17 ★ | active |
-| 38 | [Adobe Commerce Docs](https://tashan.sh/capability/pkg-adobe-commerce-docs-mcp.html) | 51 | 758/wk | active |
+| 36 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 56 | 17 ★ | active |
+| 37 | [Lockdocs](https://tashan.sh/capability/pkg-sylphx-lockdocs.html) | 56 | 678/wk | active |
+| 38 | [Adobe Commerce Docs](https://tashan.sh/capability/pkg-adobe-commerce-docs-mcp.html) | 50 | 758/wk | active |
 | 39 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 49 | 355/wk | active |
-| 40 | [Ignis Docs](https://tashan.sh/capability/pkg-venizia-ignis-docs.html) | 46 | 140/wk | active |
+| 40 | [Ignis Docs](https://tashan.sh/capability/pkg-venizia-ignis-docs.html) | 45 | 140/wk | active |
 
 Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/task/technical-documentation.html.
 

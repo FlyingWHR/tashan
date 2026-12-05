@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Sigmap](https://tashan.sh/capability/pkg-sigmap.html) | 65 | 4k/wk | active |
 | 10 | [Code Index](https://tashan.sh/capability/pkg-regsorm-code-index-mcp.html) | 62 | 349/wk | active |
 | 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 60 | 2k ★ | active |
-| 12 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 59 | 1k ★ | active |
+| 12 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 58 | 1k ★ | active |
 | 13 | [Coderabbit](https://tashan.sh/capability/plugin-coderabbitai-skills-coderabbit.html) | 55 | 142 ★ | active |
 | 14 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
 | 15 | [Symforge](https://tashan.sh/capability/pkg-symforge.html) | 53 | 420/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Code Review · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-review.html) | 46 | 2 marketplaces | — |
 | 40 | [Code Simplifier](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-simplifier.html) | 46 | 2 marketplaces | — |
 
-Showing the top 40 of 142. The full ranked shelf is at https://tashan.sh/task/code-review.html.
+Showing the top 40 of 144. The full ranked shelf is at https://tashan.sh/task/code-review.html.
 
 ## What these numbers are not
 

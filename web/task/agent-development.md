@@ -23,22 +23,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 34 | 27 ★ | active |
 | 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2m/wk | active |
 | 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 2.1m/wk | active |
-| 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 83 | 46k/wk | active |
+| 13 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 82 | 46k/wk | active |
 | 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 20k/wk | active |
 | 15 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 70 | 62k ★ | active |
 | 16 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 69 | 6k ★ | active |
 | 17 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 68 | 9k ★ | active |
-| 18 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 65 | 2k/wk | active |
+| 18 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 64 | 2k/wk | active |
 | 19 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
 | 20 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 58 | 2k/wk | active |
 | 21 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 56 | 132/wk | active |
-| 22 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
+| 22 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
 | 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
 | 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 51 | 68 ★ | active |
 | 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 48 | 61 ★ | active |
-| 27 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 48 | 70 ★ | active |
-| 28 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 47 | 67 ★ | active |
+| 27 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 47 | 67 ★ | active |
+| 28 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 47 | 70 ★ | active |
 | 29 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 47 | 59 ★ | active |
 | 30 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 46 | 101 ★ | active |
 | 31 | [Forge](https://tashan.sh/capability/plugin-jdforsythe-forge-forge.html) | 42 | 149 ★ | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 41 | 14 ★ | active |
 | 35 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 40 | 7 ★ | active |
 | 36 | [Concordia Protocol](https://tashan.sh/capability/plugin-eriknewton-concordia-protocol-concordia-protocol.html) | 38 | 3 ★ | active |
-| 37 | [Jetty](https://tashan.sh/capability/plugin-jettyio-jettyio-skills-jetty.html) | 38 | 3 ★ | active |
-| 38 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 38 | 4 ★ | active |
+| 37 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 38 | 4 ★ | active |
+| 38 | [Jetty](https://tashan.sh/capability/plugin-jettyio-jettyio-skills-jetty.html) | 37 | 3 ★ | active |
 | 39 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
 | 40 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 36 | 9 ★ | active |
 
-Showing the top 40 of 563. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 558. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 50 | 80 ★ | active |
 | 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
 | 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 43 | 24 ★ | active |
-| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 87 | 1.2m/wk | active |
+| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 86 | 1.2m/wk | active |
 | 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 54k/wk | active |
 | 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
 | 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 71 | 5k/wk | active |

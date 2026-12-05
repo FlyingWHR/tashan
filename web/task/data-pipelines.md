@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 47 | 100 ★ | active |
 | 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |
 | 13 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 37 | 4 ★ | active |
-| 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 65 | 6k ★ | active |
+| 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 64 | 6k ★ | active |
 | 15 | [AWS Data Analytics](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-data-analytics.html) | 48 | 3 marketplaces | — |
 | 16 | [Oracle AI Data Platform Workbench Spark Connectors](https://tashan.sh/capability/plugin-oracle-samples-oracle-aidp-samples-oracle-ai-data-platform-workbench-spark-connectors.html) | 48 | 3 marketplaces | — |
 | 17 | [Sap Abap Cds](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-abap-cds.html) | 42 | 1 marketplaces | — |
@@ -43,8 +43,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 78 | 4k/wk | active |
 | 31 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 2k/wk | active |
 | 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 55 | 436/wk | active |
-| 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 54 | 138/wk | active |
-| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 52 | 36 ★ | active |
+| 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 53 | 138/wk | active |
+| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 51 | 36 ★ | active |
 | 35 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
 
 ## What these numbers are not

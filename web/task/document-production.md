@@ -11,9 +11,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Drawio](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 72 | 5k/wk | active |
+| 1 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 72 | 5k/wk | active |
 | 2 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 50 | 212/wk | active |
-| 3 | [Carbone Skill](https://tashan.sh/capability/plugin-carboneio-carbone-skill-carbone-skill.html) | 36 | 4 ★ | active |
+| 3 | [Carbone Skill](https://tashan.sh/capability/plugin-carboneio-carbone-skill-carbone-skill.html) | 35 | 4 ★ | active |
 | 4 | [Gogcli MCP Docs](https://tashan.sh/capability/pkg-gogcli-mcp-docs.html) | 60 | 354/wk | active |
 | 5 | [Gogcli MCP Slides](https://tashan.sh/capability/pkg-gogcli-mcp-slides.html) | 59 | 264/wk | active |
 | 6 | [Htmlify](https://tashan.sh/capability/plugin-zakelfassi-htmlify-htmlify.html) | 33 | 13 ★ | active |
@@ -30,29 +30,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Olcli](https://tashan.sh/capability/pkg-aloth-olcli.html) | 69 | 1k/wk | active |
 | 18 | [Opencalque](https://tashan.sh/capability/pkg-opencalque.html) | 68 | 2k/wk | active |
 | 19 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 67 | 1k/wk | active |
-| 20 | [Localpdf](https://tashan.sh/capability/pkg-localpdf-mcp.html) | 66 | 979/wk | active |
-| 21 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 66 | 693/wk | active |
-| 22 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 65 | 484/wk | active |
-| 23 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 64 | 29k ★ | active |
-| 24 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 64 | 685/wk | active |
-| 25 | [Geo Figure](https://tashan.sh/capability/pkg-geo-figure-mcp.html) | 62 | 360/wk | active |
-| 26 | [Office](https://tashan.sh/capability/pkg-mroffice-mcp.html) | 60 | 668/wk | active |
-| 27 | [Marmalade Open Press](https://tashan.sh/capability/pkg-marmalade-open-press.html) | 60 | 567/wk | active |
-| 28 | [Weblitz](https://tashan.sh/capability/pkg-weblitz-mcp.html) | 60 | 558/wk | active |
-| 29 | [Ondevicepdf](https://tashan.sh/capability/pkg-ondevicepdf-mcp.html) | 60 | 558/wk | active |
-| 30 | [Imazeo Media](https://tashan.sh/capability/pkg-imazeo-mcp.html) | 60 | 382/wk | active |
-| 31 | [Atril](https://tashan.sh/capability/pkg-atril-mcp.html) | 59 | 514/wk | active |
-| 32 | [Academic Skills](https://tashan.sh/capability/plugin-shzhao27208-aut-sci-write-academic-skills.html) | 54 | 208 ★ | active |
-| 33 | [Page Scanner](https://tashan.sh/capability/pkg-page-scanner-mcp.html) | 54 | 733/wk | active |
-| 34 | [Deckprobe](https://tashan.sh/capability/pkg-deckflow-deckprobe-mcp.html) | 52 | 311/wk | active |
-| 35 | [PDF Generator](https://tashan.sh/capability/pkg-mcp-z-mcp-pdf.html) | 51 | 370/wk | active |
-| 36 | [MCP Server for PowerPoint](https://tashan.sh/capability/pkg-sbroenne-mcp-server-powerpoint.html) | 51 | 208/wk | active |
-| 37 | [Polydoc](https://tashan.sh/capability/pkg-polydoc-mcp.html) | 50 | 382/wk | active |
-| 38 | [AI Metadata Cleaner](https://tashan.sh/capability/pkg-aimetadatacleaner-mcp.html) | 49 | 458/wk | active |
-| 39 | [Pressa - LaTeX to PDF](https://tashan.sh/capability/pkg-pressa-mcp.html) | 49 | 222/wk | active |
-| 40 | [Omitly](https://tashan.sh/capability/pkg-omitly-mcp.html) | 49 | 194/wk | active |
+| 20 | [Localpdf](https://tashan.sh/capability/pkg-localpdf-mcp.html) | 65 | 979/wk | active |
+| 21 | [Artiwright](https://tashan.sh/capability/pkg-artiwright.html) | 65 | 927/wk | active |
+| 22 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 65 | 693/wk | active |
+| 23 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 65 | 484/wk | active |
+| 24 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 64 | 29k ★ | active |
+| 25 | [Cmd Op](https://tashan.sh/capability/pkg-cmd-op.html) | 63 | 726/wk | active |
+| 26 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 63 | 685/wk | active |
+| 27 | [Geo Figure](https://tashan.sh/capability/pkg-geo-figure-mcp.html) | 61 | 360/wk | active |
+| 28 | [Office](https://tashan.sh/capability/pkg-mroffice-mcp.html) | 60 | 668/wk | active |
+| 29 | [Marmalade Open Press](https://tashan.sh/capability/pkg-marmalade-open-press.html) | 60 | 567/wk | active |
+| 30 | [Ondevicepdf](https://tashan.sh/capability/pkg-ondevicepdf-mcp.html) | 60 | 558/wk | active |
+| 31 | [Imazeo Media](https://tashan.sh/capability/pkg-imazeo-mcp.html) | 60 | 382/wk | active |
+| 32 | [Weblitz](https://tashan.sh/capability/pkg-weblitz-mcp.html) | 59 | 558/wk | active |
+| 33 | [Atril](https://tashan.sh/capability/pkg-atril-mcp.html) | 59 | 514/wk | active |
+| 34 | [Academic Skills](https://tashan.sh/capability/plugin-shzhao27208-aut-sci-write-academic-skills.html) | 54 | 208 ★ | active |
+| 35 | [Page Scanner](https://tashan.sh/capability/pkg-page-scanner-mcp.html) | 54 | 733/wk | active |
+| 36 | [Deckprobe](https://tashan.sh/capability/pkg-deckflow-deckprobe-mcp.html) | 52 | 311/wk | active |
+| 37 | [PDF Generator](https://tashan.sh/capability/pkg-mcp-z-mcp-pdf.html) | 51 | 370/wk | active |
+| 38 | [MCP Server for PowerPoint](https://tashan.sh/capability/pkg-sbroenne-mcp-server-powerpoint.html) | 51 | 208/wk | active |
+| 39 | [Polydoc](https://tashan.sh/capability/pkg-polydoc-mcp.html) | 50 | 382/wk | active |
+| 40 | [AI Metadata Cleaner](https://tashan.sh/capability/pkg-aimetadatacleaner-mcp.html) | 49 | 458/wk | active |
 
-Showing the top 40 of 84. The full ranked shelf is at https://tashan.sh/task/document-production.html.
+Showing the top 40 of 85. The full ranked shelf is at https://tashan.sh/task/document-production.html.
 
 ## What these numbers are not
 

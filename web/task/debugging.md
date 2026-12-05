@@ -25,8 +25,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 34 | 39 ★ | active |
 | 13 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 14 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
-| 15 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 41 | 46 ★ | active |
-| 16 | [Systematic Debugging · obra](https://tashan.sh/capability/skill-obra-systematic-debugging.html) | not scored | 5 repos | active |
+| 15 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 40 | 46 ★ | active |
+| 16 | [Systematic Debugging](https://tashan.sh/capability/skill-obra-systematic-debugging.html) | not scored | 7 repos | active |
 | 17 | [Amd Skills](https://tashan.sh/capability/plugin-amd-skills-amd-skills.html) | 54 | 165 ★ | active |
 | 18 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 45 | 27 ★ | active |
 | 19 | [Agent Only](https://tashan.sh/capability/pkg-agent-only-mcp.html) | 37 | 62/wk | active |

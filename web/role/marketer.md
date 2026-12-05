@@ -31,7 +31,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 71 | 11k/wk | active |
 | 13 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 69 | 54k ★ | active |
 | 14 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
-| 15 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 63 | 868/wk | active |
+| 15 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 62 | 868/wk | active |
 | 16 | [Search Console](https://tashan.sh/capability/plugin-aminforou-mcp-gsc-search-console-mcp.html) | 57 | 1k ★ | active |
 | 17 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 56 | 168 ★ | active |
 | 18 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 53 | 558 ★ | active |
@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
 | 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 51 | 396/wk | active |
 
-Showing the top 40 of 166. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 167. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 
